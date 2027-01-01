@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+.env.*
+# Article text stays local: only headlines, links and hashes are committed.
+data/raw/
+runs/private/

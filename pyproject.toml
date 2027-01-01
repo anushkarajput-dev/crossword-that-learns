@@ -1,0 +1,16 @@
+[project]
+name = "crossword-that-learns"
+version = "0.1.0"
+description = "A news crossword creator that improves itself from how three reader personas play."
+requires-python = ">=3.12"
+dependencies = [
+    "numpy>=2.6.0",
+    "pydantic>=2.7",
+]
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
