@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "final-1",
+  "news_date": "2026-12-31",
+  "grid": [
+    "##JESON##",
+    "##I######",
+    "#YOUTUBE#",
+    "##S#####Y",
+    "T#TITWALA",
+    "A#A#####M",
+    "TURKIYE#U",
+    "A#######N",
+    "#ISABELLA"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 3,
+      "answer": "JESON",
+      "clue": "Jayasurya's sub-inspector Varghese in Mayan Chapter 1 shares this first name",
+      "topic": "entertainment",
+      "source": {
+        "title": "Mayan Chapter 1 OTT Release: December 31 Or January 1? When Can You Watch Jayasurya's Film Online?",
+        "url": "https://www.filmibeat.com/malayalam/news/2026/mayan-chapter-1-ott-release-december-31-or-january-1-when-can-you-watch-jayasurya-film-online-542817.html",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "JIOSTAR",
+      "clue": "Broadcaster to which Agarkar praised Under-19 star Vaibhav Sooryavanshi's progress",
+      "topic": "sports",
+      "source": {
+        "title": "Not surprised that Gill is top-ranked ODI batter; captaincy hasn't affected his form: Agarkar",
+        "url": "https://ianslive.in/not-surprised-that-gill-is-top-ranked-odi-batter-captaincy-hasnt-affected-his-form-agarkar--20261231170948",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 3,
+      "col": 2,
+      "answer": "YOUTUBE",
+      "clue": "Platform where Joe Root's 771 runs nudged Ishan Kishan out of an XI",
+      "topic": "sports",
+      "source": {
+        "title": "‘You can’t get a better top three’: Chopra backs Gill, Rohit and Kohli in ODI XI of 2026",
+        "url": "https://ianslive.in/you-cant-get-a-better-top-three-chopra-backs-gill-rohit-and-kohli-in-odi-xi-of-2026--20261231132747",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 4,
+      "col": 9,
+      "answer": "YAMUNA",
+      "clue": "Delhi river set for rejuvenation on CM Rekha Gupta's 2027 priority list",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Uniform Civil Code introduction in Delhi, on CM Rekha Gupta's 'priority list' for 2027",
+        "url": "https://ianslive.in/ucc-in-delhi-to-yamuna-rejuvenation-cm-rekha-gupta-lays-out-targets-for-2027--20261231140124",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 5,
+      "col": 1,
+      "answer": "TATA",
+      "clue": "Indian group supplying American military helicopter fuselages and aircraft tails from Hyderabad",
+      "topic": "current_affairs",
+      "source": {
+        "title": "IANS Year Ender: India and US deepen defence and technology ties in 2026",
+        "url": "https://ianslive.in/ians-year-ender-india-and-us-deepen-defence-and-technology-ties-in-2026--20261231152754",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 3,
+      "answer": "TITWALA",
+      "clue": "Suburban station whose 8:14 pm slow train turns fast up to Dadar",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Mumbai local trains from Jan 1: 8 services get 15 coaches, 3 turn fast; check routes and timings",
+        "url": "https://www.businesstoday.in/india/story/mumbai-local-trains-from-january-1-8-services-get-15-coaches-3-turn-fast-check-routes-and-timings-576644-2026-12-31",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "TURKIYE",
+      "clue": "Nation whose 18-year-old chess semifinal winner beat Hans Niemann 2.5-0.5",
+      "topic": "sports",
+      "source": {
+        "title": "Magnus Carlsen wins World Blitz Chess title, bags the crown for the 10th time",
+        "url": "https://ianslive.in/magnus-carlsen-wins-world-blitz-chess-title-bags-the-crown-for-the-10th-time--20261230235953",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 2,
+      "answer": "ISABELLA",
+      "clue": "Eva Longoria, reflecting on 2026, gained fame playing this Brana soap role",
+      "topic": "entertainment",
+      "source": {
+        "title": "Eva Longoria looks back at 2026, celebrates directing her second feature film",
+        "url": "https://ianslive.in/eva-longoria-looks-back-at-2026-celebrates-directing-her-second-feature-film--20261231130456",
+        "published_date": "2026-12-31"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "JIOSTAR"
+        },
+        {
+          "word": "6A",
+          "guess": "TURKIYE"
+        },
+        {
+          "word": "1A",
+          "guess": "JAYAN"
+        },
+        {
+          "word": "2A",
+          "guess": "YOUTUBE"
+        },
+        {
+          "word": "3D",
+          "guess": "YAMUNA"
+        },
+        {
+          "word": "7A",
+          "guess": "GABRIELA"
+        },
+        {
+          "word": "4D",
+          "guess": "TATA"
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "JESON"
+        },
+        {
+          "word": "7A",
+          "guess": "ISABELLA"
+        },
+        {
+          "word": "3D",
+          "guess": "YAMUNA"
+        },
+        {
+          "word": "4D",
+          "guess": "TATA"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": "MATUNGA"
+        },
+        {
+          "word": "1D",
+          "guess": "JIOSTAR"
+        },
+        {
+          "word": "2A",
+          "guess": "YOUTUBE"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "YAMUNA"
+        },
+        {
+          "word": "5A",
+          "guess": "TITWALA"
+        },
+        {
+          "word": "4D",
+          "guess": "TATA"
+        },
+        {
+          "word": "7A",
+          "guess": "GABRIELA"
+        },
+        {
+          "word": "6A",
+          "guess": "TURKIYE"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    }
+  ]
+}

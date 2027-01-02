@@ -1,0 +1,244 @@
+{
+  "puzzle_id": "final-2",
+  "news_date": "2027-01-01",
+  "grid": [
+    "#R#AIRBUS",
+    "#R######A",
+    "DULARI##T",
+    "####A###V",
+    "#NADDA##I",
+    "####H###K",
+    "PATHIRANA",
+    "####K####",
+    "###BALBIR"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 2,
+      "answer": "RRU",
+      "clue": "Gandhinagar host, for short, of a six-day national college martial-arts meet",
+      "topic": "sports",
+      "source": {
+        "title": "1600 athletes from 24 states compete at Inter-University Wushu championship in Gujarat",
+        "url": "https://ianslive.in/1600-athletes-from-24-states-compete-at-six-day-inter-university-wushu-championship-in-gujarat--20270101145116",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 1,
+      "col": 4,
+      "answer": "AIRBUS",
+      "clue": "European planemaker named as a typical base for three IAF spy planes",
+      "topic": "current_affairs",
+      "source": {
+        "title": "IAF scouts for three spy planes",
+        "url": "https://www.tribuneindia.com/news/india/iaf-scouts-for-three-spy-planes/",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "SATVIKA",
+      "clue": "Debutante who said online negativity helped keep her off X",
+      "topic": "entertainment",
+      "source": {
+        "title": "Aakasamlo Oka Tara Faces Mixed Reactions After OTT Release",
+        "url": "https://www.deccanchronicle.com/entertainment/tollywood/aakasamlo-oka-tara-faces-mixed-reactions-after-ott-release-2019078",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "DULARI",
+      "clue": "She blessed a leader seen on TV and posters before finally meeting him",
+      "topic": "entertainment",
+      "source": {
+        "title": "Anupam Kher's Mother Fulfils Long-Time Wish, Meets PM Modi; Actor Shares Heartfelt Note",
+        "url": "https://www.oneindia.com/india/anupam-khers-mother-fulfils-long-time-wish-meets-pm-modi-actor-shares-heartfelt-note-8305893.html",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 3,
+      "col": 5,
+      "answer": "RADHIKA",
+      "clue": "Yash's wife, pictured beside him in his 2027 New Year beach photo",
+      "topic": "entertainment",
+      "source": {
+        "title": "Yash welcomes 2027 with adorable family beach photo; shares heartfelt New Year message with fans | Indiablooms - First Portal on Digital News Management",
+        "url": "https://www.indiablooms.com/showbiz/yash-welcomes-2027-with-adorable-family-beach-photo-shares-heartfelt-new-year-message-with-fans/details",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 2,
+      "answer": "NADDA",
+      "clue": "Union Health Minister who opened PGI's Rs 490-crore Ferozepur satellite centre",
+      "topic": "current_affairs",
+      "source": {
+        "title": "PGI’s Rs 490-crore satellite centre in Ferozepur starts OPD services",
+        "url": "https://www.tribuneindia.com/news/punjab/pgis-rs-490-crore-satellite-centre-in-ferozepur-starts-opd-services/",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "PATHIRANA",
+      "clue": "Pacer whose record auction bid sends Rs 10 crore to player welfare",
+      "topic": "sports",
+      "source": {
+        "title": "IPL 2027 Probable XI Spend: Mumbai Indians Edge Rajasthan Royals and Delhi Capitals",
+        "url": "https://www.heraldgoa.in/goa/ipl-2027-probable-xi-spend-mumbai-indians-edge-rajasthan-royals-and-delhi-capitals/500824/",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 4,
+      "answer": "BALBIR",
+      "clue": "Minister announcing three-dose shots on days 0, 7 and 21 or 28",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Free rabies vaccination at Punjab hospitals",
+        "url": "https://www.tribuneindia.com/news/punjab/free-rabies-vaccination-at-punjab-hospitals/",
+        "published_date": "2027-01-01"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "RRU"
+        },
+        {
+          "word": "7A",
+          "guess": "PATHIRANA"
+        },
+        {
+          "word": "5D",
+          "guess": "RADHIKA"
+        },
+        {
+          "word": "2A",
+          "guess": "AIRBUS"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": "MANMUK"
+        },
+        {
+          "word": "4A",
+          "guess": "SUMARS"
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": "DULARI"
+        },
+        {
+          "word": "5D",
+          "guess": "RADHIKA"
+        },
+        {
+          "word": "3D",
+          "guess": "SATVIKA"
+        },
+        {
+          "word": "1D",
+          "guess": "NSU"
+        },
+        {
+          "word": "2A",
+          "guess": "AIRBUS"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "NADDA"
+        },
+        {
+          "word": "2A",
+          "guess": "AIRBUS"
+        },
+        {
+          "word": "8A",
+          "guess": "BALBIR"
+        },
+        {
+          "word": "5D",
+          "guess": "RADHIKA"
+        },
+        {
+          "word": "4A",
+          "guess": "DULARI"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}
