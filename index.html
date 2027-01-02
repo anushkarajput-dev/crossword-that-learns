@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Crossword That Learns</title>
+<meta name="description" content="Play a crossword made from one day's Indian news by a creator that learned from how three reader personas play.">
+<style>
+:root { --paper:#fbfaf7; --ink:#1c1b19; --soft:#66625a; --line:#d9d5cb; --block:#1c1b19; --cell:#fff; --word:#fdf0c4; --here:#f6cf57; --good:#1d6b43; --good-bg:#dff0e5; --bad:#a8321f; --bad-bg:#f8e1dc; }
+@media (prefers-color-scheme: dark) {
+  :root { --paper:#171614; --ink:#efece4; --soft:#a9a398; --line:#3a3731; --block:#0b0a09; --cell:#3b3831; --word:#65561f; --here:#a3862a; --good:#8fd3ac; --good-bg:#1c3a29; --bad:#f0a394; --bad-bg:#452019; }
+}
+* { box-sizing:border-box; }
+body { margin:0; background:var(--paper); color:var(--ink); font:16px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; }
+main, header, footer { max-width:1000px; margin:0 auto; padding:0 20px; }
+header { padding-top:36px; }
+h1, h2 { font-family:Georgia, "Times New Roman", serif; line-height:1.2; text-wrap:balance; }
+h1 { font-size:2.2rem; margin:0 0 8px; }
+h2 { font-size:1.45rem; margin:52px 0 8px; }
+h3 { font-size:1rem; margin:0 0 6px; }
+p { max-width:68ch; margin:0 0 12px; }
+a { color:inherit; text-underline-offset:3px; }
+.soft { color:var(--soft); }
+button { font:inherit; color:inherit; background:var(--cell); border:1px solid var(--line); border-radius:6px; padding:8px 14px; cursor:pointer; }
+button:hover { border-color:var(--ink); }
+button[aria-pressed="true"] { background:var(--ink); color:var(--paper); border-color:var(--ink); }
+button:focus-visible, a:focus-visible, input:focus-visible { outline:3px solid var(--here); outline-offset:1px; }
+.row { display:flex; flex-wrap:wrap; gap:8px; margin:14px 0; }
+.play { display:grid; grid-template-columns:minmax(0, 468px) minmax(0, 1fr); gap:32px; align-items:start; }
+.grid { display:grid; grid-template-columns:repeat(9, 1fr); gap:1px; background:var(--block); border:2px solid var(--block); aspect-ratio:1; }
+.cell { position:relative; background:var(--cell); }
+.cell.block { background:var(--block); }
+.cell.word { background:var(--word); }
+.cell.here { background:var(--here); }
+.cell.wrong { background:var(--bad-bg); }
+.cell.right { background:var(--good-bg); }
+.cell span { position:absolute; top:1px; left:3px; font-size:clamp(8px, 1.9vw, 11px); line-height:1.2; color:var(--soft); pointer-events:none; }
+.cell input { position:absolute; inset:0; width:100%; height:100%; border:0; padding:6px 0 0; background:transparent; color:inherit; text-align:center; text-transform:uppercase; font:600 clamp(16px, 4.4vw, 24px)/1 system-ui, sans-serif; caret-color:transparent; cursor:pointer; }
+.cell.right input { color:var(--good); }
+ol.clues { list-style:none; margin:0 0 20px; padding:0; }
+.clues button { display:grid; grid-template-columns:2.2em 1fr; width:100%; text-align:left; border:0; border-radius:4px; background:transparent; padding:6px 8px; }
+.clues button.on { background:var(--word); }
+.clues .from { padding:0 8px 6px calc(2.2em + 8px); font-size:.85rem; color:var(--soft); }
+#said { min-height:1.5em; margin-top:10px; }
+.reader { border-top:1px solid var(--line); padding:16px 0; }
+.guesses { display:flex; flex-wrap:wrap; gap:6px; margin-top:8px; padding:0; list-style:none; }
+.guesses li { font-size:.85rem; padding:2px 8px; border-radius:4px; }
+.yes { background:var(--good-bg); color:var(--good); }
+.no { background:var(--bad-bg); color:var(--bad); }
+.scroll { overflow-x:auto; }
+table { border-collapse:collapse; width:100%; font-variant-numeric:tabular-nums; }
+th, td { text-align:left; padding:8px 12px 8px 0; border-bottom:1px solid var(--line); white-space:nowrap; }
+th { font-weight:600; font-size:.9rem; }
+td mark { background:var(--good-bg); color:var(--good); font-weight:600; border-radius:4px; padding:2px 8px; }
+footer { margin-top:56px; padding-top:20px; padding-bottom:48px; font-size:.9rem; color:var(--soft); border-top:1px solid var(--line); }
+@media (max-width:760px) { .play { grid-template-columns:minmax(0, 1fr); gap:20px; } h1 { font-size:1.8rem; } }
+</style>
+</head>
+<body>
+<header>
+  <h1>Crossword That Learns</h1>
+  <p>A creator agent turns one day's Indian news into a crossword. Three AI readers play it, and the creator adjusts itself from how they do. Its goal is for each reader to solve 5 or 6 of the 8 words: not too easy, not too hard.</p>
+</header>
+<main>
+  <section aria-labelledby="h-play">
+    <h2 id="h-play">Play a puzzle</h2>
+    <p class="soft" id="note">Loading puzzles…</p>
+    <div class="row" id="picker"></div>
+    <div class="play">
+      <div>
+        <div class="grid" id="grid" role="group" aria-label="Crossword grid"></div>
+        <div class="row">
+          <button id="check">Check letters</button>
+          <button id="show-word">Show this word</button>
+          <button id="show-all">Show everything</button>
+        </div>
+        <p id="said" role="status"></p>
+      </div>
+      <div id="clues"></div>
+    </div>
+  </section>
+
+  <section aria-labelledby="h-readers">
+    <h2 id="h-readers">How the three readers did</h2>
+    <p>Each one reads its own topic in full and only the headlines for everything else. None of them remembers earlier puzzles.</p>
+    <button id="show-readers">Show their guesses (gives away the answers)</button>
+    <div id="readers" hidden></div>
+  </section>
+
+  <section aria-labelledby="h-learn">
+    <h2 id="h-learn">Did it learn?</h2>
+    <p id="learn-note" class="soft">Results are added here as each step finishes.</p>
+    <div class="scroll" id="rounds"></div>
+    <div class="scroll" id="compare"></div>
+  </section>
+</main>
+<footer>
+  <p>Clues are written by AI from the linked stories and can contain mistakes. News links come from the <a href="https://www.gdeltproject.org/">GDELT Project</a>; each story belongs to its publisher.</p>
+  <p><a href="https://github.com/anushkarajput-dev/crossword-that-learns">Code</a> · <a href="https://github.com/anushkarajput-dev/crossword-that-learns/blob/main/docs/architecture.md">How it works</a> · <a href="https://github.com/anushkarajput-dev/crossword-that-learns/tree/main/runs/attempt-1">The first attempt, which fell short</a></p>
+</footer>
+<script>
+"use strict";
+const READERS = {
+  sports_fan: ["Sports fan", "gives up after 3 misses in a row"],
+  entertainment_fan: ["Entertainment fan", "gives up after 4 misses in a row"],
+  current_affairs_fan: ["Current affairs fan", "gives up after 6 misses in a row"],
+};
+const $ = id => document.getElementById(id);
+function el(tag, props = {}, ...kids) {  // text only ever goes in as text, never as HTML
+  const node = Object.assign(document.createElement(tag), props);
+  node.append(...kids);
+  return node;
+}
+async function load(path) {
+  try { const reply = await fetch(path, { cache: "no-cache" }); return reply.ok ? await reply.json() : null; }
+  catch { return null; }
+}
+const niceDay = day => new Date(day + "T00:00:00").toLocaleDateString("en-IN", { day: "numeric", month: "long", year: "numeric" });
+const onTarget = solved => solved === 5 || solved === 6;
+
+let puzzle, cells, active, shown;  // shown: words the visitor asked to see, which don't count
+
+const key = (r, c) => r + "," + c;
+const squares = word => [...word.answer].map((_, i) => word.direction === "across" ? key(word.row, word.col + i) : key(word.row + i, word.col));
+const isRight = word => squares(word).every((k, i) => cells.get(k).input.value === word.answer[i]);
+
+function open(next) {
+  puzzle = next; cells = new Map(); shown = new Set();
+  $("grid").replaceChildren(); $("said").textContent = "";
+  $("readers").hidden = true; $("show-readers").hidden = false;
+  puzzle.grid.forEach((line, r) => [...line].forEach((letter, c) => {
+    const box = el("div", { className: "cell" + (letter === "#" ? " block" : "") });
+    $("grid").append(box);
+    if (letter === "#") return;
+    const input = el("input", { maxLength: 2, autocomplete: "off", spellcheck: false });
+    input.setAttribute("aria-label", `Row ${r + 1}, column ${c + 1}`);
+    input.setAttribute("autocapitalize", "characters");
+    box.append(input);
+    cells.set(key(r + 1, c + 1), { box, input, answer: letter, words: [] });
+  }));
+  for (const word of puzzle.words) {
+    squares(word).forEach(k => cells.get(k).words.push(word));
+    const first = cells.get(key(word.row, word.col));
+    if (!first.box.querySelector("span")) first.box.append(el("span", { textContent: parseInt(word.id, 10) }));
+  }
+  for (const [k, cell] of cells) wire(k, cell);
+  choose(puzzle.words[0]);
+  drawReaders();
+}
+
+function wire(k, cell) {
+  cell.input.addEventListener("mousedown", () => {
+    const other = cell.words.find(w => w !== active);
+    if (document.activeElement === cell.input && other) choose(other, k);
+  });
+  cell.input.addEventListener("focus", () => choose(cell.words.includes(active) ? active : cell.words[0], k));
+  cell.input.addEventListener("input", () => {
+    const letter = cell.input.value.toUpperCase().replace(/[^A-Z]/g, "").slice(-1);
+    cell.input.value = letter;
+    cell.box.classList.remove("wrong", "right");
+    if (letter) step(k, 1);
+  });
+  cell.input.addEventListener("keydown", event => {
+    const [r, c] = k.split(",").map(Number);
+    const move = { ArrowLeft: [0, -1], ArrowRight: [0, 1], ArrowUp: [-1, 0], ArrowDown: [1, 0] }[event.key];
+    if (move) { event.preventDefault(); cells.get(key(r + move[0], c + move[1]))?.input.focus(); }
+    else if (event.key === "Backspace" && !cell.input.value) { event.preventDefault(); step(k, -1); }
+    else if (event.key === " ") { event.preventDefault(); const other = cell.words.find(w => w !== active); if (other) choose(other, k); }
+  });
+}
+function step(k, by) {
+  const path = squares(active);
+  cells.get(path[path.indexOf(k) + by])?.input.focus();
+}
+function choose(word, here) {
+  active = word;
+  const path = squares(word);
+  for (const [k, cell] of cells) {
+    cell.box.classList.toggle("word", path.includes(k));
+    cell.box.classList.toggle("here", k === here);
+  }
+  drawClues();
+}
+
+function drawClues() {
+  const parts = [];
+  for (const direction of ["across", "down"]) {
+    const list = el("ol", { className: "clues" });
+    for (const word of puzzle.words.filter(w => w.direction === direction)) {
+      const button = el("button", { className: word === active ? "on" : "" }, el("b", { textContent: parseInt(word.id, 10) }), el("span", { textContent: `${word.clue} (${word.answer.length})` }));
+      button.addEventListener("click", () => { choose(word); cells.get(squares(word)[0]).input.focus(); });
+      const item = el("li", {}, button);
+      if (squares(word).every(k => cells.get(k).box.classList.contains("right")) && /^https?:\/\//.test(word.source.url))
+        item.append(el("div", { className: "from" }, "From: ", el("a", { href: word.source.url, rel: "noopener", textContent: word.source.title })));
+      list.append(item);
+    }
+    parts.push(el("h3", { textContent: direction === "across" ? "Across" : "Down" }), list);
+  }
+  $("clues").replaceChildren(...parts);
+}
+
+function mark() {
+  for (const cell of cells.values()) {
+    cell.box.classList.toggle("wrong", !!cell.input.value && cell.input.value !== cell.answer);
+    cell.box.classList.toggle("right", cell.input.value === cell.answer);
+  }
+  const done = puzzle.words.filter(isRight), own = done.filter(w => !shown.has(w)).length;
+  $("said").textContent = `You solved ${own} of ${puzzle.words.length}` + (shown.size ? `, with ${shown.size} shown to you.` : ".");
+  if (done.length === puzzle.words.length) showReaders();
+  drawClues();
+}
+function reveal(words) {
+  const missing = words.filter(w => !isRight(w));
+  missing.forEach(w => shown.add(w));
+  missing.forEach(w => squares(w).forEach((k, i) => cells.get(k).input.value = w.answer[i]));
+  mark();
+}
+$("check").addEventListener("click", mark);
+$("show-word").addEventListener("click", () => reveal([active]));
+$("show-all").addEventListener("click", () => reveal(puzzle.words));
+$("show-readers").addEventListener("click", showReaders);
+function showReaders() { $("readers").hidden = false; $("show-readers").hidden = true; }
+
+function drawReaders() {
+  const answers = Object.fromEntries(puzzle.words.map(w => [w.id, w.answer]));
+  $("readers").replaceChildren(...puzzle.plays.map(play => {
+    const [name, limit] = READERS[play.persona];
+    const list = el("ul", { className: "guesses" }, ...play.attempts.map(a => {
+      const right = a.guess === answers[a.word];
+      return el("li", { className: right ? "yes" : "no", textContent: `${right ? "✓" : "✗"} ${a.word} ${a.guess || "no guess"}` });
+    }));
+    return el("div", { className: "reader" },
+      el("h3", { textContent: `${name}: ${play.words_solved} of ${puzzle.words.length}${onTarget(play.words_solved) ? ", on target" : ""}${play.gave_up ? ", gave up" : ""}` }),
+      el("div", { className: "soft", textContent: `Every guess, in order. This reader ${limit}.` }), list);
+  }));
+}
+
+const table = (head, rows) => el("table", {}, el("thead", {}, el("tr", {}, ...head.map(h => el("th", { textContent: h, scope: "col" })))),
+  el("tbody", {}, ...rows.map(row => el("tr", {}, ...row.map(x => el("td", {}, x))))));
+const score = solved => onTarget(solved) ? el("mark", { textContent: `${solved}, on target` }) : String(solved);
+
+function drawRounds(rounds) {
+  if (!rounds.length) return;
+  const hits = rounds.flatMap(r => r.plays).filter(p => onTarget(p.words_solved)).length;
+  $("learn-note").textContent = `Words solved out of 8 in each learning round. ${hits} of ${rounds.length * 3} games were on target so far. Every round uses different news, so one round beating another proves little.`;
+  if (rounds.length === 5) $("learn-note").textContent = $("learn-note").textContent.replace(" so far", "");
+  $("rounds").replaceChildren(table(["Round", "News from", ...Object.values(READERS).map(r => r[0])],
+    rounds.map((r, i) => [String(i + 1), niceDay(r.news_date), ...Object.keys(READERS).map(p => score(r.plays.find(x => x.persona === p).words_solved))])));
+}
+function drawCompare(result) {
+  if (!result) return;
+  const of = name => result.games.filter(g => g.creator === name);
+  const rate = name => `${of(name).filter(g => onTarget(g.solved)).length} of ${of(name).length}`;
+  const mean = (name, f) => (of(name).reduce((sum, g) => sum + f(g), 0) / of(name).length).toFixed(1);
+  const days = new Set(result.games.map(g => g.day)).size;
+  $("compare").replaceChildren(
+    el("h3", { textContent: "The fair test: before and after learning", style: "margin-top:28px" }),
+    el("p", { textContent: `The creator before learning and after five rounds each made a puzzle from the same ${days} days of news it had never used. With so few days, a small gap could be luck.` }),
+    table(["", "Before", "After"], [
+      ["Games on target", rate("before"), rate("after")],
+      ["Average words solved", mean("before", g => g.solved), mean("after", g => g.solved)],
+      ["Average forecast miss, in words", mean("before", g => Math.abs(g.forecast - g.solved)), mean("after", g => Math.abs(g.forecast - g.solved))],
+    ]));
+}
+
+(async () => {
+  const numbered = (n, path) => Promise.all(Array.from({ length: n }, (_, i) => load(path(i + 1))));
+  const [finals, learned, compared] = await Promise.all([
+    numbered(3, i => `finals/final-${i}.json`), numbered(5, i => `runs/learn/round-${i}/puzzle.json`), load("runs/compare/results.json")]);
+  const ready = finals.map((p, i) => p && [`Final ${i + 1}`, p]).filter(Boolean);
+  const rounds = learned.filter(p => p?.plays?.length === 3);
+  const choices = ready.length ? ready : rounds.map((p, i) => [`Practice ${i + 1}`, p]);
+  drawRounds(rounds); drawCompare(compared);
+  if (!choices.length) { $("note").textContent = "No puzzles yet. Please come back soon."; return; }
+  const buttons = choices.map(([name, p]) => {
+    const button = el("button", { textContent: name });
+    button.addEventListener("click", () => {
+      buttons.forEach(b => b.setAttribute("aria-pressed", String(b === button)));
+      $("note").textContent = `Made from the news of ${niceDay(p.news_date)}.` + (ready.length ? (ready.length < 3 ? " The last final puzzle is on its way." : "") : " This one is from the learning rounds; the final puzzles are on their way.");
+      open(p);
+    });
+    return button;
+  });
+  $("picker").append(...buttons);
+  buttons[0].click();
+})();
+</script>
+</body>
+</html>

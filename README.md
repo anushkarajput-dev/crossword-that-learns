@@ -11,8 +11,10 @@ of the 8 words: not too easy, not too hard.
 - **The first attempt, which fell short, and why:** [runs/attempt-1](runs/attempt-1/README.md)
 - **How it works:** [docs/architecture.md](docs/architecture.md)
 
-**Status, 2 January 2027:** the five learning rounds are done; see the improvement log. The
-before-and-after report and the final puzzles are added as each step finishes.
+**Play the puzzles:** https://anushkarajput-dev.github.io/crossword-that-learns/
+
+**Status, 2 January 2027:** the five learning rounds and two of the three final puzzles are
+done. The third final and the before-and-after report are added on 3 January.
 
 ## Run it
 
