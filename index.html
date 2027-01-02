@@ -71,9 +71,9 @@ footer { margin-top:56px; padding-top:20px; padding-bottom:48px; font-size:.9rem
       <div>
         <div class="grid" id="grid" role="group" aria-label="Crossword grid"></div>
         <div class="row">
-          <button id="check">Check letters</button>
-          <button id="show-word">Show this word</button>
-          <button id="show-all">Show everything</button>
+          <button id="check" disabled>Check letters</button>
+          <button id="show-word" disabled>Show this word</button>
+          <button id="show-all" disabled>Show everything</button>
         </div>
         <p id="said" role="status"></p>
       </div>
@@ -84,7 +84,7 @@ footer { margin-top:56px; padding-top:20px; padding-bottom:48px; font-size:.9rem
   <section aria-labelledby="h-readers">
     <h2 id="h-readers">How the three readers did</h2>
     <p>Each one reads its own topic in full and only the headlines for everything else. None of them remembers earlier puzzles.</p>
-    <button id="show-readers">Show their guesses (gives away the answers)</button>
+    <button id="show-readers" disabled>Show their guesses (gives away the answers)</button>
     <div id="readers" hidden></div>
   </section>
 
@@ -147,6 +147,7 @@ function open(next) {
   for (const [k, cell] of cells) wire(k, cell);
   choose(puzzle.words[0]);
   drawReaders();
+  for (const id of ["check", "show-word", "show-all", "show-readers"]) $(id).disabled = false;
 }
 
 function wire(k, cell) {
@@ -159,6 +160,7 @@ function wire(k, cell) {
     const letter = cell.input.value.toUpperCase().replace(/[^A-Z]/g, "").slice(-1);
     cell.input.value = letter;
     cell.box.classList.remove("wrong", "right");
+    $("said").textContent = ""; drawClues();  // the last score no longer matches the grid
     if (letter) step(k, 1);
   });
   cell.input.addEventListener("keydown", event => {
@@ -240,13 +242,14 @@ const table = (head, rows) => el("table", {}, el("thead", {}, el("tr", {}, ...he
   el("tbody", {}, ...rows.map(row => el("tr", {}, ...row.map(x => el("td", {}, x))))));
 const score = solved => onTarget(solved) ? el("mark", { textContent: `${solved}, on target` }) : String(solved);
 
-function drawRounds(rounds) {
+function drawRounds(rounds, total) {
   if (!rounds.length) return;
-  const hits = rounds.flatMap(r => r.plays).filter(p => onTarget(p.words_solved)).length;
+  const hits = rounds.flatMap(r => r.puzzle.plays).filter(p => onTarget(p.words_solved)).length;
   $("learn-note").textContent = `Words solved out of 8 in each learning round. ${hits} of ${rounds.length * 3} games were on target so far. Every round uses different news, so one round beating another proves little.`;
-  if (rounds.length === 5) $("learn-note").textContent = $("learn-note").textContent.replace(" so far", "");
+  if (rounds.length === total) $("learn-note").textContent = $("learn-note").textContent.replace(" so far", "");
+  else $("learn-note").textContent += ` Only ${rounds.length} of the ${total} rounds could be loaded.`;
   $("rounds").replaceChildren(table(["Round", "News from", ...Object.values(READERS).map(r => r[0])],
-    rounds.map((r, i) => [String(i + 1), niceDay(r.news_date), ...Object.keys(READERS).map(p => score(r.plays.find(x => x.persona === p).words_solved))])));
+    rounds.map(({ number, puzzle: r }) => [String(number), niceDay(r.news_date), ...Object.keys(READERS).map(p => score(r.plays.find(x => x.persona === p).words_solved))])));
 }
 function drawCompare(result) {
   if (!result) return;
@@ -269,10 +272,10 @@ function drawCompare(result) {
   const [finals, learned, compared] = await Promise.all([
     numbered(3, i => `finals/final-${i}.json`), numbered(5, i => `runs/learn/round-${i}/puzzle.json`), load("runs/compare/results.json")]);
   const ready = finals.map((p, i) => p && [`Final ${i + 1}`, p]).filter(Boolean);
-  const rounds = learned.filter(p => p?.plays?.length === 3);
-  const choices = ready.length ? ready : rounds.map((p, i) => [`Practice ${i + 1}`, p]);
-  drawRounds(rounds); drawCompare(compared);
-  if (!choices.length) { $("note").textContent = "No puzzles yet. Please come back soon."; return; }
+  const rounds = learned.map((p, i) => ({ number: i + 1, puzzle: p })).filter(r => r.puzzle?.plays?.length === 3);
+  const choices = ready.length ? ready : rounds.map(r => [`Practice ${r.number}`, r.puzzle]);
+  drawRounds(rounds, learned.length); drawCompare(compared);
+  if (!choices.length) { $("note").textContent = "The puzzles could not be loaded. Please check your connection and reload the page."; return; }
   const buttons = choices.map(([name, p]) => {
     const button = el("button", { textContent: name });
     button.addEventListener("click", () => {

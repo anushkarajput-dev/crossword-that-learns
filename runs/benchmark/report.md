@@ -2,7 +2,7 @@
 
 Written by `engine/benchmark.py`, not by hand.
 
-Different AI models played the very same puzzles, with the same prompt, news and rules. For each one, the learner started from the same first guesses and learned from that player alone. Before each of rounds 2 to 5 it had to predict every guess first.
+Different AI models played the very same puzzles, with the same prompt, news and rules. For each one, the learner started from the same first guesses and learned from that player alone. The sums are done afterwards, from the saved games: for every word a player tried in rounds 2 to 5, they give the chance that it would be solved, using only earlier rounds and the letters on the board at that moment.
 
 | Player | Average solved in rounds 1 to 5 | Prediction error, untrained | Prediction error, after learning | Change |
 |---|---|---|---|---|
@@ -11,7 +11,9 @@ Different AI models played the very same puzzles, with the same prompt, news and
 | gemini-3.1-flash-lite | 5.9 of 8 | 0.619 | 0.469 | -24% |
 | qwen-3.8-27b | 4.8 of 8 | 0.519 | 0.417 | -20% |
 
-Prediction error is log loss per guess; lower is better. It shows whether the lessons are true for that player, not whether its puzzles would hit the target.
+Prediction error is log loss per guess; lower is better. It shows whether the lessons are true for that player, not whether its puzzles would hit the target. It covers four scored days, so small gaps between players mean little.
+
+**Known fault.** A guess that clashes with letters already on the board is handed back twice, but a third one is played as it is. Guesses this happened to: claude-haiku-5-5, 2 (-23% without); gemini-3.1-flash-lite, 1 (-25% without). Official player, in every game above and below: 0.
 
 ## What was learned about each player
 

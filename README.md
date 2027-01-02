@@ -31,8 +31,9 @@ in `runs/compare/report.md` on 3 January 2027, with the third final puzzle.
 
 An extra test, separate from the official run. Other AI models played the same five puzzles with
 the same prompt, news and rules. For each one the learner started again from the same first
-guesses, learned from that player alone, and had to predict every guess in rounds 2 to 5 before
-seeing it.
+guesses and learned from that player alone. Then, from the saved games, we worked out the chance
+it gave to each word that player tried in rounds 2 to 5, using only earlier rounds and the letters
+on the board at that moment. The error is how far those chances were from what happened.
 
 | Player | Average solved | Prediction error, untrained | After learning | Change |
 |---|---|---|---|---|
@@ -41,22 +42,39 @@ seeing it.
 | Claude Haiku 5.5 | 5.3 of 8 | 0.559 | 0.435 | 22% lower |
 | Qwen 3.8 27B | 4.8 of 8 | 0.519 | 0.417 | 20% lower |
 
-**The lessons fit the player.** The creator learned that both Gemini models know a lot about
-stories they have not read, and that Claude and Qwen know much less. Its puzzles followed the
-official player: Qwen solved 6, 6 and 5 words in round 1, but only 3, 4 and 4 in round 5, once
-the creator had made the puzzles harder for Gemini.
+**The lessons differ by player.** All four solved 40 of 40 words on their own topic. On words
+outside their topic and not in any headline, the official player solved 35 of 64, Gemini 3.1
+Flash-Lite 32 of 63, Claude 26 of 64 and Qwen 18 of 62, and the creator learned different settings
+for each. Its puzzles followed the official player: Qwen solved 6, 6 and 5 words in round 1, but
+3, 4 and 4 in round 5.
 
 **What this does not show.** The puzzles were made for the official player, so this tests whether
 the lessons are true for each player, not whether puzzles made for that player would hit the
-target. It is also only 15 games per player, on the same five puzzles.
+target. It is also only 15 games per player on the same five puzzles, four of them scored.
 
-## Run it
+**Known fault in the player.** A guess that clashes with letters already on the board is handed
+back twice, but a third one is played as it is. This happened to 3 guesses in the extra test (2 by
+Claude, 1 by Gemini 3.1 Flash-Lite) and to none in the official games so far. Leaving them out
+changes the figures above by less than one percentage point. It is left unfixed on purpose,
+because the player must not change during the experiment.
+
+## Check the results without a key
+
+```
+uv run python -m engine.verify
+```
+
+This takes a few seconds and sends nothing to any AI. It replays every official game, works out
+every forecast again, and learns again from the five rounds to confirm it gets the same settings.
+
+## Run it from the start
 
 Needs [uv](https://docs.astral.sh/uv/) and a free [Gemini API key](https://aistudio.google.com/apikey).
 
 ```
 uv sync
 echo "GEMINI_API_KEY=your-key" > .env
+mkdir saved && mv runs finals saved/   # a new run makes new puzzles, so move the saved results away first
 
 uv run python -m engine.cli collect    # download and freeze each day of news (about 5 minutes a day)
 uv run python -m engine.cli learn      # five rounds on five days, no hand edits in between
@@ -65,8 +83,8 @@ uv run python -m engine.cli final      # three puzzles from three more days
 ```
 
 Every model answer is saved, so if a run stops (a daily limit, a lost connection), the same
-command carries on from where it was. Forecasts are saved before the first guess and cannot
-be changed afterwards.
+command carries on from where it was. Each forecast is saved before the first guess, and the code
+stops if a later run would change it. That is why a new run needs the saved results moved away.
 
 ## How it learns
 

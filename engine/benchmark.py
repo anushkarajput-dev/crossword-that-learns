@@ -23,7 +23,7 @@ from engine.learner import Observation, Policy, initial_policy, learn, observati
 from engine.models import Play, Puzzle
 from engine.news.snapshot import Snapshot, reading_for
 from engine.other_models import client_for
-from engine.referee import MISS_LIMITS
+from engine.referee import MISS_LIMITS, Game
 from engine.rounds import COMPARE_DAYS, LEARN_DAYS, on_target, word_error
 
 OUT = Path("runs/benchmark")
@@ -83,8 +83,22 @@ def games_of(root: Path, model: str) -> dict[str, tuple[list[Play], list[Observa
     return games
 
 
+def clashes(root: Path, model: str) -> set[tuple[str, str, str]]:
+    """Guesses that could not fit the letters on the board. The player gets three tries, and its third is played as it is."""
+    found = set()
+    for name, (plays, _) in games_of(root, model).items():
+        puzzle = Puzzle.model_validate_json(saved_puzzles(root)[name][0].read_text(encoding="utf-8"))
+        for play in plays:
+            board = Game(puzzle, play.persona)
+            for a in play.attempts:
+                if player.misfit(a.guess, board.pattern(a.word)):
+                    found.add((name, play.persona, a.word))
+                board.submit(a.word, a.guess)
+    return found
+
+
 def learned_from(games: dict) -> tuple[Policy, float, float, int]:
-    """Learn round by round. Before each round, guess it first: once untrained, once with what was learned so far."""
+    """Learn round by round. Each round is scored twice before it is learned from: with the first guesses, and with what earlier rounds taught."""
     start = policy = initial_policy()
     history: list[Observation] = []
     untrained = learned = count = 0
@@ -103,9 +117,10 @@ def report(root: Path) -> str:
     others = sorted(p.name for p in (root / OUT).iterdir() if p.is_dir()) if (root / OUT).exists() else []
     lines = ["# Does the learning work for other players?", "", "Written by `engine/benchmark.py`, not by hand.", "",
              "Different AI models played the very same puzzles, with the same prompt, news and rules. For each one, the learner started from the same first guesses "
-             "and learned from that player alone. Before each of rounds 2 to 5 it had to predict every guess first.", "",
+             "and learned from that player alone. The sums are done afterwards, from the saved games: for every word a player tried in rounds 2 to 5, they give the chance "
+             "that it would be solved, using only earlier rounds and the letters on the board at that moment.", "",
              "| Player | Average solved in rounds 1 to 5 | Prediction error, untrained | Prediction error, after learning | Change |", "|---|---|---|---|---|"]
-    weights, transfer = {}, []
+    weights, transfer, unfit = {}, [], []
     for model in [player.MODEL, *others]:
         games = games_of(root, model)
         if not all(f"round-{n}" in games for n in range(1, len(LEARN_DAYS) + 1)):
@@ -113,12 +128,18 @@ def report(root: Path) -> str:
         policy, untrained, learned, _ = learned_from(games)
         solved = [p.words_solved for n in range(1, len(LEARN_DAYS) + 1) for p in games[f"round-{n}"][0]]
         weights[model] = policy.weights
+        if bad := {c for c in clashes(root, model) if c[0].startswith("round-")}:
+            _, before, after, _ = learned_from({name: (plays, [r for r in rows if (name, r.persona, r.word) not in bad]) for name, (plays, rows) in games.items()})
+            unfit.append(f"{model}, {len(bad)} ({after / before - 1:+.0%} without)")
         lines.append(f"| {model}{' (official)' if model == player.MODEL else ''} | {sum(solved) / len(solved):.1f} of 8 | {untrained:.3f} | {learned:.3f} | {learned / untrained - 1:+.0%} |")
         days = [d for d in COMPARE_DAYS if f"{d}-before" in games and f"{d}-after" in games]
         if days:
             rate = {c: [on_target(p.words_solved) for d in days for p in games[f"{d}-{c}"][0]] for c in ("before", "after")}
             transfer.append(f"| {model} | {len(days)} | {sum(rate['before'])} of {len(rate['before'])} | {sum(rate['after'])} of {len(rate['after'])} |")
-    lines += ["", "Prediction error is log loss per guess; lower is better. It shows whether the lessons are true for that player, not whether its puzzles would hit the target.",
+    lines += ["", "Prediction error is log loss per guess; lower is better. It shows whether the lessons are true for that player, not whether its puzzles would hit the target. "
+              "It covers four scored days, so small gaps between players mean little.", "",
+              "**Known fault.** A guess that clashes with letters already on the board is handed back twice, but a third one is played as it is. Guesses this happened to: "
+              + ("; ".join(unfit) or "none") + f". Official player, in every game above and below: {len(clashes(root, player.MODEL))}.",
               "", "## What was learned about each player", "", "| Weight | First guess | " + " | ".join(weights) + " |", "|---|---|" + "---|" * len(weights)]
     first = initial_policy().weights
     lines += [f"| {f} | {first[f]:+.2f} | " + " | ".join(f"{w[f]:+.2f}" for w in weights.values()) + " |" for f in FEATURES]

@@ -8,8 +8,8 @@ from types import SimpleNamespace
 
 import pytest
 
-from engine import player
-from engine.benchmark import OtherPlayer, games_of, learned_from, report
+from engine import player, verify
+from engine.benchmark import OtherPlayer, clashes, games_of, learned_from, report
 from engine.gemini import GeminiError
 from engine.other_models import Cerebras, Claude
 
@@ -28,6 +28,18 @@ def test_only_the_model_name_changes():
         def ask(self, *args):
             return args
     assert OtherPlayer(Spy(), "other").ask("official", "s", "p", str, "low", "t") == ("other", "s", "p", str, "low", "t")
+
+
+def test_guesses_that_clash_with_the_board_are_counted():
+    assert clashes(ROOT, player.MODEL) == set()
+    assert clashes(ROOT, "claude-haiku-5-5") == {("round-2", "current_affairs_fan", "4D"), ("round-4", "entertainment_fan", "4D")}
+    assert "claude-haiku-5-5, 2 (-23% without)" in report(ROOT)
+
+
+def test_the_official_results_check_out(capsys, monkeypatch):
+    monkeypatch.chdir(ROOT)
+    verify.main()
+    assert "v5 reproduced" in capsys.readouterr().out
 
 
 PROMPT = "STORIES YOU READ\n\nlong news\n\nTHE BOARD: clues you have not tried yet\n\n1A (3 letters) ...  A clue"
