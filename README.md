@@ -39,10 +39,16 @@ seeing it.
 | Gemini 3.5 Flash-Lite (official) | 6.1 of 8 | 0.623 | 0.431 | 31% lower |
 | Gemini 3.1 Flash-Lite | 5.9 of 8 | 0.619 | 0.469 | 24% lower |
 | Claude Haiku 5.5 | 5.3 of 8 | 0.559 | 0.435 | 22% lower |
+| Qwen 3.8 27B | 4.8 of 8 | 0.519 | 0.417 | 20% lower |
 
-Qwen 3.8 27B is being added. **What this does not show:** the puzzles were made for the official
-player, so this tests whether the lessons are true for each player, not whether puzzles made for
-that player would hit the target. It is also only 15 games per player.
+**The lessons fit the player.** The creator learned that both Gemini models know a lot about
+stories they have not read, and that Claude and Qwen know much less. Its puzzles followed the
+official player: Qwen solved 6, 6 and 5 words in round 1, but only 3, 4 and 4 in round 5, once
+the creator had made the puzzles harder for Gemini.
+
+**What this does not show.** The puzzles were made for the official player, so this tests whether
+the lessons are true for each player, not whether puzzles made for that player would hit the
+target. It is also only 15 games per player, on the same five puzzles.
 
 ## Run it
 

@@ -1,0 +1,119 @@
+[
+  {
+    "persona": "sports_fan",
+    "attempts": [
+      {
+        "word": "2D",
+        "guess": "RENEGADES"
+      },
+      {
+        "word": "8A",
+        "guess": "ARSHDEEP"
+      },
+      {
+        "word": "6D",
+        "guess": "GALLE"
+      },
+      {
+        "word": "5D",
+        "guess": "VARMA"
+      },
+      {
+        "word": "7A",
+        "guess": "ANUPAMA"
+      },
+      {
+        "word": "3A",
+        "guess": "CONGRESS"
+      },
+      {
+        "word": "4D",
+        "guess": "AKALI"
+      },
+      {
+        "word": "1A",
+        "guess": "KARIMUL"
+      }
+    ],
+    "gave_up": false,
+    "words_solved": 8
+  },
+  {
+    "persona": "entertainment_fan",
+    "attempts": [
+      {
+        "word": "1A",
+        "guess": "KARIMUL"
+      },
+      {
+        "word": "5D",
+        "guess": "VARMA"
+      },
+      {
+        "word": "7A",
+        "guess": "ANUPAMA"
+      },
+      {
+        "word": "2D",
+        "guess": "RENEGADES"
+      },
+      {
+        "word": "3A",
+        "guess": "CONGRESS"
+      },
+      {
+        "word": "4D",
+        "guess": "AKALI"
+      },
+      {
+        "word": "8A",
+        "guess": "ARSHDEEP"
+      },
+      {
+        "word": "6D",
+        "guess": ""
+      }
+    ],
+    "gave_up": false,
+    "words_solved": 7
+  },
+  {
+    "persona": "current_affairs_fan",
+    "attempts": [
+      {
+        "word": "2D",
+        "guess": "RENEGADES"
+      },
+      {
+        "word": "3A",
+        "guess": "CONGRESS"
+      },
+      {
+        "word": "7A",
+        "guess": "ANUPAMA"
+      },
+      {
+        "word": "4D",
+        "guess": "AKALI"
+      },
+      {
+        "word": "5D",
+        "guess": "VARMA"
+      },
+      {
+        "word": "8A",
+        "guess": ""
+      },
+      {
+        "word": "1A",
+        "guess": "KARIMUL"
+      },
+      {
+        "word": "6D",
+        "guess": "GABBA"
+      }
+    ],
+    "gave_up": false,
+    "words_solved": 6
+  }
+]

@@ -1,0 +1,115 @@
+[
+  {
+    "persona": "sports_fan",
+    "attempts": [
+      {
+        "word": "3A",
+        "guess": "THARINDU"
+      },
+      {
+        "word": "3D",
+        "guess": "TUTIEROV"
+      },
+      {
+        "word": "7A",
+        "guess": "NIRA"
+      },
+      {
+        "word": "4D",
+        "guess": "DIFC"
+      },
+      {
+        "word": "5D",
+        "guess": "JAYA"
+      },
+      {
+        "word": "6A",
+        "guess": ""
+      },
+      {
+        "word": "2D",
+        "guess": ""
+      }
+    ],
+    "gave_up": true,
+    "words_solved": 3
+  },
+  {
+    "persona": "entertainment_fan",
+    "attempts": [
+      {
+        "word": "1D",
+        "guess": "MADHAVAN"
+      },
+      {
+        "word": "2D",
+        "guess": "SIDHARTH"
+      },
+      {
+        "word": "5D",
+        "guess": "ANIL"
+      },
+      {
+        "word": "6A",
+        "guess": "TARUN"
+      },
+      {
+        "word": "7A",
+        "guess": "PAUL"
+      },
+      {
+        "word": "3A",
+        "guess": "CHAMINDU"
+      },
+      {
+        "word": "4D",
+        "guess": ""
+      },
+      {
+        "word": "3D",
+        "guess": ""
+      }
+    ],
+    "gave_up": true,
+    "words_solved": 4
+  },
+  {
+    "persona": "current_affairs_fan",
+    "attempts": [
+      {
+        "word": "7A",
+        "guess": "NOEL"
+      },
+      {
+        "word": "4D",
+        "guess": "DIFC"
+      },
+      {
+        "word": "3A",
+        "guess": "THARINDU"
+      },
+      {
+        "word": "5D",
+        "guess": "ANIL"
+      },
+      {
+        "word": "6A",
+        "guess": "RAJAN"
+      },
+      {
+        "word": "3D",
+        "guess": ""
+      },
+      {
+        "word": "1D",
+        "guess": ""
+      },
+      {
+        "word": "2D",
+        "guess": ""
+      }
+    ],
+    "gave_up": false,
+    "words_solved": 4
+  }
+]
