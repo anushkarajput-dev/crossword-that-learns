@@ -210,7 +210,7 @@ def test_answers_are_saved_and_bad_ones_are_asked_again(api, monkeypatch):
         api.ask("m", "s", "p", Turn, "low", "another play")
 
 
-@pytest.mark.parametrize("status, code, error", [(429, "quota_exceeded", DailyLimit), (400, "invalid SECRET", GeminiError)])
+@pytest.mark.parametrize("status, code, error", [(429, "quota_exceeded", DailyLimit), (429, "too_many_requests: limit 500 requests per day", DailyLimit), (400, "invalid SECRET", GeminiError)])
 def test_limits_and_errors_are_clear_and_never_show_the_key(api, monkeypatch, status, code, error):
     def refuse(request, timeout):
         raise urllib.error.HTTPError("u", status, "x", {}, io.BytesIO(json.dumps({"error": {"code": code, "message": "m"}}).encode()))

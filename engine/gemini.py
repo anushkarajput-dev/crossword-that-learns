@@ -136,7 +136,7 @@ class Gemini:
                     return json.load(response)
             except urllib.error.HTTPError as error:
                 detail = self._detail(error)
-                if error.code == 429 and "quota_exceeded" in detail:
+                if error.code == 429 and ("quota_exceeded" in detail or "per day" in detail):
                     raise DailyLimit(f"{body['model']}: today's free requests are used up. Run the same command again after about 1:30 pm India time; finished work is saved.") from None
                 if error.code not in (408, 429, 500, 502, 503, 504) or attempt == 5:
                     raise GeminiError(f"Gemini answered {error.code}: {detail}") from None
