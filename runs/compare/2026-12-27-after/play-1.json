@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "compare-2026-12-27-after",
+  "news_date": "2026-12-27",
+  "grid": [
+    "#V#J####R",
+    "NAGAPUTTA",
+    "#M#G####F",
+    "#I#J####I",
+    "#K#I#N#N#",
+    "SANTHANAM",
+    "###P#T#I#",
+    "#THUSHARA",
+    "###R#####"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 2,
+      "answer": "VAMIKA",
+      "clue": "Kohli's daughter, travelling with Akaay, frightened during the Kabini getaway.",
+      "topic": "sports",
+      "source": {
+        "title": "'Calling it fandom doesn’t make it acceptable': Kohli slams unruly fans for mobbing his car during Kabini trip",
+        "url": "https://ianslive.in/calling-it-fandom-doesnt-make-it-acceptable-kohli-slams-unruly-fans-for-mobbing-his-car-during-kabini-trip--20261227123608",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 4,
+      "answer": "JAGJITPUR",
+      "clue": "Haridwar locality home to Madhu Sharma, designer of the winning Kumbh emblem.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "PM Modi highlights Haridwar woman's Kumbh logo design in 'Mann Ki Baat'",
+        "url": "https://ianslive.in/pm-modi-highlights-haridwar-womans-kumbh-logo-design-in-mann-ki-baat--20261227131215",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "RAFI",
+      "clue": "First name of Kazi, co-producer of Salman Khan's upcoming film Monster.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Actor Salman Khan's 'Monster' to release May 27, 2027; actor says...",
+        "url": "https://www.orissapost.com/actor-salman-khans-monster-to-release-may-27-2027-actor-says/",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 2,
+      "col": 1,
+      "answer": "NAGAPUTTA",
+      "clue": "Serpent anthill at Mopidevi temple where Chay and Sobhita first offered milk.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Naga Chaitanya and Sobhita Seek Divine Blessings at Mopidevi Temple",
+        "url": "https://www.deccanchronicle.com/entertainment/tollywood/naga-chaitanya-and-sobhita-seek-divine-blessings-at-mopidevi-temple-2017797",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 5,
+      "col": 6,
+      "answer": "NATH",
+      "clue": "Surname of Justice Vikram, set to succeed CJI Surya Kant in February 2027.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Year-ender 2026: From voter roll revision to nutrition labels, Supreme Court's major rulings",
+        "url": "https://www.orissapost.com/year-ender-2026-from-voter-roll-revision-to-nutrition-labels-scs-major-rulings/",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 8,
+      "answer": "NAIR",
+      "clue": "Surname of veteran Karnataka batter Karun, who batted alongside Nikin Jose.",
+      "topic": "sports",
+      "source": {
+        "title": "Nikin Jose smashes fifth century in six VHT innings as Midas touch continues",
+        "url": "https://ianslive.in/nikin-jose-smashes-fifth-century-in-six-vht-innings-as-midas-touch-continues--20261227181939",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 6,
+      "col": 1,
+      "answer": "SANTHANAM",
+      "clue": "Star whose film Love Bite crossed ₹20 crore India net on Day 9.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Love Bite Box Office Collection Day 9: Santhanam’s Film Crosses ₹20 Crore India Net, Sees 12% Drop",
+        "url": "https://www.filmibeat.com/tamil/news/2026/love-bite-box-office-collection-day-9-santhanam-film-crosses-20-crore-india-net-542415.html",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 2,
+      "answer": "THUSHARA",
+      "clue": "Sri Lankan quick Nuwan, left alongside Malinga after two injury pullouts in Pune.",
+      "topic": "sports",
+      "source": {
+        "title": "Chameera, Fernando ruled out of final T20I against India with injuries",
+        "url": "https://ianslive.in/chameera-fernando-ruled-out-of-final-t20i-against-india-with-injuries--20261227152840",
+        "published_date": "2026-12-27"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "8A",
+          "guess": "THUSHARA"
+        },
+        {
+          "word": "1D",
+          "guess": "VAMIKA"
+        },
+        {
+          "word": "6D",
+          "guess": "NAIR"
+        },
+        {
+          "word": "7A",
+          "guess": "SANTHANAM"
+        },
+        {
+          "word": "5D",
+          "guess": "NATH"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "RAFI"
+        },
+        {
+          "word": "7A",
+          "guess": "SANTHANAM"
+        },
+        {
+          "word": "1D",
+          "guess": "VAMIKA"
+        },
+        {
+          "word": "4A",
+          "guess": "NAGAPUTTA"
+        },
+        {
+          "word": "6D",
+          "guess": "NAIR"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": "THUSHARA"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "JAGJITPUR"
+        },
+        {
+          "word": "1D",
+          "guess": "VAMIKA"
+        },
+        {
+          "word": "5D",
+          "guess": "NATH"
+        },
+        {
+          "word": "6D",
+          "guess": "NAIR"
+        },
+        {
+          "word": "8A",
+          "guess": "THUSHARA"
+        },
+        {
+          "word": "7A",
+          "guess": "SANTHANAM"
+        },
+        {
+          "word": "3D",
+          "guess": "AZIZ"
+        },
+        {
+          "word": "4A",
+          "guess": "NAGAPUTTA"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ]
+}

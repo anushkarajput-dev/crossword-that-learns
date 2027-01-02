@@ -1,0 +1,119 @@
+[
+  {
+    "persona": "sports_fan",
+    "attempts": [
+      {
+        "word": "3D",
+        "guess": "PAKISTAN"
+      },
+      {
+        "word": "2D",
+        "guess": "BENGALURU"
+      },
+      {
+        "word": "1D",
+        "guess": "CULKIN"
+      },
+      {
+        "word": "8A",
+        "guess": "ONKAR"
+      },
+      {
+        "word": "5A",
+        "guess": "TELANGANA"
+      },
+      {
+        "word": "7D",
+        "guess": "BNS"
+      },
+      {
+        "word": "4D",
+        "guess": ""
+      },
+      {
+        "word": "6A",
+        "guess": ""
+      }
+    ],
+    "gave_up": false,
+    "words_solved": 6
+  },
+  {
+    "persona": "entertainment_fan",
+    "attempts": [
+      {
+        "word": "1D",
+        "guess": "CULKIN"
+      },
+      {
+        "word": "4D",
+        "guess": "RAGHAV"
+      },
+      {
+        "word": "2D",
+        "guess": "BENGALURU"
+      },
+      {
+        "word": "3D",
+        "guess": "PAKISTAN"
+      },
+      {
+        "word": "5A",
+        "guess": "TELANGANA"
+      },
+      {
+        "word": "6A",
+        "guess": "SHIBASISH"
+      },
+      {
+        "word": "8A",
+        "guess": ""
+      },
+      {
+        "word": "7D",
+        "guess": "IPC"
+      }
+    ],
+    "gave_up": false,
+    "words_solved": 6
+  },
+  {
+    "persona": "current_affairs_fan",
+    "attempts": [
+      {
+        "word": "5A",
+        "guess": "TELANGANA"
+      },
+      {
+        "word": "3D",
+        "guess": "PAKISTAN"
+      },
+      {
+        "word": "1D",
+        "guess": "CULKIN"
+      },
+      {
+        "word": "2D",
+        "guess": "BENGALURU"
+      },
+      {
+        "word": "7D",
+        "guess": "BNS"
+      },
+      {
+        "word": "8A",
+        "guess": "ANKUR"
+      },
+      {
+        "word": "4D",
+        "guess": "GAURAV"
+      },
+      {
+        "word": "6A",
+        "guess": ""
+      }
+    ],
+    "gave_up": false,
+    "words_solved": 5
+  }
+]

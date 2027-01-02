@@ -1,0 +1,119 @@
+[
+  {
+    "persona": "sports_fan",
+    "attempts": [
+      {
+        "word": "1D",
+        "guess": "MCG"
+      },
+      {
+        "word": "5A",
+        "guess": "NAGARJUNA"
+      },
+      {
+        "word": "4D",
+        "guess": "NAVARRO"
+      },
+      {
+        "word": "3D",
+        "guess": ""
+      },
+      {
+        "word": "7A",
+        "guess": "AIIMS"
+      },
+      {
+        "word": "8A",
+        "guess": "ADITYA"
+      },
+      {
+        "word": "2D",
+        "guess": ""
+      },
+      {
+        "word": "6D",
+        "guess": ""
+      }
+    ],
+    "gave_up": false,
+    "words_solved": 5
+  },
+  {
+    "persona": "entertainment_fan",
+    "attempts": [
+      {
+        "word": "5A",
+        "guess": "NAGARJUNA"
+      },
+      {
+        "word": "7A",
+        "guess": "AIIMS"
+      },
+      {
+        "word": "6D",
+        "guess": "ARISHFA"
+      },
+      {
+        "word": "8A",
+        "guess": "ADITYA"
+      },
+      {
+        "word": "1D",
+        "guess": "MCG"
+      },
+      {
+        "word": "4D",
+        "guess": "MARTINS"
+      },
+      {
+        "word": "2D",
+        "guess": ""
+      },
+      {
+        "word": "3D",
+        "guess": ""
+      }
+    ],
+    "gave_up": false,
+    "words_solved": 5
+  },
+  {
+    "persona": "current_affairs_fan",
+    "attempts": [
+      {
+        "word": "7A",
+        "guess": "AIIMS"
+      },
+      {
+        "word": "5A",
+        "guess": "NAGARJUNA"
+      },
+      {
+        "word": "3D",
+        "guess": "RUPERT"
+      },
+      {
+        "word": "2D",
+        "guess": "CRESCENT"
+      },
+      {
+        "word": "1D",
+        "guess": "MCG"
+      },
+      {
+        "word": "8A",
+        "guess": "ADITYA"
+      },
+      {
+        "word": "4D",
+        "guess": "ARAGUES"
+      },
+      {
+        "word": "6D",
+        "guess": ""
+      }
+    ],
+    "gave_up": false,
+    "words_solved": 6
+  }
+]

@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "compare-2026-12-27-before",
+  "news_date": "2026-12-27",
+  "grid": [
+    "J#M#MODI#",
+    "A#A#I###A",
+    "G#D#R#Y#N",
+    "J#H#A#E#D",
+    "I#U#B#R#R",
+    "T#R#A#N#E",
+    "PRIVILEGE",
+    "U#####N#V",
+    "R##VAMIKA"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "answer": "JAGJITPUR",
+      "clue": "Haridwar locality home to Madhu Sharma, winner of the Kumbh logo contest",
+      "topic": "current_affairs",
+      "source": {
+        "title": "PM Modi highlights Haridwar woman's Kumbh logo design in 'Mann Ki Baat'",
+        "url": "https://ianslive.in/pm-modi-highlights-haridwar-womans-kumbh-logo-design-in-mann-ki-baat--20261227131215",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "MADHURI",
+      "clue": "Dixit, whose sons Arin and Ryan shun film glamour, per Subhash Ghai",
+      "topic": "entertainment",
+      "source": {
+        "title": "Subhash Ghai says Madhuri Dixit’s sons Arin and Ryan are not allured by film industry glamour",
+        "url": "https://ianslive.in/subhash-ghai-says-madhuri-dixits-sons-arin-and-ryan-are-not-allured-by-film-industry-glamour--20261227111803",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 1,
+      "col": 5,
+      "answer": "MODI",
+      "clue": "Narendra ___ Stadium, Ahmedabad venue for Gujarat Premier League's launch hailed by Bumrah",
+      "topic": "sports",
+      "source": {
+        "title": "Bumrah hails launch of the Gujarat Premier League a 'wonderful opportunity for local players'",
+        "url": "https://ianslive.in/bumrah-hails-launch-of-the-gujarat-premier-league-a-wonderful-opportunity-for-local-players--20261227121447",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "MIRABAI",
+      "clue": "Weightlifter Chanu who won India's historic Asian Games silver in 2026",
+      "topic": "sports",
+      "source": {
+        "title": "IANS Year Ender: Mirabai’s historic Asiad silver, Gyaneshwari’s rise headline eventful year for Indian weightlifting",
+        "url": "https://ianslive.in/ians-year-ender-mirabais-historic-asiad-silver-gyaneshwaris-rise-headline-eventful-year-for-indian-weightlifting--20261227113149",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 2,
+      "col": 9,
+      "answer": "ANDREEVA",
+      "clue": "Russian tennis star who beat Sabalenka in straight sets at The Six event",
+      "topic": "sports",
+      "source": {
+        "title": "Andreeva beats Sabalenka in straight sets to win The Six event",
+        "url": "https://ianslive.in/andreeva-beats-sabalenka-in-straight-sets-to-win-the-six-event--20261227162330",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 3,
+      "col": 7,
+      "answer": "YERNENI",
+      "clue": "Producer who shares a first name with Polishetty in the NP6 video",
+      "topic": "entertainment",
+      "source": {
+        "title": "Naveen Polishetty Announces his Next Film with Mythri Movie Makers",
+        "url": "https://www.deccanchronicle.com/entertainment/tollywood/naveen-polishetty-announces-his-next-film-with-mythri-movie-makers-2017803",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "PRIVILEGE",
+      "clue": "What Sona Mohapatra questioned alongside celebrity wisdom and feminism on Instagram",
+      "topic": "current_affairs",
+      "source": {
+        "title": "'When did celebrity become a qualification for wisdom?': Sona Mohapatra",
+        "url": "https://www.orissapost.com/when-did-celebrity-become-a-qualification-for-wisdom-sona-mohapatra/",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 4,
+      "answer": "VAMIKA",
+      "clue": "Akaay's sister, frightened when unruly fans mobbed her parents' car near Kabini",
+      "topic": "sports",
+      "source": {
+        "title": "'Calling it fandom doesn’t make it acceptable': Kohli slams unruly fans for mobbing his car during Kabini trip",
+        "url": "https://ianslive.in/calling-it-fandom-doesnt-make-it-acceptable-kohli-slams-unruly-fans-for-mobbing-his-car-during-kabini-trip--20261227123608",
+        "published_date": "2026-12-27"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "MODI"
+        },
+        {
+          "word": "7A",
+          "guess": "VAMIKA"
+        },
+        {
+          "word": "3D",
+          "guess": "MIRABAI"
+        },
+        {
+          "word": "2D",
+          "guess": "MADHURI"
+        },
+        {
+          "word": "4D",
+          "guess": "ANDREEVA"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "MADHURI"
+        },
+        {
+          "word": "3A",
+          "guess": "MODI"
+        },
+        {
+          "word": "3D",
+          "guess": "MIRABAI"
+        },
+        {
+          "word": "4D",
+          "guess": "ANDREEVA"
+        },
+        {
+          "word": "7A",
+          "guess": "VAMIKA"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "JAGJITPUR"
+        },
+        {
+          "word": "7A",
+          "guess": "VAMIKA"
+        },
+        {
+          "word": "3A",
+          "guess": "MODI"
+        },
+        {
+          "word": "2D",
+          "guess": "MADHURI"
+        },
+        {
+          "word": "3D",
+          "guess": "MIRABAI"
+        },
+        {
+          "word": "4D",
+          "guess": "ANDREEVA"
+        },
+        {
+          "word": "6A",
+          "guess": "PRIVILEGE"
+        },
+        {
+          "word": "5D",
+          "guess": "YERNENI"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    }
+  ]
+}

@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "compare-2026-12-28-before",
+  "news_date": "2026-12-28",
+  "grid": [
+    "KARIMUL##",
+    "##E######",
+    "CONGRESS#",
+    "##E#####A",
+    "V#G###G#K",
+    "A#ANUPAMA",
+    "R#D###L#L",
+    "M#E###L#I",
+    "ARSHDEEP#"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "answer": "KARIMUL",
+      "clue": "___ Haque, North Bengal Padma Shri awardee whose 1995 tragedy inspired a lifeline",
+      "topic": "entertainment",
+      "source": {
+        "title": "Bike Ambulance Dada Day 4 Collection: Dev's Film Gets Weekend Boost; But Did It Outshine King?",
+        "url": "https://www.filmibeat.com/bollywood/box-office/2026/bike-ambulance-dada-day-4-collection-dev-film-gets-weekend-boost-but-did-it-outshine-king-542521.html",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "RENEGADES",
+      "clue": "Melbourne ___: BBL team likely to be purchased by an IPL club",
+      "topic": "sports",
+      "source": {
+        "title": "IPL club 'highly likely' to purchase Melbourne Renegades as sale efforts pick up momentum",
+        "url": "https://ianslive.in/ipl-club-highly-likely-to-purchase-melbourne-renegades-as-sale-efforts-pick-up-momentum--20261228145718",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "CONGRESS",
+      "clue": "Party leading the INDIA bloc hit hard by a December political reversal",
+      "topic": "current_affairs",
+      "source": {
+        "title": "IANS Year Ender: Two voting patterns and a political reversal that hit INDIA bloc hard!",
+        "url": "https://ianslive.in/ians-year-ender-two-voting-patterns-and-a-political-reversal-that-hit-india-bloc-hard--20261228104653",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 9,
+      "answer": "AKALI",
+      "clue": "___ Dal Waris Punjab De plans Supreme Court move over Amritpal Singh parole",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Amritpal Singh parole: Waris Punjab De to move Supreme Court after High Court order, says Ayali",
+        "url": "https://www.tribuneindia.com/news/ludhiana/amritpal-singh-parole-waris-punjab-de-to-move-supreme-court-after-high-court-order-says-ayali/",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 5,
+      "col": 1,
+      "answer": "VARMA",
+      "clue": "Ram Gopal ___, who coined 'GreedFear' to explain why filmmakers make dumb films",
+      "topic": "entertainment",
+      "source": {
+        "title": "RGV coins ‘GreedFear’ to explain why filmmakers make dumb films",
+        "url": "https://ianslive.in/rgv-coins-greedfear-to-explain-why-filmmakers-make-dumb-films--20261228111527",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 7,
+      "answer": "GALLE",
+      "clue": "Test venue where spinner Todd Murphy last played before his MCG return",
+      "topic": "sports",
+      "source": {
+        "title": "Todd Murphy's family says it was \"surreal\" seeing spinner pick wickets at MCG on return",
+        "url": "https://ianslive.in/todd-murphys-family-says-it-was-surreal-seeing-spinner-pick-wickets-at-mcg-on-return--20261228181424",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 6,
+      "col": 3,
+      "answer": "ANUPAMA",
+      "clue": "Actress ___ Parameswaran takes a break to chill out with friends",
+      "topic": "entertainment",
+      "source": {
+        "title": "Anupama Parameswaran Chills Out With Friends",
+        "url": "https://www.deccanchronicle.com/entertainment/tollywood/anupama-parameswaran-chills-out-with-friends-2018002",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "ARSHDEEP",
+      "clue": "Pacer ___ Singh moved to Mumbai Indians in the Hardik Pandya IPL trade",
+      "topic": "sports",
+      "source": {
+        "title": "Will Hardik Pandya Prove His 10-Over Fitness in Time for IPL 2027?",
+        "url": "https://www.heraldgoa.in/goa/will-hardik-pandya-prove-his-10-over-fitness-in-time-for-ipl-2027/500377/",
+        "published_date": "2026-12-28"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "RENEGADES"
+        },
+        {
+          "word": "8A",
+          "guess": "ARSHDEEP"
+        },
+        {
+          "word": "5D",
+          "guess": "VARMA"
+        },
+        {
+          "word": "3A",
+          "guess": "CONGRESS"
+        },
+        {
+          "word": "7A",
+          "guess": "ANUPAMA"
+        },
+        {
+          "word": "6D",
+          "guess": "GALLE"
+        },
+        {
+          "word": "4D",
+          "guess": "AKALI"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "5D",
+          "guess": "VARMA"
+        },
+        {
+          "word": "1A",
+          "guess": "KARIMUL"
+        },
+        {
+          "word": "7A",
+          "guess": "ANUPAMA"
+        },
+        {
+          "word": "2D",
+          "guess": "RENEGADES"
+        },
+        {
+          "word": "4D",
+          "guess": "AKALI"
+        },
+        {
+          "word": "3A",
+          "guess": "CONGRESS"
+        },
+        {
+          "word": "6D",
+          "guess": "GABBA"
+        },
+        {
+          "word": "8A",
+          "guess": "ARSHDEEP"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "AKALI"
+        },
+        {
+          "word": "3A",
+          "guess": "CONGRESS"
+        },
+        {
+          "word": "2D",
+          "guess": "RENEGADES"
+        },
+        {
+          "word": "5D",
+          "guess": "VARMA"
+        },
+        {
+          "word": "7A",
+          "guess": "ANUPAMA"
+        },
+        {
+          "word": "8A",
+          "guess": "ARSHDEEP"
+        },
+        {
+          "word": "6D",
+          "guess": "GALLE"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ]
+}

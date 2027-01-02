@@ -1,0 +1,119 @@
+[
+  {
+    "persona": "sports_fan",
+    "attempts": [
+      {
+        "word": "3D",
+        "guess": "MIRABAI"
+      },
+      {
+        "word": "4D",
+        "guess": "ANDREEVA"
+      },
+      {
+        "word": "3A",
+        "guess": "MODI"
+      },
+      {
+        "word": "7A",
+        "guess": "VAMIKA"
+      },
+      {
+        "word": "2D",
+        "guess": "MADHURI"
+      },
+      {
+        "word": "5D",
+        "guess": ""
+      },
+      {
+        "word": "6A",
+        "guess": ""
+      },
+      {
+        "word": "1D",
+        "guess": ""
+      }
+    ],
+    "gave_up": true,
+    "words_solved": 5
+  },
+  {
+    "persona": "entertainment_fan",
+    "attempts": [
+      {
+        "word": "3A",
+        "guess": "WHAT"
+      },
+      {
+        "word": "2D",
+        "guess": "MADHURI"
+      },
+      {
+        "word": "3D",
+        "guess": "MIRABAI"
+      },
+      {
+        "word": "4D",
+        "guess": "ANDREEVA"
+      },
+      {
+        "word": "7A",
+        "guess": "ANANYA"
+      },
+      {
+        "word": "5D",
+        "guess": ""
+      },
+      {
+        "word": "1D",
+        "guess": ""
+      },
+      {
+        "word": "6A",
+        "guess": "PRIVILEGE"
+      }
+    ],
+    "gave_up": false,
+    "words_solved": 4
+  },
+  {
+    "persona": "current_affairs_fan",
+    "attempts": [
+      {
+        "word": "3A",
+        "guess": "NARE"
+      },
+      {
+        "word": "6A",
+        "guess": "PRIVILEGE"
+      },
+      {
+        "word": "4D",
+        "guess": "ANDREEVA"
+      },
+      {
+        "word": "3D",
+        "guess": "MIRABAI"
+      },
+      {
+        "word": "7A",
+        "guess": "CHILDA"
+      },
+      {
+        "word": "2D",
+        "guess": "MADHURI"
+      },
+      {
+        "word": "1D",
+        "guess": "JAGJITPUR"
+      },
+      {
+        "word": "5D",
+        "guess": ""
+      }
+    ],
+    "gave_up": false,
+    "words_solved": 5
+  }
+]

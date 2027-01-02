@@ -1,0 +1,119 @@
+[
+  {
+    "persona": "sports_fan",
+    "attempts": [
+      {
+        "word": "1D",
+        "guess": "TILAK"
+      },
+      {
+        "word": "6D",
+        "guess": "MANE"
+      },
+      {
+        "word": "4D",
+        "guess": "JIOSTAR"
+      },
+      {
+        "word": "7A",
+        "guess": "KALINGA"
+      },
+      {
+        "word": "3A",
+        "guess": "LIGNITE"
+      },
+      {
+        "word": "5A",
+        "guess": "ALEXA"
+      },
+      {
+        "word": "8A",
+        "guess": "MUTED"
+      },
+      {
+        "word": "2D",
+        "guess": ""
+      }
+    ],
+    "gave_up": true,
+    "words_solved": 5
+  },
+  {
+    "persona": "entertainment_fan",
+    "attempts": [
+      {
+        "word": "5A",
+        "guess": "MEERA"
+      },
+      {
+        "word": "8A",
+        "guess": "MAHEK"
+      },
+      {
+        "word": "6D",
+        "guess": "MANE"
+      },
+      {
+        "word": "1D",
+        "guess": "TILAK"
+      },
+      {
+        "word": "7A",
+        "guess": "KALINGA"
+      },
+      {
+        "word": "3A",
+        "guess": "LIGNITE"
+      },
+      {
+        "word": "4D",
+        "guess": "CHANNEL"
+      },
+      {
+        "word": "2D",
+        "guess": ""
+      }
+    ],
+    "gave_up": false,
+    "words_solved": 6
+  },
+  {
+    "persona": "current_affairs_fan",
+    "attempts": [
+      {
+        "word": "3A",
+        "guess": "LIGNITE"
+      },
+      {
+        "word": "6D",
+        "guess": "MANE"
+      },
+      {
+        "word": "2D",
+        "guess": "KEYSTONE"
+      },
+      {
+        "word": "5A",
+        "guess": "SHIVA"
+      },
+      {
+        "word": "1D",
+        "guess": "TILAK"
+      },
+      {
+        "word": "4D",
+        "guess": "CHANNEL"
+      },
+      {
+        "word": "8A",
+        "guess": "ANGER"
+      },
+      {
+        "word": "7A",
+        "guess": "KALINGA"
+      }
+    ],
+    "gave_up": false,
+    "words_solved": 5
+  }
+]

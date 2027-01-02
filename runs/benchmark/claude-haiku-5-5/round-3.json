@@ -1,0 +1,119 @@
+[
+  {
+    "persona": "sports_fan",
+    "attempts": [
+      {
+        "word": "5A",
+        "guess": "PANGHAL"
+      },
+      {
+        "word": "4D",
+        "guess": "TAJ"
+      },
+      {
+        "word": "4A",
+        "guess": "TATA"
+      },
+      {
+        "word": "3D",
+        "guess": "ANIL"
+      },
+      {
+        "word": "6A",
+        "guess": "FERGUSON"
+      },
+      {
+        "word": "1A",
+        "guess": "TARIGAMI"
+      },
+      {
+        "word": "2D",
+        "guess": "RITUPARNA"
+      },
+      {
+        "word": "7A",
+        "guess": ""
+      }
+    ],
+    "gave_up": false,
+    "words_solved": 7
+  },
+  {
+    "persona": "entertainment_fan",
+    "attempts": [
+      {
+        "word": "6A",
+        "guess": "FERGUSON"
+      },
+      {
+        "word": "3D",
+        "guess": "ANIL"
+      },
+      {
+        "word": "2D",
+        "guess": "RITUPARNA"
+      },
+      {
+        "word": "5A",
+        "guess": "PANGHAL"
+      },
+      {
+        "word": "4D",
+        "guess": "TAJ"
+      },
+      {
+        "word": "4A",
+        "guess": "TATA"
+      },
+      {
+        "word": "7A",
+        "guess": ""
+      },
+      {
+        "word": "1A",
+        "guess": ""
+      }
+    ],
+    "gave_up": false,
+    "words_solved": 6
+  },
+  {
+    "persona": "current_affairs_fan",
+    "attempts": [
+      {
+        "word": "4A",
+        "guess": "TATA"
+      },
+      {
+        "word": "1A",
+        "guess": "TARIGAMI"
+      },
+      {
+        "word": "7A",
+        "guess": "LAJWANTI"
+      },
+      {
+        "word": "5A",
+        "guess": "PANGHAL"
+      },
+      {
+        "word": "3D",
+        "guess": "ANIL"
+      },
+      {
+        "word": "4D",
+        "guess": "TAJ"
+      },
+      {
+        "word": "6A",
+        "guess": ""
+      },
+      {
+        "word": "2D",
+        "guess": ""
+      }
+    ],
+    "gave_up": false,
+    "words_solved": 6
+  }
+]

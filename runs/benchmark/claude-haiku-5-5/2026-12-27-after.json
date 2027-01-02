@@ -1,0 +1,119 @@
+[
+  {
+    "persona": "sports_fan",
+    "attempts": [
+      {
+        "word": "8A",
+        "guess": "THUSHARA"
+      },
+      {
+        "word": "6D",
+        "guess": "NAIR"
+      },
+      {
+        "word": "1D",
+        "guess": "VAMIKA"
+      },
+      {
+        "word": "5D",
+        "guess": "NATH"
+      },
+      {
+        "word": "7A",
+        "guess": "SANTHANAM"
+      },
+      {
+        "word": "4A",
+        "guess": ""
+      },
+      {
+        "word": "3D",
+        "guess": "KAZI"
+      },
+      {
+        "word": "2D",
+        "guess": ""
+      }
+    ],
+    "gave_up": true,
+    "words_solved": 5
+  },
+  {
+    "persona": "entertainment_fan",
+    "attempts": [
+      {
+        "word": "7A",
+        "guess": "SANTHANAM"
+      },
+      {
+        "word": "3D",
+        "guess": "RAFI"
+      },
+      {
+        "word": "4A",
+        "guess": "NAGAPUTTA"
+      },
+      {
+        "word": "1D",
+        "guess": "VAMIKA"
+      },
+      {
+        "word": "6D",
+        "guess": "NAIR"
+      },
+      {
+        "word": "8A",
+        "guess": ""
+      },
+      {
+        "word": "5D",
+        "guess": "NATH"
+      },
+      {
+        "word": "2D",
+        "guess": ""
+      }
+    ],
+    "gave_up": false,
+    "words_solved": 6
+  },
+  {
+    "persona": "current_affairs_fan",
+    "attempts": [
+      {
+        "word": "5D",
+        "guess": "NATH"
+      },
+      {
+        "word": "1D",
+        "guess": "VAMIKA"
+      },
+      {
+        "word": "8A",
+        "guess": "THUSHARA"
+      },
+      {
+        "word": "6D",
+        "guess": "NAIR"
+      },
+      {
+        "word": "7A",
+        "guess": "SANTHANAM"
+      },
+      {
+        "word": "4A",
+        "guess": ""
+      },
+      {
+        "word": "2D",
+        "guess": "JAGJITPUR"
+      },
+      {
+        "word": "3D",
+        "guess": ""
+      }
+    ],
+    "gave_up": false,
+    "words_solved": 6
+  }
+]

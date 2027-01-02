@@ -5,16 +5,44 @@ reader personas (a sports fan, an entertainment fan and a current affairs fan) p
 creator studies how they played and adjusts itself, aiming for each persona to solve 5 or 6
 of the 8 words: not too easy, not too hard.
 
-- **What it learned, round by round:** `improvement-log.md`, written by the code
-- **Is the improvement real?** `runs/compare/report.md`, the creator before and after learning on the same unseen days
-- **The puzzles:** `finals/`
+**Play the puzzles:** https://anushkarajput-dev.github.io/crossword-that-learns/
+
+## Results so far
+
+| Learning round | Sports fan | Entertainment fan | Current affairs fan | On target (5 or 6) |
+|---|---|---|---|---|
+| 1, before any learning | 8 | **6** | 7 | 1 of 3 |
+| 2 | **5** | **6** | 7 | 2 of 3 |
+| 3 | **6** | 7 | 8 | 1 of 3 |
+| 4 | **6** | 4 | **5** | 2 of 3 |
+| 5 | **6** | **5** | **5** | 3 of 3 |
+
+Every round uses different news, so this alone does not prove improvement. The fair test gives
+the creator before and after learning the same four unseen days. It is running now and will be
+in `runs/compare/report.md` on 3 January 2027, with the third final puzzle.
+
+- **What it learned, round by round:** [improvement-log.md](improvement-log.md), written by the code
+- **The puzzles:** [finals/](finals)
+- **Does it work for other AI players?** [runs/benchmark/report.md](runs/benchmark/report.md), and below
 - **The first attempt, which fell short, and why:** [runs/attempt-1](runs/attempt-1/README.md)
 - **How it works:** [docs/architecture.md](docs/architecture.md)
 
-**Play the puzzles:** https://anushkarajput-dev.github.io/crossword-that-learns/
+## Does the learning work for other AI players?
 
-**Status, 2 January 2027:** the five learning rounds and two of the three final puzzles are
-done. The third final and the before-and-after report are added on 3 January.
+An extra test, separate from the official run. Other AI models played the same five puzzles with
+the same prompt, news and rules. For each one the learner started again from the same first
+guesses, learned from that player alone, and had to predict every guess in rounds 2 to 5 before
+seeing it.
+
+| Player | Average solved | Prediction error, untrained | After learning | Change |
+|---|---|---|---|---|
+| Gemini 3.5 Flash-Lite (official) | 6.1 of 8 | 0.623 | 0.431 | 31% lower |
+| Gemini 3.1 Flash-Lite | 5.9 of 8 | 0.619 | 0.469 | 24% lower |
+| Claude Haiku 5.5 | 5.3 of 8 | 0.559 | 0.435 | 22% lower |
+
+Qwen 3.8 27B is being added. **What this does not show:** the puzzles were made for the official
+player, so this tests whether the lessons are true for each player, not whether puzzles made for
+that player would hit the target. It is also only 15 games per player.
 
 ## Run it
 
@@ -69,6 +97,14 @@ Article text belongs to its publishers. It stays in `data/raw/` on the computer 
 and is never committed. `data/manifests/` holds the headlines, links, times and a hash of each
 text. GDELT carries little sport, so the sports fan
 often has fewer stories than the other two.
+
+## Run the extra test
+
+```
+uv run python -m engine.benchmark gemini-3.1-flash-lite
+uv run --with anthropic python -m engine.benchmark claude-haiku-5-5     # needs CLAUDE_API_KEY in .env
+uv run python -m engine.benchmark --learning-only qwen-3.8-27b          # needs CEREBRAS_API_KEY in .env
+```
 
 ## Tests
 
