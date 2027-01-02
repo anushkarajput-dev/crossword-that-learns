@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-3",
+  "news_date": "2026-12-23",
+  "grid": [
+    "TARIGAMI#",
+    "##I#####A",
+    "TATA####N",
+    "A#U#####I",
+    "J#PANGHAL",
+    "##A######",
+    "FERGUSON#",
+    "##N######",
+    "#LAJWANTI"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "answer": "TARIGAMI",
+      "clue": "Kulgam CPI(M) MLA MY ___ who urged an expert panel on AISHE data.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "J-K leaders seek probe into 33.5% decline in Muslim student enrolment",
+        "url": "https://www.tribuneindia.com/news/j-k/j-k-leaders-seek-probe-into-33-5-decline-in-muslim-student-enrolment/",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "RITUPARNA",
+      "clue": "___ Sen Gupta, co-star of Sharib Hashmi in the upcoming film Saadhvi.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Sharib Hashmi: Sharing Screen Space With Salman Khan Was a Dream Come True",
+        "url": "https://www.deccanchronicle.com/entertainment/sharib-hashmi-sharing-screen-space-with-salman-khan-was-a-dream-come-true-2016771",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 9,
+      "answer": "ANIL",
+      "clue": "___ Kapoor, co-star in SRK's King that topped Jawan and Pathaan advance sales.",
+      "topic": "entertainment",
+      "source": {
+        "title": "King USA Premiere Advance Sales (Final): SRK's Film Beats Jawan And Pathaan, Creates THIS Record",
+        "url": "https://www.filmibeat.com/bollywood/box-office/2026/king-usa-premiere-advance-sales-final-srks-film-beats-jawan-and-pathaan-to-create-this-record-542119.html",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "TATA",
+      "clue": "___ Advanced Systems, running the Morocco defence manufacturing plant backing Army Chief talks.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Army Chief in Morocco to deepen defence ties, push joint training and manufacturing",
+        "url": "https://www.tribuneindia.com/news/india/army-chief-in-morocco-to-deepen-defence-ties-push-joint-training-and-manufacturing/",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 1,
+      "answer": "TAJ",
+      "clue": "___ Mahal, New Delhi hotel hosting a tribute ten years after Deepa Malik's medal.",
+      "topic": "sports",
+      "source": {
+        "title": "Rio to Rise celebrates a decade of India's Paralympic milestones",
+        "url": "https://ianslive.in/rio-to-rise-celebrates-a-decade-of-indias-paralympic-milestones--20261223224903",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 3,
+      "answer": "PANGHAL",
+      "clue": "Antim ___, Rs 50 lakh Haryana Thunders captain fresh off Varanasi 55kg gold.",
+      "topic": "sports",
+      "source": {
+        "title": "PWL Season 6: Olympic medallist Aman, Asian Games champion Sujeet among six captains",
+        "url": "https://ianslive.in/pwl-season-6-olympic-medallist-aman-asian-games-champion-sujeet-among-six-captains--20261223141805",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "FERGUSON",
+      "clue": "Rebecca ___, cast in the IMAX-exclusive sequel eyeing Rs 60-70 crore in India.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Dune Part 3 Box Office: Timothée Chalamet's film collects Rs 3 crore on Tuesday, grosses Rs 32 crore in 5 days",
+        "url": "https://www.pinkvilla.com/entertainment/box-office/dune-part-3-box-office-timothee-chalamets-film-collects-rs-3-crore-on-tuesday-grosses-rs-32-crore-in-5-days-1407088",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 2,
+      "answer": "LAJWANTI",
+      "clue": "___ Jha, Bihar's new BJP women's wing vice president under chief Nitin Nabin.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Odisha's Rashimayee Pattanaik named BJP Mahila Morcha vice president",
+        "url": "https://www.orissapost.com/odishas-rashimayee-pattanaik-named-bjp-mahila-morcha-vice-president/",
+        "published_date": "2026-12-23"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "PANGHAL"
+        },
+        {
+          "word": "4D",
+          "guess": "TAJ"
+        },
+        {
+          "word": "7A",
+          "guess": "RASHIMAY"
+        },
+        {
+          "word": "4A",
+          "guess": "TATA"
+        },
+        {
+          "word": "3D",
+          "guess": "ANIL"
+        },
+        {
+          "word": "1A",
+          "guess": "TARIGAMI"
+        },
+        {
+          "word": "6A",
+          "guess": "FERGUSON"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "FERGUSON"
+        },
+        {
+          "word": "3D",
+          "guess": "ANIL"
+        },
+        {
+          "word": "2D",
+          "guess": "RITUPARNA"
+        },
+        {
+          "word": "1A",
+          "guess": "TARIGAMI"
+        },
+        {
+          "word": "5A",
+          "guess": "PANGHAL"
+        },
+        {
+          "word": "4A",
+          "guess": "TATA"
+        },
+        {
+          "word": "4D",
+          "guess": "TAJ"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": "TATA"
+        },
+        {
+          "word": "1A",
+          "guess": "TARIGAMI"
+        },
+        {
+          "word": "7A",
+          "guess": "LAJWANTI"
+        },
+        {
+          "word": "5A",
+          "guess": "PANGHAL"
+        },
+        {
+          "word": "6A",
+          "guess": "FERGUSON"
+        },
+        {
+          "word": "4D",
+          "guess": "TAJ"
+        },
+        {
+          "word": "3D",
+          "guess": "ANIL"
+        },
+        {
+          "word": "2D",
+          "guess": "RITUPARNA"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    }
+  ]
+}

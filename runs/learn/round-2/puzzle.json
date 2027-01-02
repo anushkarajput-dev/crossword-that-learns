@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-2",
+  "news_date": "2026-12-22",
+  "grid": [
+    "##M######",
+    "##C#C#R#N",
+    "NAGARJUNA",
+    "#R##E#P#V",
+    "AIIMS#E#A",
+    "#S##C#R#R",
+    "#H##E#T#R",
+    "#F##N###O",
+    "#ADITYA##"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "MCG",
+      "clue": "Cricket venue planning a five-day Boxing Day pitch with 6-8 mm of grass",
+      "topic": "sports",
+      "source": {
+        "title": "'2024 India clash is our template': MCG curator reveals pitch plans for Boxing Day Test",
+        "url": "https://ianslive.in/2024-india-clash-is-our-template-mcg-curator-reveals-pitch-plans-for-boxing-day-test--20261222123430",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 5,
+      "answer": "CRESCENT",
+      "clue": "___ Island, the Intel chip pitched to replace Nvidia's RTX Pro 5500",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Intel Wins Major China AI Chip Commitments As Nvidia Falters",
+        "url": "https://www.deccanchronicle.com/technology/intel-wins-major-china-ai-chip-commitments-as-nvidia-falters-2016413",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 7,
+      "answer": "RUPERT",
+      "clue": "Dr. Emmanuel ___, the long-serving Narayana Hrudayalaya CEO assuming extra responsibilities",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Narayana Hrudayalaya shares: Brokerage retains 'Buy', raises target price",
+        "url": "https://www.businesstoday.in/markets/stocks/story/narayana-hrudayalaya-shares-brokerage-retains-buy-raises-target-price-574952-2026-12-22",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 2,
+      "col": 9,
+      "answer": "NAVARRO",
+      "clue": "Robert ___, who beat three defenders to equalize for 10-man Athletic Bilbao",
+      "topic": "sports",
+      "source": {
+        "title": "Athletic fights back with nine men to beat Betis in La Liga",
+        "url": "https://ianslive.in/athletic-fights-back-with-nine-men-to-beat-betis-in-la-liga--20261222083122",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "NAGARJUNA",
+      "clue": "Bigg Boss Telugu 10 host who saw Mukesh Gowda win Rs 40 lakh",
+      "topic": "entertainment",
+      "source": {
+        "title": "Bigg Boss Telugu 10 Winner: Mukesh Gowda wins Rs. 40 lakh on Nagarjuna hosted show; Invites Thrigun to lift trophy",
+        "url": "https://www.pinkvilla.com/entertainment/south/bigg-boss-telugu-10-winner-mukesh-gowda-wins-rs-40-lakh-on-nagarjuna-hosted-show-invites-thrigun-to-lift-trophy-1407073",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 3,
+      "col": 2,
+      "answer": "ARISHFA",
+      "clue": "___ Khan reached the top five alongside Gullu on Bigg Boss 20",
+      "topic": "entertainment",
+      "source": {
+        "title": "Gullu Reacts To Missing Out On The Bigg Boss 20 Trophy",
+        "url": "https://www.deccanchronicle.com/entertainment/television/gullu-reacts-to-missing-out-on-the-bigg-boss-20-trophy-2016319",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "AIIMS",
+      "clue": "___ Jammu gave two corneally blind patients sight after a family's eye donation",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Familys noble gesture gives gift of sight to 2 corneally blind patients at AIIMS Jammu",
+        "url": "https://www.tribuneindia.com/news/j-k/familys-noble-gesture-gives-gift-of-sight-to-2-corneally-blind-patients-at-aiims-jammu/",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 2,
+      "answer": "ADITYA",
+      "clue": "First name of the Dhurandhar director whose franchise passed Rs 3,000 crore",
+      "topic": "entertainment",
+      "source": {
+        "title": "Naseeruddin Shah Takes A Jibe At Ranveer’s Dhurandhar; Says He'd Kick The Guy Offering Film Like This To Him",
+        "url": "https://www.filmibeat.com/bollywood/news/2026/naseeruddin-shah-take-a-jibe-at-ranveer-s-dhurandhar-says-hed-kick-the-guy-offering-film-like-this-541989.html",
+        "published_date": "2026-12-22"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "MCG"
+        },
+        {
+          "word": "4D",
+          "guess": "NAVARRO"
+        },
+        {
+          "word": "5A",
+          "guess": "NAGARJUNA"
+        },
+        {
+          "word": "7A",
+          "guess": "AIIMS"
+        },
+        {
+          "word": "8A",
+          "guess": "ADITYA"
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "MCG"
+        },
+        {
+          "word": "5A",
+          "guess": "NAGARJUNA"
+        },
+        {
+          "word": "6D",
+          "guess": "ARISHFA"
+        },
+        {
+          "word": "8A",
+          "guess": "ADITYA"
+        },
+        {
+          "word": "7A",
+          "guess": "AIIMS"
+        },
+        {
+          "word": "4D",
+          "guess": "NAVARRO"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "CRESCENT"
+        },
+        {
+          "word": "7A",
+          "guess": "AIIMS"
+        },
+        {
+          "word": "5A",
+          "guess": "NAGARJUNA"
+        },
+        {
+          "word": "3D",
+          "guess": "RUPERT"
+        },
+        {
+          "word": "1D",
+          "guess": "MCG"
+        },
+        {
+          "word": "4D",
+          "guess": "NAVARRO"
+        },
+        {
+          "word": "8A",
+          "guess": "ADITYA"
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ]
+}

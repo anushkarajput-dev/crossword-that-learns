@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-4",
+  "news_date": "2026-12-24",
+  "grid": [
+    "####T#K##",
+    "LIGNITE#J",
+    "####L#Y#I",
+    "MEERA#S#O",
+    "####K#T#S",
+    "###M##O#T",
+    "##KALINGA",
+    "###N##E#R",
+    "MAHEK####"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "TILAK",
+      "clue": "___ Varma, who scored 30 alongside Kishan in Cuttack's second T20I",
+      "topic": "sports",
+      "source": {
+        "title": "2nd T20I: Ishan Kishan breaks Rizwan's calendar-year scoring record to power India to 191/8 in Cuttack",
+        "url": "https://ianslive.in/2nd-t20i-ishan-kishan-breaks-rizwans-calendar-scoring-record-to-power-india-to-1918-in-cuttack--20261224210856",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "KEYSTONE",
+      "clue": "___ Realtors, Boman Irani's firm with 41 completed MMR projects",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Rustomjee, Japan's Marubeni sign MoU to explore real estate investments",
+        "url": "https://www.business-standard.com/industry/news/keystone-realtors-rustomjee-japan-marubeni-real-estate-investment-mou-india-126122400603_1.html",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 2,
+      "col": 1,
+      "answer": "LIGNITE",
+      "clue": "GMDC's core mineral beyond which it is expanding into Odisha coal",
+      "topic": "current_affairs",
+      "source": {
+        "title": "GMDC shares surge 13%: Can the rare earth stock sustain its sharp upmove?",
+        "url": "https://www.businesstoday.in/markets/stocks/story/gmdc-shares-surge-13-can-the-rare-earth-stock-sustain-its-sharp-upmove-575538-2026-12-24",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 2,
+      "col": 9,
+      "answer": "JIOSTAR",
+      "clue": "Outlet Sangakkara spoke to about admiring new Rajasthan Royals pacer Nahid Rana",
+      "topic": "sports",
+      "source": {
+        "title": "'Always admired Nahid Rana': Sangakkara feels 'bases covered' at IPL 2027 auction",
+        "url": "https://ianslive.in/always-admired-nahid-rana-sangakkara-feels-bases-covered-at-ipl-2027-auction--20261224142901",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "answer": "MEERA",
+      "clue": "___ Jasmine, starring alongside Mohanlal in the action comedy Athimanoharam",
+      "topic": "entertainment",
+      "source": {
+        "title": "Athimanoharam Twitter Review: 11 Tweets to read before watching Mohanlal starrer procedural action comedy",
+        "url": "https://www.pinkvilla.com/entertainment/south/athimanoharam-twitter-review-11-tweets-to-read-before-watching-mohanlal-starrer-procedural-action-comedy-1407114",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 6,
+      "col": 4,
+      "answer": "MANE",
+      "clue": "Sadio ___, Player of the Tournament in Al Nassr's Saudi Super Cup win",
+      "topic": "sports",
+      "source": {
+        "title": "'This one is coming back with us': Ronaldo celebrates Al-Nassr Saudi Super Cup victory",
+        "url": "https://ianslive.in/this-one-is-coming-back-with-us-ronaldo-celebrates-al-nassr-saudi-super-cup-victory--20261224104616",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 3,
+      "answer": "KALINGA",
+      "clue": "Bhubaneswar arena where the 88th Senior National Badminton Championships wrapped up",
+      "topic": "sports",
+      "source": {
+        "title": "Anmol Kharb, Dhruv Negi crowned singles champions at Senior National Badminton C'ships",
+        "url": "https://ianslive.in/anmol-kharb-dhruv-negi-crowned-singles-champions-at-senior-national-badminton-cships--20261224200204",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "MAHEK",
+      "clue": "Suhana Khan's character expressing anger, loss and vulnerability through silence",
+      "topic": "entertainment",
+      "source": {
+        "title": "The Scene That Shows A Different Side Of Suhana Khan",
+        "url": "https://glamsham.com/bollywood/news/king-the-scene-different-side-of-suhana-khan/",
+        "published_date": "2026-12-24"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "TILAK"
+        },
+        {
+          "word": "6D",
+          "guess": "MANE"
+        },
+        {
+          "word": "7A",
+          "guess": "KALINGA"
+        },
+        {
+          "word": "4D",
+          "guess": "JIOSTAR"
+        },
+        {
+          "word": "3A",
+          "guess": "LIGNITE"
+        },
+        {
+          "word": "2D",
+          "guess": "KEYSTONE"
+        },
+        {
+          "word": "5A",
+          "guess": "AMALA"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "MEERA"
+        },
+        {
+          "word": "8A",
+          "guess": "MAHEK"
+        },
+        {
+          "word": "1D",
+          "guess": "TILAK"
+        },
+        {
+          "word": "6D",
+          "guess": "MANE"
+        },
+        {
+          "word": "4D",
+          "guess": "ESPNCRI"
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "LIGNITE"
+        },
+        {
+          "word": "2D",
+          "guess": "KEYSTONE"
+        },
+        {
+          "word": "1D",
+          "guess": "TILAK"
+        },
+        {
+          "word": "6D",
+          "guess": "MANE"
+        },
+        {
+          "word": "7A",
+          "guess": "KALINGA"
+        },
+        {
+          "word": "5A",
+          "guess": "SNEHA"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

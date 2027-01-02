@@ -11,8 +11,8 @@ of the 8 words: not too easy, not too hard.
 - **The first attempt, which fell short, and why:** [runs/attempt-1](runs/attempt-1/README.md)
 - **How it works:** [docs/architecture.md](docs/architecture.md)
 
-**Status, 2 January 2027:** the code is finished. The five learning rounds are running now; the
-log, the before-and-after report and the final puzzles are added as each step finishes.
+**Status, 2 January 2027:** the five learning rounds are done; see the improvement log. The
+before-and-after report and the final puzzles are added as each step finishes.
 
 ## Run it
 

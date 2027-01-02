@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-1",
+  "news_date": "2026-12-21",
+  "grid": [
+    "##C#B####",
+    "##U#E#P#R",
+    "TELANGANA",
+    "##K#G#K#G",
+    "SHIBASISH",
+    "##N#L#S#A",
+    "#B##U#T#V",
+    "ONKAR#A##",
+    "#S##U#N##"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "CULKIN",
+      "clue": "Macaulay, who just confirmed he's making a new 'Home Alone' sequel",
+      "topic": "entertainment",
+      "source": {
+        "title": "Macaulay Culkin Confirms New 'Home Alone' Sequel",
+        "url": "https://www.deccanchronicle.com/entertainment/hollywood/macaulay-culkin-confirms-new-home-alone-sequel-2016010",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "BENGALURU",
+      "clue": "Unbeaten ISL 2026/27 leaders facing defensively sharp Punjab FC",
+      "topic": "sports",
+      "source": {
+        "title": "ISL 2026/27: Bengaluru FC look to extend unbeaten run against defensively sharp Punjab FC",
+        "url": "https://ianslive.in/isl-202627-bengaluru-fc-look-to-extend-unbeaten-run-against-defensively-sharp-punjab-fc--20261221190857",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 7,
+      "answer": "PAKISTAN",
+      "clue": "Nation that clinched its maiden women's ODI series win in West Indies",
+      "topic": "sports",
+      "source": {
+        "title": "Pakistan clinch maiden women’s ODI series win in West Iindies",
+        "url": "https://ianslive.in/pakistan-clinch-maiden-womens-odi-series-win-in-west-iindies--20261221113311",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 2,
+      "col": 9,
+      "answer": "RAGHAV",
+      "clue": "Actor Juyal's first name; he co-stars with Suhana Khan in King",
+      "topic": "entertainment",
+      "source": {
+        "title": "Trained in kickboxing and martial arts for King: Suhana Khan",
+        "url": "https://www.tribuneindia.com/news/entertainment/trained-in-kickboxing-and-martial-arts-for-king-suhana-khan/",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "TELANGANA",
+      "clue": "Drought-hit state weighs shifting 10 lakh acres away from paddy",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Drought-hit Telangana weighs shifting 10 lakh acres away from paddy",
+        "url": "https://www.siasat.com/drought-hit-telangana-weighs-shifting-10-lakh-acres-away-from-paddy-3605189/",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "SHIBASISH",
+      "clue": "Producer Sarkar's first name; he backs Rohit Shetty's upcoming Golmaal 5",
+      "topic": "entertainment",
+      "source": {
+        "title": "Golmaal 5: Ajay Devgn Turns Dance Teacher, Tusshar Kapoor Gets Singing Lessons, Arshad Warsi Goes Physical!",
+        "url": "https://glamsham.com/bollywood/news/ajay-devgn-dance-teacher-golmaal-5/",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "7D",
+      "direction": "down",
+      "row": 7,
+      "col": 2,
+      "answer": "BNS",
+      "clue": "Three-letter penal code explicitly excluded from a Zero Hour fake-strike debate",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Raghav Chadha flags subscription traps, fake copyright strikes targeting Indian content creators",
+        "url": "https://www.tribuneindia.com/news/india/raghav-chadha-flags-subscription-traps-fake-copyright-strikes-targeting-indian-content-creators/",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 1,
+      "answer": "ONKAR",
+      "clue": "Bowler Tarmale's first name; he took four for 71 versus Saurashtra",
+      "topic": "sports",
+      "source": {
+        "title": "Jaiswal, Musheer lead run-fest as Mumbai, Karnataka, TN win in Vijay Hazare Trophy",
+        "url": "https://ianslive.in/jaiswal-musheer-lead-run-fest-as-mumbai-karnataka-tn-win-in-vijay-hazare-trophy--20261221211815",
+        "published_date": "2026-12-21"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "PAKISTAN"
+        },
+        {
+          "word": "1D",
+          "guess": "CULKIN"
+        },
+        {
+          "word": "2D",
+          "guess": "BENGALURU"
+        },
+        {
+          "word": "5A",
+          "guess": "TELANGANA"
+        },
+        {
+          "word": "8A",
+          "guess": "ONKAR"
+        },
+        {
+          "word": "4D",
+          "guess": "RAGHAV"
+        },
+        {
+          "word": "7D",
+          "guess": "BNS"
+        },
+        {
+          "word": "6A",
+          "guess": "SHIBASISH"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "RAGHAV"
+        },
+        {
+          "word": "3D",
+          "guess": "PAKISTAN"
+        },
+        {
+          "word": "1D",
+          "guess": "CULKIN"
+        },
+        {
+          "word": "2D",
+          "guess": "BENGALURU"
+        },
+        {
+          "word": "5A",
+          "guess": "TELANGANA"
+        },
+        {
+          "word": "6A",
+          "guess": "SHIBASISH"
+        },
+        {
+          "word": "7D",
+          "guess": "IPC"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "TELANGANA"
+        },
+        {
+          "word": "3D",
+          "guess": "PAKISTAN"
+        },
+        {
+          "word": "1D",
+          "guess": "CULKIN"
+        },
+        {
+          "word": "2D",
+          "guess": "BENGALURU"
+        },
+        {
+          "word": "4D",
+          "guess": "RAGHAV"
+        },
+        {
+          "word": "7D",
+          "guess": "BNS"
+        },
+        {
+          "word": "6A",
+          "guess": "SHIBASISH"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ]
+}

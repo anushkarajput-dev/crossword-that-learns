@@ -1,0 +1,343 @@
+{
+  "policy_version": 4,
+  "puzzle_id": "round-5",
+  "news_date": "2026-12-26",
+  "answers": [
+    "MADHAVAN",
+    "SIDHARTH",
+    "THARINDU",
+    "TUTIEROV",
+    "DIFC",
+    "ANIL",
+    "TARUN",
+    "NOEL"
+  ],
+  "forecasts": {
+    "sports_fan": {
+      "distribution": [
+        0.0008113149137210951,
+        0.0028161907553980185,
+        0.010664191144755456,
+        0.04082678826651801,
+        0.11495433632426229,
+        0.24093990026558385,
+        0.3232902463918021,
+        0.21066454922343922,
+        0.0550324827145198
+      ],
+      "expected": 5.665794969100476,
+      "on_target": 0.5642301466573859,
+      "gives_up": 0.18446665276722818
+    },
+    "entertainment_fan": {
+      "distribution": [
+        1.249004481380767e-07,
+        9.683650593780359e-06,
+        0.00045024202565669536,
+        0.010914207947376704,
+        0.1090041363250734,
+        0.2947247856596313,
+        0.34260025533256194,
+        0.19682690432136096,
+        0.04546965983729729
+      ],
+      "expected": 5.740440406085764,
+      "on_target": 0.6373250409921932,
+      "gives_up": 0.10127790628703469
+    },
+    "current_affairs_fan": {
+      "distribution": [
+        2.7783122516592254e-05,
+        0.0004150052918578469,
+        0.00452083546669885,
+        0.031276519225577774,
+        0.11798213985821014,
+        0.256664622489741,
+        0.3202430295130271,
+        0.21148935861868476,
+        0.05738070641368588
+      ],
+      "expected": 5.719467244501977,
+      "on_target": 0.5769076520027681,
+      "gives_up": 0.0016467789210334802
+    }
+  },
+  "words": {
+    "3A": {
+      "id": "3A",
+      "length": 8,
+      "topic": "sports",
+      "in_headline": false,
+      "directness": -1,
+      "cells": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          1,
+          7
+        ]
+      ],
+      "well_known": false
+    },
+    "1D": {
+      "id": "1D",
+      "length": 8,
+      "topic": "entertainment",
+      "in_headline": false,
+      "directness": -1,
+      "cells": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          7,
+          2
+        ]
+      ],
+      "well_known": true
+    },
+    "2D": {
+      "id": "2D",
+      "length": 8,
+      "topic": "entertainment",
+      "in_headline": false,
+      "directness": 1,
+      "cells": [
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          7,
+          4
+        ]
+      ],
+      "well_known": true
+    },
+    "3D": {
+      "id": "3D",
+      "length": 8,
+      "topic": "sports",
+      "in_headline": false,
+      "directness": 0,
+      "cells": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          8,
+          0
+        ]
+      ],
+      "well_known": false
+    },
+    "4D": {
+      "id": "4D",
+      "length": 4,
+      "topic": "current_affairs",
+      "in_headline": false,
+      "directness": -1,
+      "cells": [
+        [
+          1,
+          6
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          4,
+          6
+        ]
+      ],
+      "well_known": false
+    },
+    "6A": {
+      "id": "6A",
+      "length": 5,
+      "topic": "entertainment",
+      "in_headline": false,
+      "directness": 0,
+      "cells": [
+        [
+          6,
+          4
+        ],
+        [
+          6,
+          5
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          6,
+          8
+        ]
+      ],
+      "well_known": false
+    },
+    "5D": {
+      "id": "5D",
+      "length": 4,
+      "topic": "entertainment",
+      "in_headline": false,
+      "directness": 1,
+      "cells": [
+        [
+          5,
+          8
+        ],
+        [
+          6,
+          8
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          8,
+          8
+        ]
+      ],
+      "well_known": true
+    },
+    "7A": {
+      "id": "7A",
+      "length": 4,
+      "topic": "current_affairs",
+      "in_headline": false,
+      "directness": -1,
+      "cells": [
+        [
+          8,
+          5
+        ],
+        [
+          8,
+          6
+        ],
+        [
+          8,
+          7
+        ],
+        [
+          8,
+          8
+        ]
+      ],
+      "well_known": false
+    }
+  }
+}

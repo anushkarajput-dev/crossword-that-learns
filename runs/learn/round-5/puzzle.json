@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-5",
+  "news_date": "2026-12-26",
+  "grid": [
+    "##M#S####",
+    "THARINDU#",
+    "U#D#D#I##",
+    "T#H#H#F##",
+    "I#A#A#C##",
+    "E#V#R###A",
+    "R#A#TARUN",
+    "O#N#H###I",
+    "V####NOEL"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "MADHAVAN",
+      "clue": "Actor who unveiled the title promo for Mary and Sons online",
+      "topic": "entertainment",
+      "source": {
+        "title": "Simran’s 111th film titled 'Mary and Sons'",
+        "url": "https://ianslive.in/simrans-111th-film-titled-mary-and-sons--20261226112938",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "SIDHARTH",
+      "clue": "___ Malhotra, star of 2026 spiritual thriller The Vvaan",
+      "topic": "entertainment",
+      "source": {
+        "title": "Year Ender 2026: The Vvaan, Hanuman Ansh, Ramayana- Spiritual & Faith-Based Bollywood Films",
+        "url": "https://www.filmibeat.com/bollywood/news/2026/year-ender-2026-the-vvaan-hanuman-ansh-ramayana-spiritual-faith-based-bollywood-films-542373.html",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 2,
+      "col": 1,
+      "answer": "THARINDU",
+      "clue": "___ Rathnayake, Sri Lankan batter who hit an unbeaten 50 in Cuttack",
+      "topic": "sports",
+      "source": {
+        "title": "IND vs SL: When and where to watch 3rd T20I, know all details",
+        "url": "https://ianslive.in/ind-vs-sl-when-and-where-to-watch-3rd-t20i-know-all-details--20261226134308",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 1,
+      "answer": "TUTIEROV",
+      "clue": "Timur ___, Ukrainian player whose follow-up shot was blocked during the 2-0 victory",
+      "topic": "sports",
+      "source": {
+        "title": "Premier League: Sunderland stun Everton, Spurs beat Bournemouth 1-0",
+        "url": "https://ianslive.in/premier-league-sunderland-stun-everton-spurs-beat-bournemouth-1-0--20261226234618",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 2,
+      "col": 7,
+      "answer": "DIFC",
+      "clue": "Financial hub reporting 1,289 family-related entities in its 2025 results, for short",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Stronger UAE-India ties opening space for family investments",
+        "url": "https://ianslive.in/stronger-uae-india-ties-opening-space-for-family-investments--20261226130903",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 6,
+      "col": 9,
+      "answer": "ANIL",
+      "clue": "Actor ___ Kapoor, part of SRK's Christmas release King that broke Dangal's record",
+      "topic": "entertainment",
+      "source": {
+        "title": "King Box Office Day 2: SRK’s Film Misses To Touch 100cr On Christmas But Breaks Dangal’s Decade Long Record",
+        "url": "https://www.filmibeat.com/bollywood/box-office/2026/king-box-office-day-2-srk-s-film-misses-to-touch-100cr-on-christmas-but-breaks-dangal-10-year-record-542341.html",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 7,
+      "col": 5,
+      "answer": "TARUN",
+      "clue": "Wing Commander ___ Jalota, husband of the ex-officer turned pageant runner-up",
+      "topic": "entertainment",
+      "source": {
+        "title": "A new flight to glory: Former IAF Squadron Leader from Phagwara shines at Mrs India World",
+        "url": "https://www.tribuneindia.com/news/entertainment/a-new-flight-to-glory-former-iaf-squadron-leader-from-phagwara-shines-at-mrs-india-world/",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 6,
+      "answer": "NOEL",
+      "clue": "___ Tata, who recorded his disagreement with the September board meeting minutes",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Tata Sons governance row: Bombay HC to hear Tata Trusts' applications on Jan 11",
+        "url": "https://ianslive.in/tata-sons-governance-row-bombay-hc-to-hear-tata-trusts-applications-on-jan-11--20261226104755",
+        "published_date": "2026-12-26"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "THARINDU"
+        },
+        {
+          "word": "3D",
+          "guess": "TUTIEROV"
+        },
+        {
+          "word": "2D",
+          "guess": "SIDHARTH"
+        },
+        {
+          "word": "7A",
+          "guess": "NOEL"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": "ANIL"
+        },
+        {
+          "word": "6A",
+          "guess": "TARUN"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "MADHAVAN"
+        },
+        {
+          "word": "2D",
+          "guess": "SIDHARTH"
+        },
+        {
+          "word": "5D",
+          "guess": "ANIL"
+        },
+        {
+          "word": "6A",
+          "guess": "TARUN"
+        },
+        {
+          "word": "7A",
+          "guess": "NOEL"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "DIFC"
+        },
+        {
+          "word": "7A",
+          "guess": "NOEL"
+        },
+        {
+          "word": "5D",
+          "guess": "ANIL"
+        },
+        {
+          "word": "2D",
+          "guess": "SIDHARTH"
+        },
+        {
+          "word": "6A",
+          "guess": "TARUN"
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}
