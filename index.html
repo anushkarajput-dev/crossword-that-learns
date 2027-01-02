@@ -28,6 +28,7 @@ button:focus-visible, a:focus-visible, input:focus-visible { outline:3px solid v
 .row { display:flex; flex-wrap:wrap; gap:8px; margin:14px 0; }
 .play { display:grid; grid-template-columns:minmax(0, 468px) minmax(0, 1fr); gap:32px; align-items:start; }
 .grid { display:grid; grid-template-columns:repeat(9, 1fr); gap:1px; background:var(--block); border:2px solid var(--block); aspect-ratio:1; }
+.grid:empty { visibility:hidden; }
 .cell { position:relative; background:var(--cell); }
 .cell.block { background:var(--block); }
 .cell.word { background:var(--word); }
