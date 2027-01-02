@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "weights": {
+    "baseline": -0.7301430953231282,
+    "in_headline": 2.3937262761363605,
+    "reads_topic": 2.7337032042906975,
+    "clue_directness": 0.36259933509587133,
+    "length": -0.10109545552945193,
+    "letters_revealed": 2.342735608432822,
+    "well_known": 1.4172382964293362
+  },
+  "prior_mean": {
+    "baseline": -1.5,
+    "in_headline": 2.0,
+    "reads_topic": 2.0,
+    "clue_directness": 0.5,
+    "length": 0.0,
+    "letters_revealed": 2.0,
+    "well_known": 1.0
+  },
+  "prior_sd": {
+    "baseline": 1.0,
+    "in_headline": 1.0,
+    "reads_topic": 1.0,
+    "clue_directness": 0.5,
+    "length": 0.3,
+    "letters_revealed": 1.0,
+    "well_known": 1.0
+  },
+  "attempts_learned_from": 48,
+  "clue_rules": []
+}

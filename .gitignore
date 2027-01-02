@@ -7,3 +7,4 @@ __pycache__/
 # Article text stays local: only headlines, links and hashes are committed.
 data/raw/
 runs/private/
+.DS_Store

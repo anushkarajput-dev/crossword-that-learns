@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-4",
+  "news_date": "2026-12-24",
+  "grid": [
+    "#K####K#T",
+    "MELBOURNE",
+    "#Y#A##A#N",
+    "#SHRI#N#D",
+    "#T#A##T#U",
+    "BOBBY#H#L",
+    "#N#A##I#K",
+    "#E#T####A",
+    "##RINKU#R"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 2,
+      "answer": "KEYSTONE",
+      "clue": "Boman Irani's Mumbai-based developer signing a non-binding realty pact with Marubeni",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Rustomjee, Japan's Marubeni sign MoU to explore real estate investments",
+        "url": "https://www.business-standard.com/industry/news/keystone-realtors-rustomjee-japan-marubeni-real-estate-investment-mou-india-126122400603_1.html",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "KRANTHI",
+      "clue": "Equity strategist Bathini's given name; he favours accumulating GMDC shares on dips",
+      "topic": "current_affairs",
+      "source": {
+        "title": "GMDC shares surge 13%: Can the rare earth stock sustain its sharp upmove?",
+        "url": "https://www.businesstoday.in/markets/stocks/story/gmdc-shares-surge-13-can-the-rare-earth-stock-sustain-its-sharp-upmove-575538-2026-12-24",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "TENDULKAR",
+      "clue": "Batting great named by a Rajkot debutant as his dream opener across eras",
+      "topic": "sports",
+      "source": {
+        "title": "Sooryavanshi picks Hardik as dream batting partner, Shami toughest bowler faced",
+        "url": "https://ianslive.in/sooryavanshi-picks-hardik-as-dream-batting-partner-shami-toughest-bowler-faced--20261224162103",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 2,
+      "col": 1,
+      "answer": "MELBOURNE",
+      "clue": "City where Sam Konstas hit 60 against India on his 2024 Test debut",
+      "topic": "sports",
+      "source": {
+        "title": "Sam Konstas replaces injured Renshaw in Australia's squad for Boxing Day Test",
+        "url": "https://ianslive.in/sam-konstas-replaces-injured-renshaw-in-australias-squad-for-boxing-day-test--20261224165325",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 2,
+      "col": 4,
+      "answer": "BARABATI",
+      "clue": "Stadium hosting Thursday's match where Kishan says he reads Varun's googly",
+      "topic": "sports",
+      "source": {
+        "title": "'We do a lot of hard work behind the scenes, just have to trust those moments': Kishan on India's T20 batting might",
+        "url": "https://ianslive.in/we-do-a-lot-of-hard-work-behind-the-scenes-just-have-to-trust-those-moments-kishan-on-indias-t20-batting-might--20261224191658",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 4,
+      "col": 2,
+      "answer": "SHRI",
+      "clue": "Honorific completing the Indian civilian award Rohit Sharma recalled receiving at Parliament",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Rohit Sharma relives the memorable day his name was announced for the Padma Shri",
+        "url": "https://ianslive.in/rohit-sharma-relives-the-memorable-day-his-name-was-announced-for-the-padma-shri--20261224150447",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 6,
+      "col": 1,
+      "answer": "BOBBY",
+      "clue": "First name of director Kolli behind Chiranjeevi's upcoming Sankranthi action entertainer",
+      "topic": "entertainment",
+      "source": {
+        "title": "Chiranjeevi's Kaaka makers reveal Anurag Kashyap's character as Anwar Malik in film!",
+        "url": "https://ianslive.in/chiranjeevis-kaaka-makers-reveal-anurag-kashyaps-character-as-anwar-malik-in-film--20261224195501",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 3,
+      "answer": "RINKU",
+      "clue": "Suryavanshi character played by Sara Ali Khan in Aanand L Rai's pandemic-shot film",
+      "topic": "entertainment",
+      "source": {
+        "title": "Sara Ali Khan calls portrayal of Rinku in ‘Atrangi Re’, psychologically fulfilling experience on film’s 5th anniversary",
+        "url": "https://ianslive.in/sara-ali-khan-calls-portrayal-of-rinku-in-atrangi-re-psychologically-fulfilling-experience-on-films-5th-anniversary--20261224144951",
+        "published_date": "2026-12-24"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": "MELBOURNE"
+        },
+        {
+          "word": "8A",
+          "guess": "RINKU"
+        },
+        {
+          "word": "5D",
+          "guess": "BARABATI"
+        },
+        {
+          "word": "6A",
+          "guess": "SHRI"
+        },
+        {
+          "word": "3D",
+          "guess": "TENDULKAR"
+        },
+        {
+          "word": "1D",
+          "guess": "KEYSTONE"
+        },
+        {
+          "word": "7A",
+          "guess": "BOBBY"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "8A",
+          "guess": "RINKU"
+        },
+        {
+          "word": "7A",
+          "guess": "BOBBY"
+        },
+        {
+          "word": "6A",
+          "guess": "SHRI"
+        },
+        {
+          "word": "5D",
+          "guess": "BARABATI"
+        },
+        {
+          "word": "4A",
+          "guess": "MELBOURNE"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": "TENDULKAR"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "KEYSTONE"
+        },
+        {
+          "word": "2D",
+          "guess": "KRANTHI"
+        },
+        {
+          "word": "4A",
+          "guess": "MELBOURNE"
+        },
+        {
+          "word": "6A",
+          "guess": "SHRI"
+        },
+        {
+          "word": "8A",
+          "guess": "RINKU"
+        },
+        {
+          "word": "5D",
+          "guess": "BARABATI"
+        },
+        {
+          "word": "7A",
+          "guess": "BOBBY"
+        },
+        {
+          "word": "3D",
+          "guess": "TENDULKAR"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    }
+  ]
+}

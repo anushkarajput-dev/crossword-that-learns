@@ -10,13 +10,13 @@ from dataclasses import dataclass
 
 import numpy as np
 
-FEATURES = ["baseline", "in_headline", "reads_topic", "clue_directness", "length", "letters_revealed"]
+FEATURES = ["baseline", "in_headline", "reads_topic", "clue_directness", "length", "letters_revealed", "well_known"]
 
 # Starting beliefs, fixed before any round is played. With all features at zero a persona
 # solves about 1 word in 5; a headline or their own topic each lift that to about 3 in 5.
-PRIOR_MEAN = [-1.5, 2.0, 2.0, 0.5, 0.0, 2.0]
+PRIOR_MEAN = [-1.5, 2.0, 2.0, 0.5, 0.0, 2.0, 1.0]
 # How firmly each belief is held. Larger means the model moves faster on new evidence.
-PRIOR_SD = [1.0, 1.0, 1.0, 0.5, 0.3, 1.0]
+PRIOR_SD = [1.0, 1.0, 1.0, 0.5, 0.3, 1.0, 1.0]
 
 PERSONA_TOPIC = {"sports_fan": "sports", "entertainment_fan": "entertainment", "current_affairs_fan": "current_affairs"}
 
@@ -31,6 +31,7 @@ class WordInfo:
     in_headline: bool  # the answer appears in a headline, which every persona reads
     directness: int  # -1 tricky, 0 fair, 1 direct: how closely the clue echoes the headline
     cells: tuple[tuple[int, int], ...]
+    well_known: bool = False  # could be guessed from general knowledge, without the news
 
 
 def features(word: WordInfo, persona: str, revealed_fraction: float) -> list[float]:
@@ -41,6 +42,7 @@ def features(word: WordInfo, persona: str, revealed_fraction: float) -> list[flo
         float(word.directness),
         (word.length - 6) / 2,
         revealed_fraction,
+        1.0 if word.well_known else 0.0,
     ]
 
 

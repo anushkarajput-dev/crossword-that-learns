@@ -1,0 +1,910 @@
+{
+  "news_date": "2026-12-24",
+  "provider": "gdelt",
+  "fingerprint": "c48f650332ae638065dc4703f0ea2d97c3d650d98216267d936993e5fa2a5f8b",
+  "excluded": {
+    "text missing or too short": 11
+  },
+  "articles": [
+    {
+      "id": "https://ianslive.in/always-admired-nahid-rana-sangakkara-feels-bases-covered-at-ipl-2027-auction--20261224142901",
+      "title": "'Always admired Nahid Rana': Sangakkara feels 'bases covered' at IPL 2027 auction",
+      "url": "https://ianslive.in/always-admired-nahid-rana-sangakkara-feels-bases-covered-at-ipl-2027-auction--20261224142901",
+      "publisher": "IANS",
+      "published_at": "2026-12-24T14:29:10+05:30",
+      "topic": "sports",
+      "text_sha256": "7cf1c7d234fd4214c81548f35d55409fc0a4e847f3991df15b242a40efc361fd"
+    },
+    {
+      "id": "https://ianslive.in/lungi-ngidi-ruled-out-of-remainder-of-england-test-series--20261224142929",
+      "title": "Lungi Ngidi ruled out of remainder of England Test series",
+      "url": "https://ianslive.in/lungi-ngidi-ruled-out-of-remainder-of-england-test-series--20261224142929",
+      "publisher": "IANS",
+      "published_at": "2026-12-24T14:32:34+05:30",
+      "topic": "sports",
+      "text_sha256": "3f8dbe0925f6609850bc4ba5c778476a8c380ef5037cbd032e02d7831a150140"
+    },
+    {
+      "id": "https://ianslive.in/every-player-dreams-of-playing-in-the-ipl-says-nahid-rana-after-rrs-15-crore-splurge-in-auction--20261224145545",
+      "title": "'Every player dreams of playing in the IPL,' says Nahid Rana after RR's 15 crore splurge in auction",
+      "url": "https://ianslive.in/every-player-dreams-of-playing-in-the-ipl-says-nahid-rana-after-rrs-15-crore-splurge-in-auction--20261224145545",
+      "publisher": "IANS",
+      "published_at": "2026-12-24T14:56:02+05:30",
+      "topic": "sports",
+      "text_sha256": "743b50b9f2b51c0e7b55f563cde968a0f334722969907b4c79262e8c2859da05"
+    },
+    {
+      "id": "https://ianslive.in/rohit-sharma-relives-the-memorable-day-his-name-was-announced-for-the-padma-shri--20261224150447",
+      "title": "Rohit Sharma relives the memorable day his name was announced for the Padma Shri",
+      "url": "https://ianslive.in/rohit-sharma-relives-the-memorable-day-his-name-was-announced-for-the-padma-shri--20261224150447",
+      "publisher": "IANS",
+      "published_at": "2026-12-24T15:11:22+05:30",
+      "topic": "sports",
+      "text_sha256": "213e7179b8d244c3ef38ae1566bd2db674ebebbc79189ac040a0fe08e8d08ac7"
+    },
+    {
+      "id": "https://ianslive.in/from-international-glory-to-hil-win-ishika-aims-for-more-success-with-apl-pipers--20261224134916",
+      "title": "From international glory to HIL win, Ishika aims for more success with APL Pipers",
+      "url": "https://ianslive.in/from-international-glory-to-hil-win-ishika-aims-for-more-success-with-apl-pipers--20261224134916",
+      "publisher": "IANS",
+      "published_at": "2026-12-24T13:52:13+05:30",
+      "topic": "sports",
+      "text_sha256": "e856bf8a30ce5cc303f260ac55f23fbebeaf717502634868b772021633e256b0"
+    },
+    {
+      "id": "https://ianslive.in/vijay-hazare-trophy-yashasvi-slams-third-straight-century-as-mumbai-beat-hyderabad--20261224164800",
+      "title": "Vijay Hazare Trophy: Yashasvi slams third straight century as Mumbai beat Hyderabad",
+      "url": "https://ianslive.in/vijay-hazare-trophy-yashasvi-slams-third-straight-century-as-mumbai-beat-hyderabad--20261224164800",
+      "publisher": "IANS",
+      "published_at": "2026-12-24T16:52:56+05:30",
+      "topic": "sports",
+      "text_sha256": "82ef134fea0dcc3b7e8a11590ab35d0e57df68e2d437a2c2e2f00ce15baa2d6e"
+    },
+    {
+      "id": "https://ianslive.in/sam-konstas-replaces-injured-renshaw-in-australias-squad-for-boxing-day-test--20261224165325",
+      "title": "Sam Konstas replaces injured Renshaw in Australia's squad for Boxing Day Test",
+      "url": "https://ianslive.in/sam-konstas-replaces-injured-renshaw-in-australias-squad-for-boxing-day-test--20261224165325",
+      "publisher": "IANS",
+      "published_at": "2026-12-24T16:59:58+05:30",
+      "topic": "sports",
+      "text_sha256": "cac1bb8266347079bd8385003fcdda1dec2a08890bfde1eb4d8d9c6690d7b41c"
+    },
+    {
+      "id": "https://ianslive.in/devine-blessings-before-big-clash-netizens-react-to-cuttack-pitch-puja-ahead-of-ind-sl-t20i--20261224164347",
+      "title": "'Devine blessings before big clash': Netizens react to Cuttack pitch puja ahead of IND-SL T20I",
+      "url": "https://ianslive.in/devine-blessings-before-big-clash-netizens-react-to-cuttack-pitch-puja-ahead-of-ind-sl-t20i--20261224164347",
+      "publisher": "IANS",
+      "published_at": "2026-12-24T16:52:10+05:30",
+      "topic": "sports",
+      "text_sha256": "d9a61290f6061d94d7d7df14a5e40e833fde21513bb32b33dd7821578eac8b52"
+    },
+    {
+      "id": "https://ianslive.in/consulate-general-of-india-in-johannesburg-hosts-women-in-blue-ahead-of-t20i-series--20261224122803",
+      "title": "Consulate General of India in Johannesburg hosts Women in Blue ahead of T20I series",
+      "url": "https://ianslive.in/consulate-general-of-india-in-johannesburg-hosts-women-in-blue-ahead-of-t20i-series--20261224122803",
+      "publisher": "IANS",
+      "published_at": "2026-12-24T12:35:30+05:30",
+      "topic": "sports",
+      "text_sha256": "fff2667480b556a9ee54c87c0fb5fce31b9ece61a95b66d039038d070fa80219"
+    },
+    {
+      "id": "https://ianslive.in/this-one-is-coming-back-with-us-ronaldo-celebrates-al-nassr-saudi-super-cup-victory--20261224104616",
+      "title": "'This one is coming back with us': Ronaldo celebrates Al-Nassr Saudi Super Cup victory",
+      "url": "https://ianslive.in/this-one-is-coming-back-with-us-ronaldo-celebrates-al-nassr-saudi-super-cup-victory--20261224104616",
+      "publisher": "IANS",
+      "published_at": "2026-12-24T10:48:49+05:30",
+      "topic": "sports",
+      "text_sha256": "5a7957bc1158db2ca5d97b78757048c573f818620f4c11bd9243766236d6c847"
+    },
+    {
+      "id": "https://ianslive.in/chelsea-goalkeeper-mike-penders-signs-new-contract-until-2033--20261224174934",
+      "title": "Chelsea goalkeeper Mike Penders signs new contract until 2033",
+      "url": "https://ianslive.in/chelsea-goalkeeper-mike-penders-signs-new-contract-until-2033--20261224174934",
+      "publisher": "IANS",
+      "published_at": "2026-12-24T17:50:58+05:30",
+      "topic": "sports",
+      "text_sha256": "8a82e628ce22f2845e945ec27330242d3594d31dc6cb1ef130d34c71035f9cd5"
+    },
+    {
+      "id": "https://ianslive.in/sameer-rizvi-shatters-gaikwads-six-hitting-record-in-vijay-hazare-trophy--20261224181728",
+      "title": "Sameer Rizvi shatters Gaikwad's six-hitting record in Vijay Hazare Trophy",
+      "url": "https://ianslive.in/sameer-rizvi-shatters-gaikwads-six-hitting-record-in-vijay-hazare-trophy--20261224181728",
+      "publisher": "IANS",
+      "published_at": "2026-12-24T18:20:31+05:30",
+      "topic": "sports",
+      "text_sha256": "c7f9770ecb38f460f0bd95fea162e1b4fe71003bae85f77f3f364aee5a5f6a02"
+    },
+    {
+      "id": "https://ianslive.in/after-marsh-and-livingstone-warner-signs-psl-deal--20261224130214",
+      "title": "After Marsh and Livingstone, Warner signs PSL deal",
+      "url": "https://ianslive.in/after-marsh-and-livingstone-warner-signs-psl-deal--20261224130214",
+      "publisher": "IANS",
+      "published_at": "2026-12-24T12:58:14+05:30",
+      "topic": "sports",
+      "text_sha256": "4ffd618c3f8bfc9315510627ac484d5f020d158caf1326a37f05b5b3730e5521"
+    },
+    {
+      "id": "https://ianslive.in/we-do-a-lot-of-hard-work-behind-the-scenes-just-have-to-trust-those-moments-kishan-on-indias-t20-batting-might--20261224191658",
+      "title": "'We do a lot of hard work behind the scenes, just have to trust those moments': Kishan on India's T20 batting might",
+      "url": "https://ianslive.in/we-do-a-lot-of-hard-work-behind-the-scenes-just-have-to-trust-those-moments-kishan-on-indias-t20-batting-might--20261224191658",
+      "publisher": "IANS",
+      "published_at": "2026-12-24T19:22:31+05:30",
+      "topic": "sports",
+      "text_sha256": "74924fae2f1416e99d1d9a967c086992ff6b3a6fa74a2d72ac91469410b4ebf4"
+    },
+    {
+      "id": "https://ianslive.in/anmol-kharb-dhruv-negi-crowned-singles-champions-at-senior-national-badminton-cships--20261224200204",
+      "title": "Anmol Kharb, Dhruv Negi crowned singles champions at Senior National Badminton C'ships",
+      "url": "https://ianslive.in/anmol-kharb-dhruv-negi-crowned-singles-champions-at-senior-national-badminton-cships--20261224200204",
+      "publisher": "IANS",
+      "published_at": "2026-12-24T20:13:22+05:30",
+      "topic": "sports",
+      "text_sha256": "feafc3789e9936b29ea1664f53229c2600b46c4ae2637d97c680580ad13e949c"
+    },
+    {
+      "id": "https://ianslive.in/south-africa-women-add-sune-luus-caitlin-wyngaard-to-bolster-squad-ahead-of-india-t20is--20261224192907",
+      "title": "South Africa Women add Sune Luus, Caitlin Wyngaard to bolster squad ahead of India T20Is",
+      "url": "https://ianslive.in/south-africa-women-add-sune-luus-caitlin-wyngaard-to-bolster-squad-ahead-of-india-t20is--20261224192907",
+      "publisher": "IANS",
+      "published_at": "2026-12-24T19:36:13+05:30",
+      "topic": "sports",
+      "text_sha256": "d3cf44fd9740d6b3594c45702005e4934ef98d5e990535c14660c3439fbe9606"
+    },
+    {
+      "id": "https://ianslive.in/asa-tribe-doubtful-for-boxing-day-test-against-south-africa-due-to-illness--20261224204607",
+      "title": "Asa Tribe doubtful for Boxing Day Test against South Africa due to illness",
+      "url": "https://ianslive.in/asa-tribe-doubtful-for-boxing-day-test-against-south-africa-due-to-illness--20261224204607",
+      "publisher": "IANS",
+      "published_at": "2026-12-24T20:54:32+05:30",
+      "topic": "sports",
+      "text_sha256": "e9952430acb93c05a98bcf7e52091ab725cf76fca8098e0cf690ceb74e7c5b16"
+    },
+    {
+      "id": "https://ianslive.in/2nd-t20i-ishan-kishan-breaks-rizwans-calendar-scoring-record-to-power-india-to-1918-in-cuttack--20261224210856",
+      "title": "2nd T20I: Ishan Kishan breaks Rizwan's calendar-year scoring record to power India to 191/8 in Cuttack",
+      "url": "https://ianslive.in/2nd-t20i-ishan-kishan-breaks-rizwans-calendar-scoring-record-to-power-india-to-1918-in-cuttack--20261224210856",
+      "publisher": "IANS",
+      "published_at": "2026-12-24T21:14:09+05:30",
+      "topic": "sports",
+      "text_sha256": "ecb70e42a6584f2c2b09f9dac26b8049d32dd971b86bd8d2d611a1c9dcd9e529"
+    },
+    {
+      "id": "https://ianslive.in/sooryavanshi-picks-hardik-as-dream-batting-partner-shami-toughest-bowler-faced--20261224162103",
+      "title": "Sooryavanshi picks Hardik as dream batting partner, Shami toughest bowler faced",
+      "url": "https://ianslive.in/sooryavanshi-picks-hardik-as-dream-batting-partner-shami-toughest-bowler-faced--20261224162103",
+      "publisher": "IANS",
+      "published_at": "2026-12-24T16:22:34+05:30",
+      "topic": "sports",
+      "text_sha256": "02397a0d18a50f6add19aaae1e533063a68fc8bcf957906cb225b39621ac8939"
+    },
+    {
+      "id": "https://ianslive.in/icc-u-19-womens-t20-world-cup-2027-launched-mushfiqur-nigar-rohit-named-ambassadors--20261224154004",
+      "title": "ICC U-19 Women’s T20 World Cup 2027 launched, Mushfiqur, Nigar, Rohit named ambassadors",
+      "url": "https://ianslive.in/icc-u-19-womens-t20-world-cup-2027-launched-mushfiqur-nigar-rohit-named-ambassadors--20261224154004",
+      "publisher": "IANS",
+      "published_at": "2026-12-24T15:42:59+05:30",
+      "topic": "sports",
+      "text_sha256": "703b3bbe397eb7b5519e570def9a24310a4e7157d644c2e5767c45889f701807"
+    },
+    {
+      "id": "https://www.businesstoday.in/nri/visa/story/us-family-visa-indian-applicants-face-long-waits-in-f1-f3-and-f4-categories-575381-2026-12-24",
+      "title": "US family visa: Indian applicants face long waits in F1, F3 and F4 categories",
+      "url": "https://www.businesstoday.in/nri/visa/story/us-family-visa-indian-applicants-face-long-waits-in-f1-f3-and-f4-categories-575381-2026-12-24",
+      "publisher": "Business Today",
+      "published_at": "2026-12-24T05:10:05+05:30",
+      "topic": "sports",
+      "text_sha256": "634c3f3b1f3017052bef5f1b4a1938169dbad9b801e0a8ac4f132c9a708c6cf0"
+    },
+    {
+      "id": "https://www.orissapost.com/barabati-india-sl-t20-today-dgp-reviews-security/",
+      "title": "Barabati India-SL T20 today; DGP reviews security",
+      "url": "https://www.orissapost.com/barabati-india-sl-t20-today-dgp-reviews-security/",
+      "publisher": "OrissaPost",
+      "published_at": "2026-12-24T08:00:21+05:30",
+      "topic": "sports",
+      "text_sha256": "da6a4e9cd707a2d0f8c56cbe4d4e912b3d01e6593ac8734784822aa0c28ef553"
+    },
+    {
+      "id": "https://ianslive.in/weatherald-looks-certain-for-boxing-day-return-as-renshaw-face-fitness-concerns--20261224100546",
+      "title": "Weatherald looks certain for Boxing Day return as Renshaw face fitness concerns",
+      "url": "https://ianslive.in/weatherald-looks-certain-for-boxing-day-return-as-renshaw-face-fitness-concerns--20261224100546",
+      "publisher": "IANS",
+      "published_at": "2026-12-24T10:11:19+05:30",
+      "topic": "sports",
+      "text_sha256": "5ae976496cacaad4115fa613a1b9101c54067336ed2060512d12846c03181423"
+    },
+    {
+      "id": "https://www.orissapost.com/barabati-stadium-set-for-india-vs-sri-lanka-kataka-t20i-showdown/",
+      "title": "Barabati Stadium set for India vs Sri Lanka Kataka T20I showdown",
+      "url": "https://www.orissapost.com/barabati-stadium-set-for-india-vs-sri-lanka-kataka-t20i-showdown/",
+      "publisher": "OrissaPost",
+      "published_at": "2026-12-24T12:56:33+05:30",
+      "topic": "sports",
+      "text_sha256": "901f55888f5c32b9bed44c2c58b6e9822959468135d95ef4df2fab0464ada3e1"
+    },
+    {
+      "id": "https://ianslive.in/2nd-t20i-unchanged-india-asked-to-bat-first-by-sri-lanka-in-2000th-international--20261224184322",
+      "title": "2nd T20I: Unchanged India put to bat first in 2000th international",
+      "url": "https://ianslive.in/2nd-t20i-unchanged-india-asked-to-bat-first-by-sri-lanka-in-2000th-international--20261224184322",
+      "publisher": "IANS",
+      "published_at": "2026-12-24T18:46:26+05:30",
+      "topic": "sports",
+      "text_sha256": "cb40b07ed12d7bd8599a9f2bb81317b26f18cbcf170eaaa06e9c710f85b79169"
+    },
+    {
+      "id": "https://www.pinkvilla.com/entertainment/box-office/king-early-box-office-trends-shah-rukh-khan-film-set-for-rs-45-cr-plus-first-day-sights-on-rs-50-cr-1407118",
+      "title": "King Early Box Office Trends: Shah Rukh Khan film set for Rs. 45 Cr plus first day, Sights on Rs. 50 Cr",
+      "url": "https://www.pinkvilla.com/entertainment/box-office/king-early-box-office-trends-shah-rukh-khan-film-set-for-rs-45-cr-plus-first-day-sights-on-rs-50-cr-1407118",
+      "publisher": "Pinkvilla",
+      "published_at": "2026-12-24T18:15:05+05:30",
+      "topic": "entertainment",
+      "text_sha256": "2b469fdc4cb5838a88ae5a186975b6cb428ed683b9625ad8c8e4e8868798b7e5"
+    },
+    {
+      "id": "https://www.pinkvilla.com/entertainment/south/athimanoharam-twitter-review-11-tweets-to-read-before-watching-mohanlal-starrer-procedural-action-comedy-1407114",
+      "title": "Athimanoharam Twitter Review: 11 Tweets to read before watching Mohanlal starrer procedural action comedy",
+      "url": "https://www.pinkvilla.com/entertainment/south/athimanoharam-twitter-review-11-tweets-to-read-before-watching-mohanlal-starrer-procedural-action-comedy-1407114",
+      "publisher": "Pinkvilla",
+      "published_at": "2026-12-24T16:11:41+05:30",
+      "topic": "entertainment",
+      "text_sha256": "9e48f184e9e6fc2abb98d17caf7815cd497915bc1cc625dbf5973b37cd67a8d7"
+    },
+    {
+      "id": "https://www.pinkvilla.com/tv/divya-agarwal-separates-from-husband-apurva-padgaonkar-after-nearly-3-years-of-marriage-says-when-loyalty-is-1407113",
+      "title": "Divya Agarwal separates from husband Apurva Padgaonkar after nearly 3 years of marriage, says 'When loyalty is...'",
+      "url": "https://www.pinkvilla.com/tv/divya-agarwal-separates-from-husband-apurva-padgaonkar-after-nearly-3-years-of-marriage-says-when-loyalty-is-1407113",
+      "publisher": "Pinkvilla",
+      "published_at": "2026-12-24T15:19:19+05:30",
+      "topic": "entertainment",
+      "text_sha256": "5312fcd2a6c0a7932f6da8ceacab87c471dadb63748ad3a8e91d60592c7695af"
+    },
+    {
+      "id": "https://www.pinkvilla.com/entertainment/south/dada-twitter-review-9-tweets-to-read-before-watching-nandamuri-balakrishna-kajal-aggarwals-action-drama-film-1407112",
+      "title": "Dada Twitter Review: 9 Tweets to read before watching Nandamuri Balakrishna, Kajal Aggarwal’s action drama film",
+      "url": "https://www.pinkvilla.com/entertainment/south/dada-twitter-review-9-tweets-to-read-before-watching-nandamuri-balakrishna-kajal-aggarwals-action-drama-film-1407112",
+      "publisher": "Pinkvilla",
+      "published_at": "2026-12-24T13:49:09+05:30",
+      "topic": "entertainment",
+      "text_sha256": "dbef7424f242d6007da98e979e9ff0b8ae4590059053ced49f10e821ef3157ac"
+    },
+    {
+      "id": "https://www.pinkvilla.com/entertainment/hollywood/kanye-west-confirms-wedding-with-bianca-censori-shares-first-glimpse-of-their-long-awaited-ceremony-1407115",
+      "title": "Kanye West Confirms Wedding With Bianca Censori, Shares First Glimpse Of Their Long-Awaited Ceremony",
+      "url": "https://www.pinkvilla.com/entertainment/hollywood/kanye-west-confirms-wedding-with-bianca-censori-shares-first-glimpse-of-their-long-awaited-ceremony-1407115",
+      "publisher": "Pinkvilla",
+      "published_at": "2026-12-24T16:22:23+05:30",
+      "topic": "entertainment",
+      "text_sha256": "9ce4254276da9b680302e59c6a44d057e19af9cc60171c6f3dbafe37f11bd22d"
+    },
+    {
+      "id": "https://www.pinkvilla.com/entertainment/south/thagappan-twitter-review-7-tweets-to-read-before-watching-jiiva-starrer-family-drama-movie-1407117",
+      "title": "Thagappan Twitter Review: 7 Tweets to read before watching Jiiva starrer family drama movie",
+      "url": "https://www.pinkvilla.com/entertainment/south/thagappan-twitter-review-7-tweets-to-read-before-watching-jiiva-starrer-family-drama-movie-1407117",
+      "publisher": "Pinkvilla",
+      "published_at": "2026-12-24T17:51:46+05:30",
+      "topic": "entertainment",
+      "text_sha256": "12e75b5bedef1441257dc964f4d77d3ebe43dfc4cbb31abecafd628bc3187b70"
+    },
+    {
+      "id": "https://www.pinkvilla.com/entertainment/reviews/king-review-shah-rukh-khan-starrer-is-tailor-made-actioner-for-fans-which-turns-predictable-with-familiar-tropes-1407110",
+      "title": "King Movie Review: Shah Rukh Khan starrer is tailor made actioner for fans which turns predictable with familiar tropes",
+      "url": "https://www.pinkvilla.com/entertainment/reviews/king-review-shah-rukh-khan-starrer-is-tailor-made-actioner-for-fans-which-turns-predictable-with-familiar-tropes-1407110",
+      "publisher": "Pinkvilla",
+      "published_at": "2026-12-24T11:56:51+05:30",
+      "topic": "entertainment",
+      "text_sha256": "5d6ba9620f0bd8d649362638b52f8b33ba8afad0802d1f7dd6877dbc0bfbea1a"
+    },
+    {
+      "id": "https://www.pinkvilla.com/entertainment/box-office/eetha-box-office-collections-shraddha-kapoor-starrer-collects-rs-2-25-crore-on-3rd-wednesday-set-to-face-king-from-today-onwards-1407109",
+      "title": "Eetha Box Office Collections: Shraddha Kapoor starrer collects Rs 2.25 crore on 3rd Wednesday, set to face King from today onwards",
+      "url": "https://www.pinkvilla.com/entertainment/box-office/eetha-box-office-collections-shraddha-kapoor-starrer-collects-rs-2-25-crore-on-3rd-wednesday-set-to-face-king-from-today-onwards-1407109",
+      "publisher": "Pinkvilla",
+      "published_at": "2026-12-24T11:32:06+05:30",
+      "topic": "entertainment",
+      "text_sha256": "96ddd5e8591e89214cfb3fdc746f8d6bcbb847d8ec2f1adfbe9f4eec26c05961"
+    },
+    {
+      "id": "https://www.pinkvilla.com/cinema/king-twitter-review-11-tweets-to-read-if-you-are-planning-to-watch-shah-rukh-khan-starrer-in-theaters-1407107",
+      "title": "King Twitter Review: 11 tweets to read if you are planning to watch Shah Rukh Khan starrer in theaters",
+      "url": "https://www.pinkvilla.com/cinema/king-twitter-review-11-tweets-to-read-if-you-are-planning-to-watch-shah-rukh-khan-starrer-in-theaters-1407107",
+      "publisher": "Pinkvilla",
+      "published_at": "2026-12-24T11:19:47+05:30",
+      "topic": "entertainment",
+      "text_sha256": "1b506bb778725f3de3fb00acf5f0025fb94a056ba052c2fda15b860e9fd86a9d"
+    },
+    {
+      "id": "https://www.pinkvilla.com/cinema/arbaaz-khan-reveals-daughter-sipaaras-face-to-the-world-for-the-first-time-calls-her-forever-lil-princess-pics-1407106",
+      "title": "Arbaaz Khan reveals daughter Sipaara’s face to the world for the first time, calls her ‘Forever Lil Princess’; PICS",
+      "url": "https://www.pinkvilla.com/cinema/arbaaz-khan-reveals-daughter-sipaaras-face-to-the-world-for-the-first-time-calls-her-forever-lil-princess-pics-1407106",
+      "publisher": "Pinkvilla",
+      "published_at": "2026-12-24T10:31:34+05:30",
+      "topic": "entertainment",
+      "text_sha256": "e1c1a226ff205b4453819a00438e56561ae1ee43deaa57b6300e8bb26216baa3"
+    },
+    {
+      "id": "https://www.pinkvilla.com/cinema/inside-anil-kapoors-70th-birthday-shah-rukh-khan-akshay-kumar-abhishek-aishwarya-bachchan-salman-khan-attend-the-party-1407111",
+      "title": "Inside Anil Kapoor's 70th Birthday: Shah Rukh Khan, Akshay Kumar, Abhishek, Aishwarya Bachchan, Salman Khan attend the party",
+      "url": "https://www.pinkvilla.com/cinema/inside-anil-kapoors-70th-birthday-shah-rukh-khan-akshay-kumar-abhishek-aishwarya-bachchan-salman-khan-attend-the-party-1407111",
+      "publisher": "Pinkvilla",
+      "published_at": "2026-12-24T13:03:15+05:30",
+      "topic": "entertainment",
+      "text_sha256": "cfb9b024f8ada50b73e4495a233756927e77daac82cc8fd12acdb79a2e23a0a3"
+    },
+    {
+      "id": "https://www.pinkvilla.com/entertainment/box-office/avengers-doomsday-india-box-office-marvel-juggernaut-adds-rs-23-crore-on-wednesday-set-to-enter-rs-500-crore-club-1407108",
+      "title": "Avengers Doomsday India Box Office: Marvel Juggernaut adds Rs 23 crore on Wednesday, set to enter Rs 500 crore club",
+      "url": "https://www.pinkvilla.com/entertainment/box-office/avengers-doomsday-india-box-office-marvel-juggernaut-adds-rs-23-crore-on-wednesday-set-to-enter-rs-500-crore-club-1407108",
+      "publisher": "Pinkvilla",
+      "published_at": "2026-12-24T11:21:12+05:30",
+      "topic": "entertainment",
+      "text_sha256": "9f705f062e0ed6fdca221a8db154b89480a442557597d464d289ece4873dbc81"
+    },
+    {
+      "id": "https://www.pinkvilla.com/cinema/king-heres-how-shah-rukh-khan-starrer-got-its-title-1407104",
+      "title": "King: Here's how Shah Rukh Khan starrer got its title",
+      "url": "https://www.pinkvilla.com/cinema/king-heres-how-shah-rukh-khan-starrer-got-its-title-1407104",
+      "publisher": "Pinkvilla",
+      "published_at": "2026-12-24T10:13:38+05:30",
+      "topic": "entertainment",
+      "text_sha256": "7b70ef3830a0a11051bcea17c398356ec9063f94e9bb34387573a7a1394ecc25"
+    },
+    {
+      "id": "https://www.pinkvilla.com/entertainment/box-office/king-box-office-opening-report-shah-rukh-khan-and-siddharth-anands-action-thriller-off-to-very-good-start-1407105",
+      "title": "King Box Office Opening Report: Shah Rukh Khan and Siddharth Anand's action thriller off to Very Good start",
+      "url": "https://www.pinkvilla.com/entertainment/box-office/king-box-office-opening-report-shah-rukh-khan-and-siddharth-anands-action-thriller-off-to-very-good-start-1407105",
+      "publisher": "Pinkvilla",
+      "published_at": "2026-12-24T10:29:00+05:30",
+      "topic": "entertainment",
+      "text_sha256": "a31ea4539052babf8bc8ab7178970ff0b383a2afb0577570e0b36945ee50eb5d"
+    },
+    {
+      "id": "https://glamsham.com/tv/telly-news/divya-agarwal-and-apurva-padgaonkar-decide-to-end-marriage/",
+      "title": "Divya Agarwal And Apurva Padgaonkar Decide To End Marriage, Actress Shares Her Thoughts",
+      "url": "https://glamsham.com/tv/telly-news/divya-agarwal-and-apurva-padgaonkar-decide-to-end-marriage/",
+      "publisher": "Glamsham",
+      "published_at": "2026-12-24T16:02:56+05:30",
+      "topic": "entertainment",
+      "text_sha256": "6f8d27c58a0b984f7386ad9c56d3fa5a71535cdb014f0f0adebb639462d2e962"
+    },
+    {
+      "id": "https://glamsham.com/boc/nboc-india/shah-rukh-khans-king-takes-a-strong-start-eyes-rs-45-crore-opening-at-box-office/",
+      "title": "Shah Rukh Khan’s King Takes A Strong Start, Eyes Rs. 45 Crore Opening At Box Office",
+      "url": "https://glamsham.com/boc/nboc-india/shah-rukh-khans-king-takes-a-strong-start-eyes-rs-45-crore-opening-at-box-office/",
+      "publisher": "Glamsham",
+      "published_at": "2026-12-24T17:02:05+05:30",
+      "topic": "entertainment",
+      "text_sha256": "51c31ec7bd5c6be541c9aa6677bdccfb9ef19e643cff7e4aee476f09f1b0977c"
+    },
+    {
+      "id": "https://glamsham.com/hollywood/fashion-lifestyle/kanye-west-bianca-censori-celebrate-wedding-after-secretly-marrying-in-2022/",
+      "title": "Kanye West And Bianca Censori Finally Celebrate Their Wedding After Secretly Marrying In 2022",
+      "url": "https://glamsham.com/hollywood/fashion-lifestyle/kanye-west-bianca-censori-celebrate-wedding-after-secretly-marrying-in-2022/",
+      "publisher": "Glamsham",
+      "published_at": "2026-12-24T16:41:05+05:30",
+      "topic": "entertainment",
+      "text_sha256": "17b37afd5cd4f3bd4f9ab80566f4478d4ece11cc20272cec23febea7e5b1279b"
+    },
+    {
+      "id": "https://glamsham.com/hollywood/fashion-lifestyle/shakira-childhood-adorable-belly-dancing-throwback/",
+      "title": "Shakira Takes Fans Back To Childhood With An Adorable Belly Dancing Throwback",
+      "url": "https://glamsham.com/hollywood/fashion-lifestyle/shakira-childhood-adorable-belly-dancing-throwback/",
+      "publisher": "Glamsham",
+      "published_at": "2026-12-24T16:24:23+05:30",
+      "topic": "entertainment",
+      "text_sha256": "7d167378ba8a1287823c0ba134ed47b829e6fc92d7f675405407cafd5deaec7d"
+    },
+    {
+      "id": "https://glamsham.com/bollywood/news/king-the-scene-different-side-of-suhana-khan/",
+      "title": "The Scene That Shows A Different Side Of Suhana Khan",
+      "url": "https://glamsham.com/bollywood/news/king-the-scene-different-side-of-suhana-khan/",
+      "publisher": "Glamsham",
+      "published_at": "2026-12-24T16:57:19+05:30",
+      "topic": "entertainment",
+      "text_sha256": "f81f09365bb507f095d787f63dae269037c0547921b98ccecf852b21900ca458"
+    },
+    {
+      "id": "https://glamsham.com/bollywood/news/sunny-leone-threat-lawrence-bishnoi-gang/",
+      "title": "Sunny Leone Allegedly Targeted In Extortion Threat As Police Probe Lawrence Bishnoi Gang Link",
+      "url": "https://glamsham.com/bollywood/news/sunny-leone-threat-lawrence-bishnoi-gang/",
+      "publisher": "Glamsham",
+      "published_at": "2026-12-24T14:31:15+05:30",
+      "topic": "entertainment",
+      "text_sha256": "a40d360047149a59e0d3c6cb74e6e2c5d92994f716f5d4376bf15ef758ad0382"
+    },
+    {
+      "id": "https://ianslive.in/chiranjeevis-kaaka-makers-reveal-anurag-kashyaps-character-as-anwar-malik-in-film--20261224195501",
+      "title": "Chiranjeevi's Kaaka makers reveal Anurag Kashyap's character as Anwar Malik in film!",
+      "url": "https://ianslive.in/chiranjeevis-kaaka-makers-reveal-anurag-kashyaps-character-as-anwar-malik-in-film--20261224195501",
+      "publisher": "IANS",
+      "published_at": "2026-12-24T19:57:55+05:30",
+      "topic": "entertainment",
+      "text_sha256": "a937f53c54674b4d0e55ee9cd06cf6854ba73901e3f04a92255ed6b1213b4ce2"
+    },
+    {
+      "id": "https://ianslive.in/from-suhana-khan-to-sai-pallavi-fresh-faces-that-make-their-bollywood-theatrical-debut-in-2026--20261224203747",
+      "title": "From Suhana Khan to Sai Pallavi: Fresh faces that make their Bollywood theatrical debut in 2026",
+      "url": "https://ianslive.in/from-suhana-khan-to-sai-pallavi-fresh-faces-that-make-their-bollywood-theatrical-debut-in-2026--20261224203747",
+      "publisher": "IANS",
+      "published_at": "2026-12-24T20:53:23+05:30",
+      "topic": "entertainment",
+      "text_sha256": "d7491c04082d6431eba7a65af594586bdabf5bc791b8455294b46e580fde5353"
+    },
+    {
+      "id": "https://www.indiablooms.com/showbiz/ratan-tata-was-the-first-man-i-ever-dated-simi-garewal-recounts-her-precious-love-story-in-memoir/details",
+      "title": "'Ratan Tata was the first man I ever dated': Simi Garewal recounts her 'precious' love story in memoir | Indiablooms - First Portal on Digital News Management",
+      "url": "https://www.indiablooms.com/showbiz/ratan-tata-was-the-first-man-i-ever-dated-simi-garewal-recounts-her-precious-love-story-in-memoir/details",
+      "publisher": "India Blooms",
+      "published_at": "2026-12-24T17:17:59+05:30",
+      "topic": "entertainment",
+      "text_sha256": "03e2f8e463ebb6cbdfb9e10420573470ab223b26ae5c66fa6157f161e55d0bd2"
+    },
+    {
+      "id": "https://www.indiablooms.com/showbiz/king-surprise-aaryan-khans-post-credit-scene-hints-at-possible-face-off-with-srk-in-future-sequel/details",
+      "title": "'King' surprise: Aaryan Khan's post-credit scene hints at possible face-off with SRK in future sequel | Indiablooms - First Portal on Digital News Management",
+      "url": "https://www.indiablooms.com/showbiz/king-surprise-aaryan-khans-post-credit-scene-hints-at-possible-face-off-with-srk-in-future-sequel/details",
+      "publisher": "India Blooms",
+      "published_at": "2026-12-24T15:28:28+05:30",
+      "topic": "entertainment",
+      "text_sha256": "687a073f3085c41d4714f1915df6962ac631bf1af0b5d3a5b6a846d79765b609"
+    },
+    {
+      "id": "https://www.siasat.com/king-movie-review-king-box-office-collection-shah-rukh-khan-suhana-khan-aryan-khan-3607183/",
+      "title": "SRK's King movie review: Hit or flop? Read our honest review before you watch it",
+      "url": "https://www.siasat.com/king-movie-review-king-box-office-collection-shah-rukh-khan-suhana-khan-aryan-khan-3607183/",
+      "publisher": "The Siasat Daily",
+      "published_at": "2026-12-24T15:23:39+05:30",
+      "topic": "entertainment",
+      "text_sha256": "03df6746b4f3cc9761e0c05f2a28be2f8c2b41a4ac831634a7316006d19c7257"
+    },
+    {
+      "id": "https://www.deccanchronicle.com/entertainment/bollywood/king-srk-fever-grips-mumbais-gaiety-galaxy-theatre-2016979",
+      "title": "KING: SRK Fever Grips Mumbai's Gaiety Galaxy Theatre",
+      "url": "https://www.deccanchronicle.com/entertainment/bollywood/king-srk-fever-grips-mumbais-gaiety-galaxy-theatre-2016979",
+      "publisher": "Deccan Chronicle",
+      "published_at": "2026-12-24T10:12:56+05:30",
+      "topic": "entertainment",
+      "text_sha256": "c714b4962770bc6f528eac5b480399711a6084aa2c1a14d5c52cfaa13e46d51b"
+    },
+    {
+      "id": "https://www.deccanchronicle.com/entertainment/bollywood/salman-khans-monster-glimpse-to-be-out-soon-2016965",
+      "title": "Salman Khan’s Monster Glimpse to Be Out Soon",
+      "url": "https://www.deccanchronicle.com/entertainment/bollywood/salman-khans-monster-glimpse-to-be-out-soon-2016965",
+      "publisher": "Deccan Chronicle",
+      "published_at": "2026-12-24T08:05:42+05:30",
+      "topic": "entertainment",
+      "text_sha256": "b74d768e5165901f8a511d9c33ebf8d90795966ce75a337812f95ce09f7b0c4d"
+    },
+    {
+      "id": "https://www.deccanchronicle.com/entertainment/television/bigg-boss-20-did-yung-dsa-mock-mc-stan-with-his-trophy-in-toilet-photo-2016976",
+      "title": "Bigg Boss 20: Did Yung DSA Mock MC Stan With His Trophy-in-Toilet Photo?",
+      "url": "https://www.deccanchronicle.com/entertainment/television/bigg-boss-20-did-yung-dsa-mock-mc-stan-with-his-trophy-in-toilet-photo-2016976",
+      "publisher": "Deccan Chronicle",
+      "published_at": "2026-12-24T09:50:21+05:30",
+      "topic": "entertainment",
+      "text_sha256": "c3a72f80bf892703d0f8a85a0fbec5bc9ab9697dc64e566df42f1b53865f95b2"
+    },
+    {
+      "id": "https://www.deccanchronicle.com/entertainment/tollywood/ai-agents-remind-us-of-shankars-robot-as-red-chip-fears-return-2016980",
+      "title": "AI Agents Remind Us of Shankar’s ‘Robot’ as Red Chip Fears Return",
+      "url": "https://www.deccanchronicle.com/entertainment/tollywood/ai-agents-remind-us-of-shankars-robot-as-red-chip-fears-return-2016980",
+      "publisher": "Deccan Chronicle",
+      "published_at": "2026-12-24T10:17:16+05:30",
+      "topic": "entertainment",
+      "text_sha256": "17df77b8047735e7146e9234c15914859a8315126baf178ac131cf26af1d99f2"
+    },
+    {
+      "id": "https://www.deccanchronicle.com/entertainment/hollywood/clint-eastwoods-cause-of-death-revealed-hollywood-legend-dies-at-96-2017037",
+      "title": "Clint Eastwood's Cause of Death Revealed",
+      "url": "https://www.deccanchronicle.com/entertainment/hollywood/clint-eastwoods-cause-of-death-revealed-hollywood-legend-dies-at-96-2017037",
+      "publisher": "Deccan Chronicle",
+      "published_at": "2026-12-24T13:54:51+05:30",
+      "topic": "entertainment",
+      "text_sha256": "21606f432e43766b52e0ce14518768b6746024600c5f8817a9c3954c42b259c0"
+    },
+    {
+      "id": "https://www.deccanchronicle.com/entertainment/bollywood/fans-celebrate-king-release-heap-praises-on-srk-and-suhana-2017042",
+      "title": "Fans Celebrate KING Release, Heap Praises on SRK and Suhana",
+      "url": "https://www.deccanchronicle.com/entertainment/bollywood/fans-celebrate-king-release-heap-praises-on-srk-and-suhana-2017042",
+      "publisher": "Deccan Chronicle",
+      "published_at": "2026-12-24T14:41:59+05:30",
+      "topic": "entertainment",
+      "text_sha256": "f9ebba72ab5f8f238e07714bc88c08e33c9e293287a6217e25d8d9cb94b60ba8"
+    },
+    {
+      "id": "https://www.siasat.com/bigg-boss-20-row-pakistani-actresses-rally-behind-qazi-touqeer-3606976/",
+      "title": "Bigg Boss 20 row: Pakistani actresses rally behind Qazi Touqeer",
+      "url": "https://www.siasat.com/bigg-boss-20-row-pakistani-actresses-rally-behind-qazi-touqeer-3606976/",
+      "publisher": "The Siasat Daily",
+      "published_at": "2026-12-24T13:14:05+05:30",
+      "topic": "entertainment",
+      "text_sha256": "988d2d648b814f1461c5e9b34f866f0984020082dcf3d85059f34b031b4dfcd3"
+    },
+    {
+      "id": "https://ianslive.in/sara-ali-khan-calls-portrayal-of-rinku-in-atrangi-re-psychologically-fulfilling-experience-on-films-5th-anniversary--20261224144951",
+      "title": "Sara Ali Khan calls portrayal of Rinku in ‘Atrangi Re’, psychologically fulfilling experience on film’s 5th anniversary",
+      "url": "https://ianslive.in/sara-ali-khan-calls-portrayal-of-rinku-in-atrangi-re-psychologically-fulfilling-experience-on-films-5th-anniversary--20261224144951",
+      "publisher": "IANS",
+      "published_at": "2026-12-24T15:40:09+05:30",
+      "topic": "entertainment",
+      "text_sha256": "17fc1180d571211c4c8559ea1c5631036983e307538187af945154fc0b58a633"
+    },
+    {
+      "id": "https://www.oneindia.com/entertainment/king-movie-review-whats-good-whats-bad-in-shah-rukhs-film-8298775.html",
+      "title": "King Movie Review: What's Good, What's Bad In Shah Rukh's Film?",
+      "url": "https://www.oneindia.com/entertainment/king-movie-review-whats-good-whats-bad-in-shah-rukhs-film-8298775.html",
+      "publisher": "Oneindia",
+      "published_at": "2026-12-24T11:24:18+05:30",
+      "topic": "entertainment",
+      "text_sha256": "3f6c8a659b6bd26d146537d4403aa9f567127e0e44eddde1f2182e39bc3a3274"
+    },
+    {
+      "id": "https://www.deccanchronicle.com/entertainment/tollywood/rojas-reunion-picture-takes-fans-back-to-the-golden-days-of-90s-cinema-2017040",
+      "title": "Roja’s Reunion Picture Takes Fans Back to the Golden Days of 90s Cinema",
+      "url": "https://www.deccanchronicle.com/entertainment/tollywood/rojas-reunion-picture-takes-fans-back-to-the-golden-days-of-90s-cinema-2017040",
+      "publisher": "Deccan Chronicle",
+      "published_at": "2026-12-24T14:22:50+05:30",
+      "topic": "entertainment",
+      "text_sha256": "30304724e118d1bf48311808f634b1d762eb635da3e79921ce458eea4bb0c18f"
+    },
+    {
+      "id": "https://ianslive.in/harrdy-sandhu-recalls-shooting-wedding-sequence-with-ananya-panday-for-in-your-eyes-daaru--20261224150304",
+      "title": "Harrdy Sandhu recalls shooting wedding sequence with Ananya Panday for 'In Your Eyes (Daaru)'",
+      "url": "https://ianslive.in/harrdy-sandhu-recalls-shooting-wedding-sequence-with-ananya-panday-for-in-your-eyes-daaru--20261224150304",
+      "publisher": "IANS",
+      "published_at": "2026-12-24T15:13:52+05:30",
+      "topic": "current_affairs",
+      "text_sha256": "c2970cdfcf52d54172f54d4e26e63dd759f3634e96b9cf07659c67e979067308"
+    },
+    {
+      "id": "https://www.business-standard.com/industry/news/keystone-realtors-rustomjee-japan-marubeni-real-estate-investment-mou-india-126122400603_1.html",
+      "title": "Rustomjee, Japan's Marubeni sign MoU to explore real estate investments",
+      "url": "https://www.business-standard.com/industry/news/keystone-realtors-rustomjee-japan-marubeni-real-estate-investment-mou-india-126122400603_1.html",
+      "publisher": "Business Standard",
+      "published_at": "2026-12-24T15:09:33+05:30",
+      "topic": "current_affairs",
+      "text_sha256": "07484e89c27e2fe3e409922459e7194c2503ccf71e83f30fe2e9ec45ef19d7eb"
+    },
+    {
+      "id": "https://www.orissapost.com/odisha-mulls-doubling-livelihood-aid-for-fishermen-scientific-mapping-of-turtle-nesting-beach/",
+      "title": "Odisha mulls doubling livelihood aid for fishermen, scientific mapping of turtle nesting beach",
+      "url": "https://www.orissapost.com/odisha-mulls-doubling-livelihood-aid-for-fishermen-scientific-mapping-of-turtle-nesting-beach/",
+      "publisher": "OrissaPost",
+      "published_at": "2026-12-24T15:16:27+05:30",
+      "topic": "current_affairs",
+      "text_sha256": "4468fd154cc825d0e08e3968dcb823d68693b1017dbe2e4e0a6acafff2d681bd"
+    },
+    {
+      "id": "https://ianslive.in/arjun-bijlani-reveals-how-he-plans-to-celebrate-christmas-with-wife-neha-and-son-ayaan--20261224142703",
+      "title": "Arjun Bijlani reveals how he plans to celebrate Christmas with wife Neha and son Ayaan",
+      "url": "https://ianslive.in/arjun-bijlani-reveals-how-he-plans-to-celebrate-christmas-with-wife-neha-and-son-ayaan--20261224142703",
+      "publisher": "IANS",
+      "published_at": "2026-12-24T14:28:22+05:30",
+      "topic": "current_affairs",
+      "text_sha256": "7d59af8edc834d1f1ad7189d1d7ef3e0142c5831ea1b6e9c7f2bc4c479d710e5"
+    },
+    {
+      "id": "https://ianslive.in/bhumi-pednekkar-shares-how-imran-khan-supported-her-when-she-was-crumbling-thank-you-for-fighting-for-me--20261224140902",
+      "title": "Bhumi Pednekkar shares how Imran Khan supported her when she was 'crumbling': 'Thank you for fighting for me'",
+      "url": "https://ianslive.in/bhumi-pednekkar-shares-how-imran-khan-supported-her-when-she-was-crumbling-thank-you-for-fighting-for-me--20261224140902",
+      "publisher": "IANS",
+      "published_at": "2026-12-24T14:12:37+05:30",
+      "topic": "current_affairs",
+      "text_sha256": "b9312bc0cba6fedebd1a43161d637aef48e52d7bc0a165746c172efafb727463"
+    },
+    {
+      "id": "https://ianslive.in/winning-the-title-is-special-but-i-want-to-continue-improving-says-pvls-mvp-nihal-ck--20261224145456",
+      "title": "'Winning the title is special, but I want to continue improving,' says PVL’s MVP Nihal CK",
+      "url": "https://ianslive.in/winning-the-title-is-special-but-i-want-to-continue-improving-says-pvls-mvp-nihal-ck--20261224145456",
+      "publisher": "IANS",
+      "published_at": "2026-12-24T14:56:56+05:30",
+      "topic": "current_affairs",
+      "text_sha256": "c575b074045443cd75e953f9f61c7b8ee1a8bdb250b43664721709ec4d63c8b5"
+    },
+    {
+      "id": "https://www.business-standard.com/markets/news/bosch-share-price-slips-11-on-huge-volume-after-34-rally-in-past-1-month-126122400477_1.html",
+      "title": "Bosch share price slips 11% on huge volume after 34% rally in one month",
+      "url": "https://www.business-standard.com/markets/news/bosch-share-price-slips-11-on-huge-volume-after-34-rally-in-past-1-month-126122400477_1.html",
+      "publisher": "Business Standard",
+      "published_at": "2026-12-24T13:51:47+05:30",
+      "topic": "current_affairs",
+      "text_sha256": "dbd5983ff0f676411e43d58d73a0876d6f42062a7662c5babf8cd94d081288aa"
+    },
+    {
+      "id": "https://www.businesstoday.in/markets/stocks/story/gmdc-shares-surge-13-can-the-rare-earth-stock-sustain-its-sharp-upmove-575538-2026-12-24",
+      "title": "GMDC shares surge 13%: Can the rare earth stock sustain its sharp upmove?",
+      "url": "https://www.businesstoday.in/markets/stocks/story/gmdc-shares-surge-13-can-the-rare-earth-stock-sustain-its-sharp-upmove-575538-2026-12-24",
+      "publisher": "Business Today",
+      "published_at": "2026-12-24T15:23:48+05:30",
+      "topic": "current_affairs",
+      "text_sha256": "0369f635d028ffd7678044c3ca3c65a713bb819fcfe05ae36e7d92866b7a7ea7"
+    },
+    {
+      "id": "https://www.businesstoday.in/markets/stocks/story/yes-bank-shares-jump-10-how-strong-is-this-upmove-575533-2026-12-24",
+      "title": "YES Bank shares jump 10%; how strong is this upmove?",
+      "url": "https://www.businesstoday.in/markets/stocks/story/yes-bank-shares-jump-10-how-strong-is-this-upmove-575533-2026-12-24",
+      "publisher": "Business Today",
+      "published_at": "2026-12-24T14:59:37+05:30",
+      "topic": "current_affairs",
+      "text_sha256": "c7e2c2802673cbf71547feeb5f84ae83048657fa518e0d8891473b84d5a76f6c"
+    },
+    {
+      "id": "https://ianslive.in/ektaa-kapoor-office-firing-case-case-registered-against-accused-tushar-khokhariya-after-encounter--20261224143830",
+      "title": "Ektaa Kapoor office firing case: Case registered against accused Tushar Khokhariya after encounter",
+      "url": "https://ianslive.in/ektaa-kapoor-office-firing-case-case-registered-against-accused-tushar-khokhariya-after-encounter--20261224143830",
+      "publisher": "IANS",
+      "published_at": "2026-12-24T14:56:53+05:30",
+      "topic": "current_affairs",
+      "text_sha256": "5289b615d671032bc88041b1a69d42b6bf1d9dc6216dbe824796ed7b66aef6c6"
+    },
+    {
+      "id": "https://www.businesstoday.in/india/story/indias-online-dining-market-to-hit-rs17000-crore-in-2026-whats-driving-the-boom-575504-2026-12-24",
+      "title": "India’s online dining market to reach ₹17,000 crore in 2026. What’s driving the boom?",
+      "url": "https://www.businesstoday.in/india/story/indias-online-dining-market-to-hit-rs17000-crore-in-2026-whats-driving-the-boom-575504-2026-12-24",
+      "publisher": "Business Today",
+      "published_at": "2026-12-24T14:59:58+05:30",
+      "topic": "current_affairs",
+      "text_sha256": "3f0198167b1444e66a3c755271406aca6920f1c6b6cdd4d32cee8bc0d890a6ff"
+    },
+    {
+      "id": "https://ianslive.in/padikkal-is-silky-smooth-if-hes-at-his-best-watson--20261224134710",
+      "title": "Padikkal is silky smooth if he’s at his best: Watson",
+      "url": "https://ianslive.in/padikkal-is-silky-smooth-if-hes-at-his-best-watson--20261224134710",
+      "publisher": "IANS",
+      "published_at": "2026-12-24T13:48:55+05:30",
+      "topic": "current_affairs",
+      "text_sha256": "bc8aac2e60109bcca5ceaae018168ae98fe6aa05a0d9a78ad9233efe53d7b605"
+    },
+    {
+      "id": "https://ianslive.in/honda-cars-india-to-hike-vehicle-prices-by-up-to-rs-29000-from-january-1--20261224140939",
+      "title": "Honda Cars India to hike vehicle prices by up to Rs 29,000 from January 1",
+      "url": "https://ianslive.in/honda-cars-india-to-hike-vehicle-prices-by-up-to-rs-29000-from-january-1--20261224140939",
+      "publisher": "IANS",
+      "published_at": "2026-12-24T14:12:38+05:30",
+      "topic": "current_affairs",
+      "text_sha256": "041abacd138148e468614b660db3b87afe084dde60d1c53c1aefe379d9bbdfe0"
+    },
+    {
+      "id": "https://www.businesstoday.in/technology/news/story/restricted-nvidia-blackwell-chips-found-in-china-heres-how-an-unusual-gpu-name-led-to-the-discovery-575459-2026-12-24",
+      "title": "Restricted Nvidia Blackwell chips found in China: Here's how an unusual GPU name led to the discovery",
+      "url": "https://www.businesstoday.in/technology/news/story/restricted-nvidia-blackwell-chips-found-in-china-heres-how-an-unusual-gpu-name-led-to-the-discovery-575459-2026-12-24",
+      "publisher": "Business Today",
+      "published_at": "2026-12-24T14:03:47+05:30",
+      "topic": "current_affairs",
+      "text_sha256": "53329068c0facb2419f3ffa1c82656b89fbd7b884c8d795301e7be9b83aaede8"
+    },
+    {
+      "id": "https://ianslive.in/manoj-manchu-starrer-david-reddys-shooting-wrapped--20261224140836",
+      "title": "Manoj Manchu-starrer David Reddy's shooting wrapped!",
+      "url": "https://ianslive.in/manoj-manchu-starrer-david-reddys-shooting-wrapped--20261224140836",
+      "publisher": "IANS",
+      "published_at": "2026-12-24T14:09:58+05:30",
+      "topic": "current_affairs",
+      "text_sha256": "7ad42840e68e4c70d1b1760c09d05897f779f66217216e767b16435d80b0b5b1"
+    },
+    {
+      "id": "https://www.business-standard.com/industry/news/ex-bureaucrat-seeks-disclosure-of-16-371-cr-ril-gas-migration-settlement-126122400493_1.html",
+      "title": "Ex-bureaucrat seeks disclosure of ₹16,371 cr RIL gas migration settlement",
+      "url": "https://www.business-standard.com/industry/news/ex-bureaucrat-seeks-disclosure-of-16-371-cr-ril-gas-migration-settlement-126122400493_1.html",
+      "publisher": "Business Standard",
+      "published_at": "2026-12-24T15:07:00+05:30",
+      "topic": "current_affairs",
+      "text_sha256": "ecd6bedcbe72418d834e8f506244871de39973bed2f679c01fd1eaafbe0c6fa9"
+    },
+    {
+      "id": "https://ianslive.in/indias-growing-integration-with-global-markets-opening-new-opportunities-pm-modi--20261224135102",
+      "title": "India's growing integration with global markets opening new opportunities: PM Modi",
+      "url": "https://ianslive.in/indias-growing-integration-with-global-markets-opening-new-opportunities-pm-modi--20261224135102",
+      "publisher": "IANS",
+      "published_at": "2026-12-24T14:00:12+05:30",
+      "topic": "current_affairs",
+      "text_sha256": "89c6ab5493213fd9dad3a190eec5d83a2649da526e25febafcdaab678f007ae7"
+    },
+    {
+      "id": "https://ianslive.in/sitharaman-tables-banking-reforms-bill-in-lok-sabha-to-raise-fdi-limit-in-psbs-to-49-per-cent--20261224141203",
+      "title": "FM Sitharaman tables banking reforms Bill in LS to raise FDI limit in PSBs to 49 pc",
+      "url": "https://ianslive.in/sitharaman-tables-banking-reforms-bill-in-lok-sabha-to-raise-fdi-limit-in-psbs-to-49-per-cent--20261224141203",
+      "publisher": "IANS",
+      "published_at": "2026-12-24T14:34:25+05:30",
+      "topic": "current_affairs",
+      "text_sha256": "ccac26287c4f58904f06b716167f155fb9ab4db84d4483a571382988b3a8b2a9"
+    },
+    {
+      "id": "https://ianslive.in/boeing-airbus-sourcing-aircraft-components-worth-over-25-billion-annually-from-india-minister--20261224141803",
+      "title": "Boeing, Airbus sourcing aircraft components worth over $2.5 billion annually from India: Minister",
+      "url": "https://ianslive.in/boeing-airbus-sourcing-aircraft-components-worth-over-25-billion-annually-from-india-minister--20261224141803",
+      "publisher": "IANS",
+      "published_at": "2026-12-24T14:34:28+05:30",
+      "topic": "current_affairs",
+      "text_sha256": "d42d01686712f15afde317dae1176ef0f5b0b64d55f2bbd6d67cf4c2981d0b10"
+    },
+    {
+      "id": "https://ianslive.in/tiger-shroff-begins-prepping-for-2027-shares-glimpse-of-his-body-transformation--20261224144803",
+      "title": "Tiger Shroff begins prepping for 2027, shares glimpse of his body transformation",
+      "url": "https://ianslive.in/tiger-shroff-begins-prepping-for-2027-shares-glimpse-of-his-body-transformation--20261224144803",
+      "publisher": "IANS",
+      "published_at": "2026-12-24T14:54:25+05:30",
+      "topic": "current_affairs",
+      "text_sha256": "024e8fa5650342acb40bd2548cd023fb3bb848e1077ace9d90cf2276fa3cce80"
+    },
+    {
+      "id": "https://www.business-standard.com/markets/news/hpcl-ioc-flag-golden-crossover-bpcl-lags-here-s-what-analysts-say-126122400529_1.html",
+      "title": "HPCL, IOC flag 'Golden Crossover', BPCL lags; here's what analysts say",
+      "url": "https://www.business-standard.com/markets/news/hpcl-ioc-flag-golden-crossover-bpcl-lags-here-s-what-analysts-say-126122400529_1.html",
+      "publisher": "Business Standard",
+      "published_at": "2026-12-24T14:21:58+05:30",
+      "topic": "current_affairs",
+      "text_sha256": "42d84db803a166dd1dafd5603177af83bb9525acd8e3a80f84fbb89c492bdf0d"
+    },
+    {
+      "id": "https://ianslive.in/imtiaz-ali-reacts-to-naseeruddin-shahs-statement-on-aditya-dhar-he-does-not-mince-his-words-when-hes-uncomfortable--20261224142137",
+      "title": "Imtiaz Ali reacts to Naseeruddin Shah’s statement on Aditya Dhar: He does not mince his words when he's uncomfortable",
+      "url": "https://ianslive.in/imtiaz-ali-reacts-to-naseeruddin-shahs-statement-on-aditya-dhar-he-does-not-mince-his-words-when-hes-uncomfortable--20261224142137",
+      "publisher": "IANS",
+      "published_at": "2026-12-24T14:34:02+05:30",
+      "topic": "current_affairs",
+      "text_sha256": "d8f6bd9ad51c18ede5d1e4567d830a42bff5cb43d8d6ed8644b532c265331e63"
+    },
+    {
+      "id": "https://ianslive.in/b-town-beauties-kareena-shilpa-shetty-urmila-matondkar-wish-anil-kapoor-as-he-turns-70--20261224144044",
+      "title": "B town beauties Kareena, Shilpa Shetty, Urmila Matondkar wish Anil Kapoor as he turns 70",
+      "url": "https://ianslive.in/b-town-beauties-kareena-shilpa-shetty-urmila-matondkar-wish-anil-kapoor-as-he-turns-70--20261224144044",
+      "publisher": "IANS",
+      "published_at": "2026-12-24T14:47:25+05:30",
+      "topic": "current_affairs",
+      "text_sha256": "096fd60b969031ef38261c6e3927e0028911fcb3c5b219fb524c43968de708eb"
+    },
+    {
+      "id": "https://ianslive.in/113-disappearances-railway-disruptions-expose-balochistan-turmoil-as-pakistan-blames-india--20261224105555",
+      "title": "113 disappearances, railway disruptions expose Balochistan turmoil as Pakistan blames India",
+      "url": "https://ianslive.in/113-disappearances-railway-disruptions-expose-balochistan-turmoil-as-pakistan-blames-india--20261224105555",
+      "publisher": "IANS",
+      "published_at": "2026-12-24T11:28:57+05:30",
+      "topic": "current_affairs",
+      "text_sha256": "972281829b056129f564bf3ec6808c1e62e482bd7057ad7e457159ade2933fcf"
+    },
+    {
+      "id": "https://www.orissapost.com/conduct-studies-on-illegal-fraudulent-transfer-of-tribal-land-par-panel-to-pesa-states/",
+      "title": "Conduct studies on illegal, fraudulent transfer of tribal land: Par panel to PESA states",
+      "url": "https://www.orissapost.com/conduct-studies-on-illegal-fraudulent-transfer-of-tribal-land-par-panel-to-pesa-states/",
+      "publisher": "OrissaPost",
+      "published_at": "2026-12-24T17:41:33+05:30",
+      "topic": "current_affairs",
+      "text_sha256": "74382a058659e70e78d3d6c6af33edaa9647be331c0601bd1604963d3e3a3f37"
+    },
+    {
+      "id": "https://ianslive.in/india-meets-over-90-pc-of-domestic-requirement-of-key-medical-isotope-for-cancer-treatment--20261224171803",
+      "title": "India meets over 90 pc of domestic requirement of key medical isotope for cancer treatment",
+      "url": "https://ianslive.in/india-meets-over-90-pc-of-domestic-requirement-of-key-medical-isotope-for-cancer-treatment--20261224171803",
+      "publisher": "IANS",
+      "published_at": "2026-12-24T17:19:51+05:30",
+      "topic": "current_affairs",
+      "text_sha256": "e046b168956a15684284af556128fa936f34b283dc021cea84b9f5eb906ca73e"
+    },
+    {
+      "id": "https://ianslive.in/indian-bus-driver-injures-21-people-in-singapore-shot-dead-by-police--20261224130514",
+      "title": "Indian bus driver rams into multiple vehicles, injures 21 people in Singapore; shot dead by police",
+      "url": "https://ianslive.in/indian-bus-driver-injures-21-people-in-singapore-shot-dead-by-police--20261224130514",
+      "publisher": "IANS",
+      "published_at": "2026-12-24T13:21:09+05:30",
+      "topic": "current_affairs",
+      "text_sha256": "c0eb86edcbfc7e14fbc0f44a989b7d1cb3a6bcf67b0db5a08f8a8144c12049dd"
+    },
+    {
+      "id": "https://ianslive.in/choose-words-carefully-harsh-vardhan-shringla-on-rahul-gandhis-traitor-remark--20261224145606",
+      "title": "'Choose words carefully': Harsh Vardhan Shringla on Rahul Gandhi's 'traitor' remark",
+      "url": "https://ianslive.in/choose-words-carefully-harsh-vardhan-shringla-on-rahul-gandhis-traitor-remark--20261224145606",
+      "publisher": "IANS",
+      "published_at": "2026-12-24T15:55:10+05:30",
+      "topic": "current_affairs",
+      "text_sha256": "bfcd125de2209d61fa89f983f2f9869a595c41643ecd7c4da268f66ceb944904"
+    },
+    {
+      "id": "https://www.business-standard.com/companies/news/indian-artists-raza-bendre-hore-among-eight-to-set-new-auction-records-126122301148_1.html",
+      "title": "Indian artists Raza, Bendre, Hore among eight to set new auction records",
+      "url": "https://www.business-standard.com/companies/news/indian-artists-raza-bendre-hore-among-eight-to-set-new-auction-records-126122301148_1.html",
+      "publisher": "Business Standard",
+      "published_at": "2026-12-24T17:17:20+05:30",
+      "topic": "current_affairs",
+      "text_sha256": "bf0388057b7cf50e2589b81dac112280600b6374b955c55117004a31749bdd31"
+    },
+    {
+      "id": "https://ianslive.in/punjabs-youth-falling-prey-to-drugs-even-children-as-young-as-eight-affected-harsimrat-kaur--20261224151446",
+      "title": "Punjab's youth falling prey to drugs, even children as young as eight affected: Harsimrat Kaur",
+      "url": "https://ianslive.in/punjabs-youth-falling-prey-to-drugs-even-children-as-young-as-eight-affected-harsimrat-kaur--20261224151446",
+      "publisher": "IANS",
+      "published_at": "2026-12-24T15:38:31+05:30",
+      "topic": "current_affairs",
+      "text_sha256": "4f67c4ffccd7518512b953b3a68076a44d0f3ade89e9cfb95715ebf32b666470"
+    },
+    {
+      "id": "https://ianslive.in/pmegp-scheme-creates-over-36-lakh-jobs-surpasses-target--20261224161503",
+      "title": "PMEGP scheme creates over 36 lakh jobs, surpasses target",
+      "url": "https://ianslive.in/pmegp-scheme-creates-over-36-lakh-jobs-surpasses-target--20261224161503",
+      "publisher": "IANS",
+      "published_at": "2026-12-24T16:41:37+05:30",
+      "topic": "current_affairs",
+      "text_sha256": "b58cd05456e64ba0661b4943c007d2a499577f96a260e7ee5863d088dbc8bc60"
+    },
+    {
+      "id": "https://ianslive.in/manisha-koirala-takes-a-nostalgic-trip-down-memory-lane-at-anil-kapoors-70th-birthday-bash--20261224171820",
+      "title": "Manisha Koirala takes a nostalgic trip down memory lane at Anil Kapoor's 70th birthday bash",
+      "url": "https://ianslive.in/manisha-koirala-takes-a-nostalgic-trip-down-memory-lane-at-anil-kapoors-70th-birthday-bash--20261224171820",
+      "publisher": "IANS",
+      "published_at": "2026-12-24T17:23:11+05:30",
+      "topic": "current_affairs",
+      "text_sha256": "f83bffedb1f6482a4512a45545c747c7aba4f96adc67af92adf09e68010ae2d6"
+    },
+    {
+      "id": "https://ianslive.in/rs-discusses-private-members-bill-seeking-paid-parental-care-leave--20261224150707",
+      "title": "RS discusses private member's bill seeking paid parental care leave",
+      "url": "https://ianslive.in/rs-discusses-private-members-bill-seeking-paid-parental-care-leave--20261224150707",
+      "publisher": "IANS",
+      "published_at": "2026-12-24T15:40:36+05:30",
+      "topic": "current_affairs",
+      "text_sha256": "737383368b6a42a21d68bd52b08fe624c2581fc75d030f794e5ce489b25f7abd"
+    },
+    {
+      "id": "https://ianslive.in/hasinas-return-puts-india-on-alert-disinformation-minority-attacks-and-northeast-spillovers--20261224112917",
+      "title": "Hasina’s return puts India on alert: Disinformation, minority attacks and northeast spillovers",
+      "url": "https://ianslive.in/hasinas-return-puts-india-on-alert-disinformation-minority-attacks-and-northeast-spillovers--20261224112917",
+      "publisher": "IANS",
+      "published_at": "2026-12-24T12:13:59+05:30",
+      "topic": "current_affairs",
+      "text_sha256": "8addc13c3553532cc288e1df26fb9f1c756d1b5d40313acce53c61385864fae1"
+    },
+    {
+      "id": "https://ianslive.in/true-friend-tells-the-truth-sp-leaders-after-akhilesh-flags-rahuls-traitor-remark--20261224134539",
+      "title": "'True friend tells the truth': SP leaders after Akhilesh flags Rahul's 'traitor' remark",
+      "url": "https://ianslive.in/true-friend-tells-the-truth-sp-leaders-after-akhilesh-flags-rahuls-traitor-remark--20261224134539",
+      "publisher": "IANS",
+      "published_at": "2026-12-24T15:49:47+05:30",
+      "topic": "current_affairs",
+      "text_sha256": "808904d78762730f17a0345d4c1d8987241d2c7d9c7e66f95e24fac2f02c5c1c"
+    },
+    {
+      "id": "https://ianslive.in/cabinet-okays-two-projects-worth-rs-11220-crore-for-new-railway-lines-in-odisha--20261224154203",
+      "title": "Cabinet okays two projects worth Rs 11,220 crore for new railway lines in Odisha",
+      "url": "https://ianslive.in/cabinet-okays-two-projects-worth-rs-11220-crore-for-new-railway-lines-in-odisha--20261224154203",
+      "publisher": "IANS",
+      "published_at": "2026-12-24T15:50:39+05:30",
+      "topic": "current_affairs",
+      "text_sha256": "4f146a95d92c22da35dc1b58bf07a7abfeeda594a400221dfec3d4393fedf387"
+    },
+    {
+      "id": "https://ianslive.in/rbi-rejects-182-and-364-day-treasury-bill-bids-amid-liquidity-deficit--20261224102300",
+      "title": "RBI rejects 182 and 364-day Treasury bill bids amid liquidity deficit",
+      "url": "https://ianslive.in/rbi-rejects-182-and-364-day-treasury-bill-bids-amid-liquidity-deficit--20261224102300",
+      "publisher": "IANS",
+      "published_at": "2026-12-24T10:25:21+05:30",
+      "topic": "current_affairs",
+      "text_sha256": "c2b53a6b9b97f8fca22e36ccaa442b011bed686b9a007f1117135b7e96e0ef28"
+    },
+    {
+      "id": "https://ianslive.in/adani-international-school-hosts-gujarats-first-ib-festival-of-hope-towards-inclusive-future--20261224112703",
+      "title": "Adani International School hosts Gujarat's first IB ‘Festival of Hope’ towards inclusive future",
+      "url": "https://ianslive.in/adani-international-school-hosts-gujarats-first-ib-festival-of-hope-towards-inclusive-future--20261224112703",
+      "publisher": "IANS",
+      "published_at": "2026-12-24T11:35:40+05:30",
+      "topic": "current_affairs",
+      "text_sha256": "2029be88614c54fd0dc8ddfdec806421d9b8297f195ba794f4c59e99277cc1af"
+    },
+    {
+      "id": "https://ianslive.in/will-use-traitor-word-again-dont-care-if-someone-has-problem-rahul-on-akhileshs-objection--20261224122641",
+      "title": "Will say it again, don't care if someone has problem: Rahul on Akhilesh's 'traitors' objection",
+      "url": "https://ianslive.in/will-use-traitor-word-again-dont-care-if-someone-has-problem-rahul-on-akhileshs-objection--20261224122641",
+      "publisher": "IANS",
+      "published_at": "2026-12-24T12:37:31+05:30",
+      "topic": "current_affairs",
+      "text_sha256": "b637626f360ea9adf96b9795f3c0d045ec6ba9d840ef4171926d64d802eb7559"
+    },
+    {
+      "id": "https://ianslive.in/ex-minister-veena-george-drama-three-police-officers-suspended--20261224104934",
+      "title": "Three cops suspended for falsely implicating KSU workers in ex-Kerala Minister Veena George attack case",
+      "url": "https://ianslive.in/ex-minister-veena-george-drama-three-police-officers-suspended--20261224104934",
+      "publisher": "IANS",
+      "published_at": "2026-12-24T11:51:32+05:30",
+      "topic": "current_affairs",
+      "text_sha256": "185ec274978d99be851a687014e38b8dd97ac00c0ea80b7da51187d2239bc791"
+    }
+  ]
+}

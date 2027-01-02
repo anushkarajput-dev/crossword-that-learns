@@ -13,7 +13,6 @@ from engine.news.snapshot import RAW_DIR, Article, Snapshot
 INDIA = timezone(timedelta(hours=5, minutes=30))
 WANTED = {"sports": 35, "entertainment": 35, "current_affairs": 40}
 MINIMUM = 12  # per topic; fewer than this and the day is not usable
-MAX_PAGES = 4
 MIN_TEXT = 600  # characters; shorter usually means a cut-off article or a photo caption
 NOT_NEWS = re.compile(r"\b(horoscope|live updates?|live blog|live score|watch:|in pics|photos:|wordle|lottery|sponsored)\b", re.I)
 
@@ -30,13 +29,18 @@ class RawArticle:
     publisher: str
     published_at: datetime  # must carry a timezone
     text: str
-    duplicate: bool = False
 
 
 class Provider(Protocol):
     name: str
 
-    def search(self, start: date, end: date, topic: str, page: int) -> list[RawArticle]: ...
+    def articles(self, day: date) -> dict[str, list[RawArticle]]: ...  # by topic, best first
+
+
+def day_bounds(day: date) -> tuple[datetime, datetime]:
+    """Midnight to midnight in India, as UTC times."""
+    start = datetime(day.year, day.month, day.day, tzinfo=INDIA).astimezone(timezone.utc)
+    return start, start + timedelta(days=1)
 
 
 def _headline_words(title: str) -> frozenset[str]:
@@ -50,8 +54,6 @@ def _same_story(a: frozenset[str], b: frozenset[str]) -> bool:
 def _reject_reason(raw: RawArticle, day: date) -> str | None:
     if raw.published_at.astimezone(INDIA).date() != day:
         return "published on another day (India time)"
-    if raw.duplicate:
-        return "marked as a duplicate"
     if not raw.title.strip() or not raw.url.startswith(("http://", "https://")):
         return "no headline or link"
     if NOT_NEWS.search(raw.title):
@@ -65,22 +67,17 @@ def collect(day: date, provider: Provider) -> Snapshot:
     """One Indian calendar day, midnight to midnight, in a fixed order."""
     excluded: Counter[str] = Counter()
     candidates: dict[str, list[RawArticle]] = {}
-    for topic, wanted in WANTED.items():
+    found = provider.articles(day)
+    for topic in WANTED:
         seen: dict[str, RawArticle] = {}
-        for page in range(1, MAX_PAGES + 1):
-            # An Indian day starts at 18:30 the evening before in UTC, so ask for both UTC days.
-            batch = provider.search(day - timedelta(days=1), day, topic, page)
-            for raw in batch:
-                if raw.url in seen:
-                    continue
-                reason = _reject_reason(raw, day)
-                if reason:
-                    excluded[reason] += 1
-                else:
-                    seen[raw.url] = raw
-            # Collect spares, because some are dropped below as repeats or mixed-topic stories.
-            if not batch or len(seen) >= wanted * 1.5:
-                break
+        for raw in found.get(topic, []):
+            if raw.url in seen:
+                continue
+            reason = _reject_reason(raw, day)
+            if reason:
+                excluded[reason] += 1
+            else:
+                seen[raw.url] = raw
         candidates[topic] = list(seen.values())
 
     topics_per_url = Counter(raw.url for raws in candidates.values() for raw in raws)

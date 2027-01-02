@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-2",
+  "news_date": "2026-12-22",
+  "grid": [
+    "#BIRLA###",
+    "##P###O##",
+    "#MOHANLAL",
+    "######Y##",
+    "STADIUM#E",
+    "######P#V",
+    "FRANCHISE",
+    "######C#N",
+    "PRABHAS#T"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 2,
+      "answer": "BIRLA",
+      "clue": "Business group heading RCB's new owners, wished an IPL hat-trick by Mallya",
+      "topic": "sports",
+      "source": {
+        "title": "Onwards and upwards for IPL title hat-trick: Vijay Mallya extends best wishes to new RCB owners",
+        "url": "https://ianslive.in/onwards-and-upwards-for-ipl-title-hat-trick-vijay-mallya-extends-best-wishes-to-new-rcb-owners--20261222125716",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "IPO",
+      "clue": "Stock-market debut that helped 138 Indian companies raise a record sum in 2026",
+      "topic": "current_affairs",
+      "source": {
+        "title": "India's IPO fundraising hits record Rs 1.97 lakh crore in 2026",
+        "url": "https://ianslive.in/indias-ipo-fundraising-hits-record-rs-197-lakh-crore-in-2026--20261222114959",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 7,
+      "answer": "OLYMPICS",
+      "clue": "Global games where Telangana's gold winners are promised government jobs alongside cash",
+      "topic": "sports",
+      "source": {
+        "title": "Revanth Reddy Announces Rs.6 Crore Reward for Olympic Gold Medalists",
+        "url": "https://www.deccanchronicle.com/southern-states/telangana/revanth-reddy-announces-rs6-cr-reward-for-olympic-gold-medalists-2016423",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 2,
+      "answer": "MOHANLAL",
+      "clue": "Malayalam star whose upcoming Christmas release crossed Rs 5 crore in Kerala pre-sales",
+      "topic": "entertainment",
+      "source": {
+        "title": "Athimanoharam Kerala Advance Booking Day 1: Mohanlal's Film Crosses ₹5 Crore In Kerala Pre-Sales",
+        "url": "https://www.filmibeat.com/malayalam/news/2026/athimanoharam-kerala-advance-booking-day-1-mohanlal-film-crosses-5-crore-in-kerala-pre-sales-542007.html",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "STADIUM",
+      "clue": "Gachibowli venue hosting President Droupadi Murmu for the Khelo India closing ceremony",
+      "topic": "sports",
+      "source": {
+        "title": "Telangana Sets Sight On Olympic Gold",
+        "url": "https://www.deccanchronicle.com/southern-states/telangana/telangana-sets-sight-on-olympic-gold-2016527",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 9,
+      "answer": "EVENT",
+      "clue": "ATP Challenger 125 competition awarding local talent Kriish Tyagi a Bengaluru wildcard",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Bengaluru Open 2027: Local talent Kriish Tyagi receives wildcard",
+        "url": "https://ianslive.in/bengaluru-open-2027-local-talent-kriish-tyagi-receives-wildcard--20261222121910",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "FRANCHISE",
+      "clue": "What Aditya Dhar's hit grew into after its Rs 1,813 crore sequel",
+      "topic": "entertainment",
+      "source": {
+        "title": "Naseeruddin Shah Takes A Jibe At Ranveer’s Dhurandhar; Says He'd Kick The Guy Offering Film Like This To Him",
+        "url": "https://www.filmibeat.com/bollywood/news/2026/naseeruddin-shah-take-a-jibe-at-ranveer-s-dhurandhar-says-hed-kick-the-guy-offering-film-like-this-541989.html",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "PRABHAS",
+      "clue": "Rebel Star looking lean in viral photos ahead of his film Spirit",
+      "topic": "entertainment",
+      "source": {
+        "title": "Prabhas Looks Lean in Latest Viral Photos Ahead of Spirit",
+        "url": "https://www.deccanchronicle.com/entertainment/tollywood/prabhas-looks-lean-in-latest-viral-photos-ahead-of-spirit-2016400",
+        "published_date": "2026-12-22"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "STADIUM"
+        },
+        {
+          "word": "8A",
+          "guess": "PRABHAS"
+        },
+        {
+          "word": "1A",
+          "guess": "BIRLA"
+        },
+        {
+          "word": "2D",
+          "guess": "IPO"
+        },
+        {
+          "word": "3D",
+          "guess": "OLYMPICS"
+        },
+        {
+          "word": "4A",
+          "guess": "MOHANLAL"
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": "MOHANLAL"
+        },
+        {
+          "word": "8A",
+          "guess": "PRABHAS"
+        },
+        {
+          "word": "7A",
+          "guess": "FRANCHISE"
+        },
+        {
+          "word": "2D",
+          "guess": "IPO"
+        },
+        {
+          "word": "3D",
+          "guess": "OLYMPICS"
+        },
+        {
+          "word": "5A",
+          "guess": "STADIUM"
+        },
+        {
+          "word": "6D",
+          "guess": "EVENT"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": "MOHANLAL"
+        },
+        {
+          "word": "2D",
+          "guess": "IPO"
+        },
+        {
+          "word": "3D",
+          "guess": "OLYMPICS"
+        },
+        {
+          "word": "8A",
+          "guess": "PRABHAS"
+        },
+        {
+          "word": "5A",
+          "guess": "STADIUM"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": "EVENT"
+        },
+        {
+          "word": "7A",
+          "guess": "FRANCHISE"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ]
+}

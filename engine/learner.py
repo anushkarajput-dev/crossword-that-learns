@@ -89,6 +89,7 @@ _MEANING = {
     "clue_directness": ("direct clues help more than assumed", "direct clues help less than assumed"),
     "length": ("longer words are easier than assumed", "longer words are harder than assumed"),
     "letters_revealed": ("crossing letters help more than assumed", "crossing letters help less than assumed"),
+    "well_known": ("famous words are easier than assumed", "famous words are harder than assumed"),
 }
 
 

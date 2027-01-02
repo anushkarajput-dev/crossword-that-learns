@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-5",
+  "news_date": "2026-12-26",
+  "grid": [
+    "T#SERIES#",
+    "A####N##B",
+    "M#GLASGOW",
+    "I####T##F",
+    "LITERACY#",
+    "#####G###",
+    "CORPORATE",
+    "#####A###",
+    "##GLAMOUR"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "answer": "TAMIL",
+      "clue": "Film language of Simran's 111th movie, scored by maestro Ilaiyaraaja",
+      "topic": "entertainment",
+      "source": {
+        "title": "Simran’s 111th film titled 'Mary and Sons'",
+        "url": "https://ianslive.in/simrans-111th-film-titled-mary-and-sons--20261226112938",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 1,
+      "col": 3,
+      "answer": "SERIES",
+      "clue": "T20I contest against Sri Lanka that India has already sealed 2-0 before Pune",
+      "topic": "sports",
+      "source": {
+        "title": "3rd T20I: India eye finishing flourish as SL seek consolation win in series finale (Preview)",
+        "url": "https://ianslive.in/3rd-t20i-india-eye-finishing-flourish-as-sl-seek-consolation-win-in-series-finale-preview--20261226131426",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 6,
+      "answer": "INSTAGRAM",
+      "clue": "Where Alia Bhatt shared a festive carousel with Ranbir and Raha",
+      "topic": "entertainment",
+      "source": {
+        "title": "Alia Bhatt celebrates Christmas with Ranbir Kapoor, Raha, Kareena Kapoor Khan shares Taimur and Jeh’s festive letters; PICS",
+        "url": "https://www.pinkvilla.com/cinema/alia-bhatt-celebrates-christmas-with-ranbir-kapoor-raha-kareena-kapoor-khan-shares-taimur-and-jehs-festive-letters-pics-1407140",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 2,
+      "col": 9,
+      "answer": "BWF",
+      "clue": "Global badminton body whose World Tour brought Indian shuttlers nine titles in 2026",
+      "topic": "sports",
+      "source": {
+        "title": "IANS Year Ender: Indian badminton review; record titles, home heartbreak and road to 2027",
+        "url": "https://ianslive.in/ians-year-ender-indian-badminton-review-record-titles-home-heartbreak-and-road-to-2027--20261226104309",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 3,
+      "col": 3,
+      "answer": "GLASGOW",
+      "clue": "City hosting the 2026 Commonwealth Games where Indian boxers won ten medals",
+      "topic": "sports",
+      "source": {
+        "title": "IANS Year Ender: Asian Games success and BFI crisis define Indian boxing’s 2026",
+        "url": "https://ianslive.in/ians-year-ender-asian-games-success-and-bfi-crisis-define-indian-boxings-2026--20261226113745",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "LITERACY",
+      "clue": "Digital kind India and Saudi Arabia could jointly promote to counter hate",
+      "topic": "current_affairs",
+      "source": {
+        "title": "India-Saudi partnership can promote global model of religious coexistence",
+        "url": "https://www.orissapost.com/india-saudi-partnership-can-promote-global-model-of-religious-coexistence/",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "CORPORATE",
+      "clue": "Kind of Coinbase wallet automated trading bots exploited in August 2025",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Coinbase suffers $86 million crypto theft through deposit processing bug",
+        "url": "https://ianslive.in/coinbase-suffers-86-million-crypto-theft-through-deposit-processing-bug-report--20261226114854",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 3,
+      "answer": "GLAMOUR",
+      "clue": "Red-carpet allure Jennifer Lopez brought to Christmas in a ₹2 lakh sequin gown",
+      "topic": "entertainment",
+      "source": {
+        "title": "Jennifer Lopez Gives Christmas Dressing A Glamorous Twist In A ₹2 Lakh Outfit",
+        "url": "https://glamsham.com/hollywood/fashion-lifestyle/jennifer-lopez-christmas-glamorous-twist-2-lakh-outfit/",
+        "published_date": "2026-12-26"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2A",
+          "guess": "THIRDP"
+        },
+        {
+          "word": "4D",
+          "guess": "BWF"
+        },
+        {
+          "word": "5A",
+          "guess": "GLASGOW"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": "INSTAGRAM"
+        },
+        {
+          "word": "8A",
+          "guess": "GLAMOUR"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "TAMIL"
+        },
+        {
+          "word": "3D",
+          "guess": "INSTAGRAM"
+        },
+        {
+          "word": "4D",
+          "guess": "BWF"
+        },
+        {
+          "word": "8A",
+          "guess": "GLAMOUR"
+        },
+        {
+          "word": "5A",
+          "guess": "GLASGOW"
+        },
+        {
+          "word": "2A",
+          "guess": "SERIES"
+        },
+        {
+          "word": "6A",
+          "guess": "LITERACY"
+        },
+        {
+          "word": "7A",
+          "guess": "TELEGRAMS"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "TAMIL"
+        },
+        {
+          "word": "4D",
+          "guess": "BWF"
+        },
+        {
+          "word": "7A",
+          "guess": "CORPORATE"
+        },
+        {
+          "word": "3D",
+          "guess": "INSTAGRAM"
+        },
+        {
+          "word": "6A",
+          "guess": "LITERACY"
+        },
+        {
+          "word": "5A",
+          "guess": "GLASGOW"
+        },
+        {
+          "word": "8A",
+          "guess": "GLAMOUR"
+        },
+        {
+          "word": "2A",
+          "guess": "SERIES"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    }
+  ]
+}

@@ -1,11 +1,16 @@
+import gzip
+import http.client
+import io
 import json
-from datetime import date, datetime, timedelta, timezone
+import random
+from datetime import date, datetime, timezone
 
 import pytest
 
 
-from engine.news.collector import INDIA, MINIMUM, WANTED, NotEnoughNews, RawArticle, collect, get_day
-from engine.news.newsapi_ai import NewsApiAi, NewsApiError, parse_article
+from engine.news.collector import INDIA, MINIMUM, WANTED, NotEnoughNews, RawArticle, collect, day_bounds, get_day
+from engine.news import gdelt
+from engine.news.gdelt import choose_files, clean_title, join_windows, parse_listing, topic_of
 from engine.news.snapshot import MANIFEST_DIR, RAW_DIR, Snapshot, SnapshotChanged, reading_for
 
 DAY = date(2026, 12, 16)
@@ -26,14 +31,14 @@ class FakeProvider:
     name = "fake"
 
     def __init__(self, per_topic=60, extra=None):
-        self.articles = {t: [made_up(t, i) for i in range(per_topic)] for t in WANTED}
+        self.by_topic = {t: [made_up(t, i) for i in range(per_topic)] for t in WANTED}
         for topic, items in (extra or {}).items():
-            self.articles[topic] = items + self.articles[topic]
+            self.by_topic[topic] = items + self.by_topic[topic]
         self.calls = []
 
-    def search(self, start, end, topic, page):
-        self.calls.append((start, end, topic, page))
-        return self.articles[topic][(page - 1) * 100:page * 100]
+    def articles(self, day):
+        self.calls.append(day)
+        return self.by_topic
 
 
 def titles(snapshot):
@@ -45,7 +50,6 @@ def test_a_normal_day_fills_every_topic():
     snapshot = collect(DAY, provider)
     for topic, wanted in WANTED.items():
         assert sum(a.topic == topic for a in snapshot.articles) == wanted
-    assert provider.calls[0][:2] == (date(2026, 12, 15), DAY)
     assert collect(DAY, FakeProvider()).fingerprint == snapshot.fingerprint
 
 
@@ -66,12 +70,11 @@ def test_unusable_articles_are_left_out_and_counted():
     bad = [
         made_up("sports", 901, text="too short"),
         made_up("sports", 902, title="Aries horoscope for today"),
-        made_up("sports", 903, duplicate=True),
         made_up("sports", 904, title=" "),
     ]
     snapshot = collect(DAY, FakeProvider(extra={"sports": bad}))
     assert not {b.title for b in bad} & titles(snapshot)
-    assert sum(snapshot.excluded.values()) == 4
+    assert sum(snapshot.excluded.values()) == 3
 
 
 def test_repeats_and_mixed_topic_stories_are_dropped():
@@ -119,22 +122,87 @@ def test_today_is_refused_because_it_is_not_over(tmp_path):
         get_day(datetime.now(INDIA).date(), FakeProvider(), tmp_path)
 
 
-def test_newsapi_article_is_read_correctly():
-    raw = parse_article({
-        "uri": "81", "title": "T", "url": "https://example.com/a", "body": "B", "isDuplicate": False,
-        "dateTime": "2026-12-16T09:00:00Z", "dateTimePub": "2026-12-15T19:00:00Z", "source": {"uri": "example.com", "title": "Example"},
-    })
-    assert raw.published_at.astimezone(INDIA).date() == DAY and raw.publisher == "Example"
-    assert parse_article({"uri": "82", "title": "no time"}) is None
+def windows(text, size=7):
+    """Cut text the way GDELT does: one row per word, in a circle, none for lone punctuation."""
+    words = text.split()
+    n = len(words)
+    return [
+        {"ngram": w, "pos": i * 10 // n * 10, "pre": " ".join(words[(i - k) % n] for k in range(size, 0, -1)),
+         "post": " ".join(words[(i + k) % n] for k in range(1, size + 1))}
+        for i, w in enumerate(words) if any(c.isalnum() for c in w)
+    ]
 
 
-def test_newsapi_key_is_required_and_never_shown(monkeypatch):
-    monkeypatch.delenv("NEWSAPI_AI_KEY", raising=False)
-    with pytest.raises(NewsApiError):
-        NewsApiAi()
-    api = NewsApiAi("SECRET")
-    assert "SECRET" not in json.dumps(api.request_body(DAY - timedelta(days=1), DAY, "sports", 1))
-    monkeypatch.setattr(api, "_post", lambda body: {"error": "bad key SECRET"})
-    with pytest.raises(NewsApiError) as caught:
-        api.search(DAY, DAY, "sports", 1)
-    assert "SECRET" not in str(caught.value)
+def test_windows_are_joined_back_into_the_same_text():
+    text = " ".join(f"word{i % 37}x{i}" if i % 11 else "the – of" for i in range(300)) + " end."
+    rows = windows(text)
+    random.Random(3).shuffle(rows)
+    joined, coverage = join_windows(rows)
+    assert joined == text and coverage == 1.0
+
+
+def test_a_text_with_missing_windows_scores_low():
+    rows = windows(" ".join(f"w{i}" for i in range(200)))
+    assert join_windows(rows[:60] + rows[120:])[1] < 0.9
+
+
+def listing(*items):
+    return gzip.compress("\n".join(json.dumps({"lang": "en", "title": "A title here", **i}, ensure_ascii=False) for i in items).encode())
+
+
+def test_listing_keeps_only_indian_articles_published_that_day():
+    start, end = day_bounds(DAY)
+    assert start == datetime(2026, 12, 15, 18, 30, tzinfo=timezone.utc)
+    good = {"url": "https://www.orissapost.com/a", "date": "2026-12-16T05:00:10.000Z", "title": "Odd\u2028line break"}
+    rows = listing(
+        good,
+        {"url": "https://www.orissapost.com/b", "date": "2026-12-16T06:02:00.000Z"},  # no publish time of its own
+        {"url": "https://www.orissapost.com/c", "date": "2026-12-16T09:00:00.000Z"},  # in the future
+        {"url": "https://www.orissapost.com/d", "date": "2026-12-15T18:29:59.000Z"},  # the day before in India
+        {"url": "https://www.example.com/e", "date": "2026-12-16T05:00:10.000Z"},
+        good | {"url": "https://www.orissapost.com/f", "lang": "hi"},
+    )
+    assert [i["url"] for i in parse_listing("202612160602", rows, start, end)] == [good["url"]]
+
+
+@pytest.mark.parametrize("url, title, topic", [
+    ("https://www.tribuneindia.com/news/sports/x", "A quiet day", "sports"),
+    ("https://www.tribuneindia.com/news/entertainment/x", "A quiet day", "entertainment"),
+    ("https://ianslive.in/x", "1st WODI: India post 286", "sports"),
+    ("https://ianslive.in/x", "Actor shares trailer of new film", "entertainment"),
+    ("https://ianslive.in/x", "Djokovic beats Zverev to reach final", "sports"),
+    ("https://ianslive.in/x", "Broken foot ends Real Madrid star's hopes", "sports"),
+    ("https://ianslive.in/x", "Estranged wife to Shami on poll fight", None),
+    ("https://ianslive.in/x", "Cabinet clears new rail line", "current_affairs"),
+    ("https://ianslive.in/x", "Actor to play cricket captain in biopic", None),
+    ("https://ianslive.in/x", "Bank fraud hits cricket board", None),
+    ("https://www.pinkvilla.com/x", "A quiet day", None),
+])
+def test_topics(url, title, topic):
+    assert topic_of(url, title) == topic
+
+
+def test_site_names_are_removed_from_headlines():
+    assert clean_title("Rail line  cleared - The Tribune") == "Rail line cleared"
+    assert clean_title("Centre-state row - what next") == "Centre-state row - what next"
+
+
+def test_a_file_with_scarce_sports_beats_a_bigger_file_of_common_news():
+    def items(stamp, topic, count):
+        return [{"stamp": stamp, "topic": topic}] * count
+    listing = items("A", "current_affairs", 20) + items("B", "current_affairs", 40) + items("C", "sports", 5) + items("D", "other", 9)
+    assert choose_files(listing)[0] == "C"
+    assert set(choose_files(listing)) == {"A", "B", "C"}
+
+
+def test_a_broken_download_is_tried_again(monkeypatch):
+    replies = [http.client.IncompleteRead(b"half", 99), TimeoutError(), io.BytesIO(b"whole")]
+
+    def answer(request, timeout):
+        reply = replies.pop(0)
+        if isinstance(reply, Exception):
+            raise reply
+        return reply
+    monkeypatch.setattr(gdelt.time, "sleep", lambda _: None)
+    monkeypatch.setattr(gdelt.urllib.request, "urlopen", answer)
+    assert gdelt._get("https://example.com/file") == b"whole" and not replies

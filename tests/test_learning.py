@@ -59,7 +59,7 @@ def test_forecast_matches_brute_force(layouts):
 
 def test_give_up_rule_lowers_only_the_sports_fans_chance(layouts):
     words = _infos(layouts[0], random.Random(2))
-    flat = [math.log(11 / 5), 0, 0, 0, 0, 0]  # every word has an 11 in 16 chance
+    flat = [math.log(11 / 5), 0, 0, 0, 0, 0, 0]  # every word has an 11 in 16 chance
     chances = {p: forecast(flat, words, p).on_target for p in PERSONAS}
     assert chances["sports_fan"] == pytest.approx(0.527779, abs=1e-6)
     assert chances["entertainment_fan"] == pytest.approx(0.551215, abs=1e-6)
@@ -69,7 +69,7 @@ def test_give_up_rule_lowers_only_the_sports_fans_chance(layouts):
 
 
 def test_missing_an_unread_word_does_not_touch_the_headline_weight():
-    unread_body_word = [1, 0, 0, 0, 0, 0]
+    unread_body_word = [1, 0, 0, 0, 0, 0, 0]
     weights = dict(zip(FEATURES, fit([unread_body_word] * 3, [False] * 3, PRIOR_MEAN, PRIOR_SD)))
     prior = dict(zip(FEATURES, PRIOR_MEAN))
     assert weights["in_headline"] == pytest.approx(prior["in_headline"])

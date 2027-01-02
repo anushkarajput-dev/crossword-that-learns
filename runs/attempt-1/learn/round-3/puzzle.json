@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-3",
+  "news_date": "2026-12-23",
+  "grid": [
+    "####GST##",
+    "##B##H##K",
+    "#GALLA##N",
+    "##R##T##I",
+    "#MANGAUNG",
+    "K#B##B##H",
+    "I#A##D##T",
+    "NETFLIX##",
+    "G#I######"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 5,
+      "answer": "GST",
+      "clue": "Tax whose officers are losing arrest powers under new Lok Sabha bills",
+      "topic": "current_affairs",
+      "source": {
+        "title": "GST change to remove arrest powers will earn taxpayer trust: FM Sitharaman",
+        "url": "https://www.business-standard.com/finance/news/gst-amendments-to-remove-arrest-powers-of-tax-officers-says-sitharaman-126122301012_1.html",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 6,
+      "answer": "SHATABDI",
+      "clue": "Train running nearly 40 minutes late amid Ambala Division fog",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Fog disrupts train traffic; several running hours behind schedule",
+        "url": "https://www.tribuneindia.com/news/haryana/fog-disrupts-train-traffic-several-running-hours-behind-schedule/",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 3,
+      "answer": "BARABATI",
+      "clue": "Odisha stadium opening its gates at 4 pm for Thursday's T20",
+      "topic": "sports",
+      "source": {
+        "title": "India, Sri Lanka teams arrive in Bhubaneswar ahead of Barabati T20 showdown",
+        "url": "https://www.orissapost.com/india-sri-lanka-teams-arrive-in-bhubaneswar-ahead-of-barabati-t20-showdown/",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 2,
+      "col": 9,
+      "answer": "KNIGHT",
+      "clue": "Lead word of the property consultancy tracking home affordability across eight Indian cities",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Housing EMIs account for nearly 70% of household income in Delhi-NCR, MMR",
+        "url": "https://www.business-standard.com/industry/news/housing-emis-account-for-nearly-70-of-household-income-in-delhi-ncr-mmr-126122301095_1.html",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 3,
+      "col": 2,
+      "answer": "GALLA",
+      "clue": "Surname of Mahesh Babu's nephew Siddharth, whose wedding brought the family together",
+      "topic": "entertainment",
+      "source": {
+        "title": "Mahesh Babu Keeps It Simple At Joins Family Get-Together",
+        "url": "https://www.deccanchronicle.com/entertainment/tollywood/mahesh-babu-keeps-it-simple-at-joins-family-get-together-2016695",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 2,
+      "answer": "MANGAUNG",
+      "clue": "Oval where Jintimani Kalita removed Laura Wolvaardt for eight",
+      "topic": "sports",
+      "source": {
+        "title": "3rd W-ODI: Shafali's all-round show powers India to 154-run win, secures 3-0 series sweep",
+        "url": "https://ianslive.in/3rd-w-odi-shafalis-all-round-show-powers-india-to-154-run-win-secures-3-0-series-sweep--20261223003016",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "7D",
+      "direction": "down",
+      "row": 6,
+      "col": 1,
+      "answer": "KING",
+      "clue": "Shah Rukh Khan's action thriller setting a new North America advance record",
+      "topic": "entertainment",
+      "source": {
+        "title": "King USA Premiere Advance Sales (Final): SRK's Film Beats Jawan And Pathaan, Creates THIS Record",
+        "url": "https://www.filmibeat.com/bollywood/box-office/2026/king-usa-premiere-advance-sales-final-srks-film-beats-jawan-and-pathaan-to-create-this-record-542119.html",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 1,
+      "answer": "NETFLIX",
+      "clue": "Streaming home for Korean action comedy sequel Mission: Cross 2",
+      "topic": "entertainment",
+      "source": {
+        "title": "Mission Cross 2 OTT Release: When and where to watch Hwang Jung-min and Yum Jung-ah’s action comedy",
+        "url": "https://www.pinkvilla.com/entertainment/mission-cross-2-ott-release-when-and-where-to-watch-hwang-jung-min-and-yum-jung-ahs-action-comedy-1407090",
+        "published_date": "2026-12-23"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "BARABATI"
+        },
+        {
+          "word": "1A",
+          "guess": "GST"
+        },
+        {
+          "word": "7D",
+          "guess": "KING"
+        },
+        {
+          "word": "4D",
+          "guess": "KNIGHT"
+        },
+        {
+          "word": "6A",
+          "guess": "MANGAUNG"
+        },
+        {
+          "word": "8A",
+          "guess": "NETFLIX"
+        },
+        {
+          "word": "2D",
+          "guess": "SHATABDI"
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "8A",
+          "guess": "NETFLIX"
+        },
+        {
+          "word": "7D",
+          "guess": "KING"
+        },
+        {
+          "word": "5A",
+          "guess": "GALLA"
+        },
+        {
+          "word": "1A",
+          "guess": "GST"
+        },
+        {
+          "word": "3D",
+          "guess": "BARABATI"
+        },
+        {
+          "word": "6A",
+          "guess": "BARABATI"
+        },
+        {
+          "word": "4D",
+          "guess": "KNIGHT"
+        },
+        {
+          "word": "2D",
+          "guess": "SHATABDI"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "GST"
+        },
+        {
+          "word": "2D",
+          "guess": "SHATABDI"
+        },
+        {
+          "word": "3D",
+          "guess": "BARABATI"
+        },
+        {
+          "word": "4D",
+          "guess": "KNIGHT"
+        },
+        {
+          "word": "7D",
+          "guess": "KING"
+        },
+        {
+          "word": "8A",
+          "guess": "NETFLIX"
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

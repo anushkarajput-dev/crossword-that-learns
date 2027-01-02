@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-1",
+  "news_date": "2026-12-21",
+  "grid": [
+    "KABALI###",
+    "H#E####W#",
+    "A#NAMIBIA",
+    "R#G####N#",
+    "G#ANIRUDH",
+    "E#L####S#",
+    "###P###O#",
+    "BLUEBERRY",
+    "###P#####"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "answer": "KABALI",
+      "clue": "Rajinikanth gangster drama returning to theatres in a re-edited version",
+      "topic": "entertainment",
+      "source": {
+        "title": "Re-Edited Version of Kabali Up for Release",
+        "url": "https://www.deccanchronicle.com/entertainment/kollywood/re-edited-version-of-kabali-up-for-release-2015987",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "answer": "KHARGE",
+      "clue": "Congress chief who slammed the 850-seat Lok Sabha proposal",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Kharge Slams Modi Government Over Proposal to Increase Lok Sabha Seats to 850",
+        "url": "https://www.deccanchronicle.com/nation/kharge-slams-modi-government-over-proposal-to-increase-lok-sabha-seats-to-850-2016004",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "BENGAL",
+      "clue": "State whose BJP victory Sunil Jakhar hopes will repeat in Punjab",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Bengal history will repeat in Punjab: Sunil Jakhar after meeting CM Adhikari",
+        "url": "https://www.tribuneindia.com/news/punjab/bengal-history-will-repeat-in-punjab-sunil-jakhar-after-meeting-cm-adhikari/",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 8,
+      "answer": "WINDSOR",
+      "clue": "Park in Dominica where Pakistan clinched their first Caribbean women's ODI series",
+      "topic": "sports",
+      "source": {
+        "title": "Pakistan clinch maiden women’s ODI series win in West Iindies",
+        "url": "https://ianslive.in/pakistan-clinch-maiden-womens-odi-series-win-in-west-iindies--20261221113311",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 3,
+      "answer": "NAMIBIA",
+      "clue": "Country joining Nepal, UAE and Jersey in the ODI World Cup qualifier",
+      "topic": "sports",
+      "source": {
+        "title": "Jersey win ODI status, join Nepal, UAE and Namibia in Men’s ODI WC global qualifier",
+        "url": "https://ianslive.in/jersey-win-odi-status-join-nepal-uae-and-namibia-in-mens-odi-wc-global-qualifier--20261221162258",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 3,
+      "answer": "ANIRUDH",
+      "clue": "Composer celebrating 15 years in music with a big Abu Dhabi concert",
+      "topic": "entertainment",
+      "source": {
+        "title": "Anirudh Brings His Musical Magic to Abu Dhabi With 15-Year Celebration",
+        "url": "https://www.deccanchronicle.com/entertainment/kollywood/anirudh-brings-his-musical-magic-to-abu-dhabi-with-15-year-celebration-2016054",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 7,
+      "col": 4,
+      "answer": "PEP",
+      "clue": "First name of coach Muñoz, leading the unbeaten ISL table-toppers",
+      "topic": "sports",
+      "source": {
+        "title": "ISL 2026/27: Bengaluru FC look to extend unbeaten run against defensively sharp Punjab FC",
+        "url": "https://ianslive.in/isl-202627-bengaluru-fc-look-to-extend-unbeaten-run-against-defensively-sharp-punjab-fc--20261221190857",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 8,
+      "col": 1,
+      "answer": "BLUEBERRY",
+      "clue": "Fruit flavour wearing the 'Bigmouth' tag in a celebrity's new drink range",
+      "topic": "entertainment",
+      "source": {
+        "title": "Actor to entrepreneur: Varun Dhawan enters India's alcobev war with VICE",
+        "url": "https://www.businesstoday.in/industry/story/actor-to-entrepreneur-varun-dhawan-enters-indias-alcobev-war-with-vice-574645-2026-12-21",
+        "published_date": "2026-12-21"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "KABALI"
+        },
+        {
+          "word": "1D",
+          "guess": "KHARGE"
+        },
+        {
+          "word": "2D",
+          "guess": "BENGAL"
+        },
+        {
+          "word": "3D",
+          "guess": "WINDSOR"
+        },
+        {
+          "word": "5A",
+          "guess": "ANIRUDH"
+        },
+        {
+          "word": "4A",
+          "guess": "NAMIBIA"
+        },
+        {
+          "word": "6D",
+          "guess": "PEP"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "KABALI"
+        },
+        {
+          "word": "1D",
+          "guess": "KHARGE"
+        },
+        {
+          "word": "5A",
+          "guess": "ANIRUDH"
+        },
+        {
+          "word": "7A",
+          "guess": "BLUEBERRY"
+        },
+        {
+          "word": "2D",
+          "guess": "BENGAL"
+        },
+        {
+          "word": "3D",
+          "guess": "WINDSOR"
+        },
+        {
+          "word": "4A",
+          "guess": "NAMIBIA"
+        },
+        {
+          "word": "6D",
+          "guess": "PEP"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "KHARGE"
+        },
+        {
+          "word": "1A",
+          "guess": "KABALI"
+        },
+        {
+          "word": "2D",
+          "guess": "BENGAL"
+        },
+        {
+          "word": "4A",
+          "guess": "NAMIBIA"
+        },
+        {
+          "word": "5A",
+          "guess": "ANIRUDH"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": "SOURAPPLE"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

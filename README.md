@@ -1,44 +1,78 @@
 # crossword-that-learns
 
-A creator agent turns one day's news into a 9×9 crossword of 8 crossing words. Three reader
-personas (a sports fan, an entertainment fan and a current affairs fan) play it. The creator
-then studies how they played and adjusts itself, with the aim that each persona solves
-5 or 6 of the 8 words.
+A creator agent turns one day's Indian news into a 9×9 crossword of 8 crossing words. Three
+reader personas (a sports fan, an entertainment fan and a current affairs fan) play it. The
+creator studies how they played and adjusts itself, aiming for each persona to solve 5 or 6
+of the 8 words: not too easy, not too hard.
 
-**Status: work in progress.** Built so far:
+- **What it learned, round by round:** `improvement-log.md`, written by the code
+- **Is the improvement real?** `runs/compare/report.md`, the creator before and after learning on the same unseen days
+- **The puzzles:** `finals/`
+- **The first attempt, which fell short, and why:** [runs/attempt-1](runs/attempt-1/README.md)
+- **How it works:** [docs/architecture.md](docs/architecture.md)
 
-- the puzzle format and a strict rule checker (`engine/models.py`, `engine/validate.py`)
-- the referee, which marks guesses and applies each persona's give-up rule (`engine/referee.py`)
-- the grid builder, which places the words in plain code (`engine/grid.py`)
-- the difficulty model and forecaster, which predict each persona's score, give-up rule included (`engine/difficulty.py`, `engine/forecast.py`)
-- the learner, which refits the model on real attempts and writes the improvement log (`engine/learner.py`)
-- the news collector, which freezes one Indian calendar day of news and decides what each persona may read (`engine/news/`)
+**Status, 2 January 2027:** the code is finished. The five learning rounds are running now; the
+log, the before-and-after report and the final puzzles are added as each step finishes.
 
-The learner has only been tested against made-up players with hidden abilities, and the
-collector only against made-up articles. Still to come: the clue writer, the real player and
-the command that runs the rounds.
-See [docs/architecture.md](docs/architecture.md) for the design.
+## Run it
 
-## Run the tests
-
-Needs [uv](https://docs.astral.sh/uv/).
+Needs [uv](https://docs.astral.sh/uv/) and a free [Gemini API key](https://aistudio.google.com/apikey).
 
 ```
 uv sync
+echo "GEMINI_API_KEY=your-key" > .env
+
+uv run python -m engine.cli collect    # download and freeze each day of news (about 5 minutes a day)
+uv run python -m engine.cli learn      # five rounds on five days, no hand edits in between
+uv run python -m engine.cli compare    # before against after, on four other days
+uv run python -m engine.cli final      # three puzzles from three more days
+```
+
+Every model answer is saved, so if a run stops (a daily limit, a lost connection), the same
+command carries on from where it was. Forecasts are saved before the first guess and cannot
+be changed afterwards.
+
+## How it learns
+
+1. **Forecast.** For each word and persona the creator estimates the chance of a solve from a
+   few simple facts: is the word in a headline, does this persona read that topic in full, is
+   the word well known, how direct is the clue, how long is it, how many letters do crossing
+   words give. From that it works out the chance of 5 or 6 solves, give-up rule included.
+2. **Choose.** Code builds hundreds of grids and keeps the one with the best forecast.
+3. **Play.** The personas play. The player never changes and never sees an answer.
+4. **Learn.** The creator compares each guess with its forecast and refits how much each fact
+   matters (logistic regression with a prior, always refitted on every guess so far).
+
+We chose which facts it looks at. It learns how much each one matters. Nothing else changes
+between rounds.
+
+## Who does what
+
+| Job | Done by |
+|---|---|
+| Find possible answers, check clues | Gemini 3.1 Flash-Lite |
+| Write clues | Gemini Helium |
+| Play, as all three personas | Gemini 3.5 Flash-Lite |
+| Grid, scoring, give-up rule, forecasts, learning, all rule checks | Plain Python |
+
+## News
+
+The news comes from the [GDELT Project](https://www.gdeltproject.org/), which is free for any
+use with this credit and link. It publishes articles as short overlapping pieces of text;
+`engine/news/gdelt.py` joins them back together. Only English articles from 18 Indian
+publishers that state their own publish time are used, and a day runs from midnight to
+midnight in India.
+
+Article text belongs to its publishers. It stays in `data/raw/` on the computer that ran this
+and is never committed. `data/manifests/` holds the headlines, links, times and a hash of each
+text. GDELT carries little sport, so the sports fan
+often has fewer stories than the other two.
+
+## Tests
+
+```
 uv run pytest
-uv run python check_puzzle.py sample_puzzle.json
+uv run python check_puzzle.py finals/final-1.json
 ```
 
 `check_puzzle.py` and `sample_puzzle.json` were supplied with the assignment and are unchanged.
-
-## Collect a day of news
-
-Needs a [NewsAPI.ai](https://newsapi.ai) key, which covers the last 30 days on its free plan.
-
-```
-export NEWSAPI_AI_KEY=...
-uv run python -m engine.cli collect 2026-12-16
-```
-
-Article text is saved in `data/raw/`, which is never committed. Only headlines, links, dates
-and a hash of each text go into `data/manifests/`.
